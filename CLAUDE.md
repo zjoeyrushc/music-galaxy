@@ -211,6 +211,15 @@ per-star size jitter/breathing.
 
 # 5. Interaction logic
 
+**LITE mode** (`#b-lite`, localStorage `mg-lite`, default OFF = full quality): an escape hatch for
+weak GPUs. `applyLite()` drops the two full-screen procedural shaders (galaxy backdrop + black hole),
+the 9 ambience nebulae (`decorSprites`), retina pixelRatio (2→1, i.e. 4× fewer fragments), the star
+breathing animation, the CSS `backdrop-filter` blurs and the vignette; label de-overlap throttles to
+every 3rd frame. **Content is untouched** — every star, edge, echo, label and interaction still works;
+only the spectacle is off. When lite skips `renderer.render(bgScene,…)` the `#app` CSS radial-gradient
+shows through (the renderer is `alpha:true`). The two galaxy nebulae are deliberately NOT dropped —
+they mark real content (Classical/World), not ambience.
+
 **Three navigation levels, with a strict Esc hierarchy:**
 1. **Overview** — free orbit (auto-rotates), full galaxy, family constellation labels shown.
 2. **Family focus** — click a legend item OR a constellation label OR the panel's family chip →
