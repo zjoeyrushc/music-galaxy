@@ -90,8 +90,23 @@
     backdrop-filter:blur(8px);transition:all .2s;font-family:inherit}
   .btn:hover{color:#fff;border-color:rgba(255,255,255,.25)}
   .btn.on{color:#fff;background:rgba(255,255,255,.12)}
+  /* lite toggle — a round icon button at the top edge; same shell language as .btn,
+     but circular + icon-only so it reads as a mode switch, not another labelled control */
+  #b-lite{position:fixed;top:28px;left:50%;transform:translateX(-50%);z-index:6;
+    width:32px;height:32px;padding:0;display:grid;place-items:center;border-radius:50%;
+    background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--tx-dim);
+    cursor:pointer;backdrop-filter:blur(8px);transition:all .2s}
+  #b-lite svg{width:16px;height:16px}
+  #b-lite:hover{color:#fff;border-color:rgba(255,255,255,.25)}
+  #b-lite #lite-slash{opacity:0;transition:opacity .2s}   /* slash = effects currently off */
+  /* lite ACTIVE: warm amber, unmistakably a different state from the cool default */
+  #b-lite.on{color:#ffd27d;border-color:rgba(255,210,125,.5);background:rgba(255,210,125,.14)}
+  #b-lite.on:hover{border-color:rgba(255,210,125,.8)}
+  #b-lite.on #lite-slash{opacity:1}
+  @media (max-width:600px){ #b-lite{top:18px;width:30px;height:30px} }
+
   /* lite mode: backdrop blurs are a real cost on weak GPUs — swap for flat panels */
-  body.lite #panel,body.lite .btn,body.lite #famtip,body.lite #famblurb{backdrop-filter:none}
+  body.lite #panel,body.lite .btn,body.lite #b-lite,body.lite #famtip,body.lite #famblurb{backdrop-filter:none}
   body.lite #panel{background:rgba(8,11,24,.97)}
   body.lite #vignette{display:none}
 
@@ -225,6 +240,16 @@
 <div id="app"></div>
 <div id="vignette"></div>
 
+<!-- lite-mode toggle: a quiet sparkle at the top edge, away from the labelled controls -->
+<button id="b-lite" aria-label="lite mode">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+       stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3.5 13.9 9 19.5 10.9 13.9 12.8 12 18.4 10.1 12.8 4.5 10.9 10.1 9Z"/>
+    <path d="M18.6 16.4 19.3 18.3 21.2 19 19.3 19.7 18.6 21.6 17.9 19.7 16 19 17.9 18.3Z"/>
+    <line id="lite-slash" x1="4" y1="20.5" x2="20.5" y2="4"/>
+  </svg>
+</button>
+
 <div id="title">
   <h1><span class="grad">MUSIC GALAXY</span></h1>
   <p id="t-sub"></p>
@@ -233,7 +258,6 @@
 <div id="controls">
   <button class="btn" id="b-veins"></button>
   <button class="btn on" id="b-rings"></button>
-  <button class="btn" id="b-lite"></button>
   <button class="btn" id="b-lang"></button>
 </div>
 
@@ -281,7 +305,7 @@ const I18N={
   en:{
     docTitle:'Music Galaxy — a 3D map of music genres',
     sub:'A 3D MAP OF MUSIC GENRES',
-    veins:'SHOW LINKS', rings:'TIMELINE', langBtn:'中文', lite:'LITE',
+    veins:'SHOW LINKS', rings:'TIMELINE', langBtn:'中文',
     liteTip:'Lite mode — drops the glow, nebulae and background shader for smoother performance',
     hOrbit:'DRAG', hZoom:'SCROLL', hTap:'TAP A STAR',
     credit:'ORIGINAL TEXT · FACTS FROM WIKIPEDIA', roots:'ROOTS · BLOODLINE', galaxies:'OTHER GALAXIES',
@@ -292,7 +316,7 @@ const I18N={
   zh:{
     docTitle:'Music Galaxy — 3D 音乐流派星图',
     sub:'3D 音乐流派星图',
-    veins:'显示脉络', rings:'时间标尺', langBtn:'EN', lite:'简洁',
+    veins:'显示脉络', rings:'时间标尺', langBtn:'EN',
     liteTip:'简洁模式——关闭辉光、星云与背景着色器,换取更流畅的性能',
     hOrbit:'拖动', hZoom:'缩放', hTap:'点击星星',
     credit:'原创文本 · 事实参考 Wikipedia', roots:'根基 · 血缘', galaxies:'其他星系',
@@ -311,8 +335,7 @@ function applyLang(){
   document.getElementById('b-veins').textContent=t.veins;
   document.getElementById('b-rings').textContent=t.rings;
   document.getElementById('b-lang').textContent=t.langBtn;
-  const bl=document.getElementById('b-lite');
-  bl.textContent=t.lite; bl.title=t.liteTip;
+  document.getElementById('b-lite').title=t.liteTip;   // icon-only button: tooltip carries the meaning
   document.querySelectorAll('#firsthint .lbl').forEach(el=>{ el.textContent = t[el.dataset.h]||''; });
   document.getElementById('t-credit').textContent=t.credit;
   document.getElementById('p-rel-h').textContent=t.lineage;
