@@ -92,16 +92,17 @@
   .btn.on{color:#fff;background:rgba(255,255,255,.12)}
   /* lite toggle — a round icon button at the top edge; same shell language as .btn,
      but circular + icon-only so it reads as a mode switch, not another labelled control */
+  /* DEFAULT = full effects: the star is lit (amber), no slash */
   #b-lite{position:fixed;top:28px;left:50%;transform:translateX(-50%);z-index:6;
     width:32px;height:32px;padding:0;display:grid;place-items:center;border-radius:50%;
-    background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--tx-dim);
+    background:rgba(255,210,125,.13);border:1px solid rgba(255,210,125,.45);color:#ffd27d;
     cursor:pointer;backdrop-filter:blur(8px);transition:all .2s}
   #b-lite svg{width:16px;height:16px}
-  #b-lite:hover{color:#fff;border-color:rgba(255,255,255,.25)}
-  #b-lite #lite-slash{opacity:0;transition:opacity .2s}   /* slash = effects currently off */
-  /* lite ACTIVE: warm amber, unmistakably a different state from the cool default */
-  #b-lite.on{color:#ffd27d;border-color:rgba(255,210,125,.5);background:rgba(255,210,125,.14)}
-  #b-lite.on:hover{border-color:rgba(255,210,125,.8)}
+  #b-lite:hover{border-color:rgba(255,210,125,.8);background:rgba(255,210,125,.2)}
+  #b-lite #lite-slash{opacity:0;transition:opacity .2s}
+  /* LITE ACTIVE = effects off: the star goes grey and gets struck through */
+  #b-lite.on{color:var(--tx-dim);border-color:var(--line);background:rgba(255,255,255,.05)}
+  #b-lite.on:hover{color:#fff;border-color:rgba(255,255,255,.25)}
   #b-lite.on #lite-slash{opacity:1}
   @media (max-width:600px){ #b-lite{top:18px;width:30px;height:30px} }
 
