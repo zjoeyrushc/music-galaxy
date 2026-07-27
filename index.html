@@ -1,0 +1,1258 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Music Galaxy — a 3D map of music genres</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/unbounded@5/300.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/unbounded@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/unbounded@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/500.css">
+<style>
+  :root{
+    --panel-bg: rgba(8,12,24,.88);
+    --line: rgba(255,255,255,.08);
+    --tx: #e8ecf4;
+    --tx-dim: #9aa3b5;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{height:100%;overflow:hidden;background:#030614;color:var(--tx);
+    font-family:"Space Grotesk","PingFang SC","Helvetica Neue",system-ui,sans-serif;}
+  #app{position:fixed;inset:0;
+    background:radial-gradient(ellipse 120% 90% at 50% 32%, #0c1338 0%, #070b22 45%, #020409 100%)}
+  canvas{display:block}
+  #vignette{position:fixed;inset:0;pointer-events:none;z-index:1;
+    background:radial-gradient(ellipse 90% 75% at 50% 42%, transparent 52%, rgba(2,3,12,.62) 100%),
+               linear-gradient(180deg, rgba(64,92,220,.05), transparent 30%)}
+
+  /* ---------- HUD ---------- */
+  #title{position:fixed;top:26px;left:30px;pointer-events:none;z-index:5}
+  #title h1{font-size:20px;font-weight:600;letter-spacing:.35em;color:#fff}
+  #title h1 .grad{font-family:"Unbounded",sans-serif;font-weight:700;letter-spacing:.16em;
+    background:linear-gradient(92deg,#4dd2ff 0%,#7c5cff 38%,#d94dff 68%,#ff6b4a 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  #title p{margin-top:7px;font-size:10px;letter-spacing:.24em;color:var(--tx-dim)}
+
+  /* immersive one-time hint */
+  #firsthint{position:fixed;inset:0;z-index:15;display:flex;align-items:center;justify-content:center;
+    gap:clamp(26px,7vw,60px);pointer-events:none;opacity:0;transition:opacity .9s;
+    background:radial-gradient(ellipse 60% 45% at 50% 50%, rgba(3,6,20,.62), rgba(3,6,20,0) 70%)}
+  #firsthint.show{opacity:1}
+  #firsthint .cue{display:flex;flex-direction:column;align-items:center;gap:13px}
+  #firsthint .glyph{width:56px;height:56px;display:flex;align-items:center;justify-content:center;
+    border:1px solid rgba(255,255,255,.28);border-radius:50%;font-size:24px;color:#fff;
+    background:rgba(255,255,255,.05);backdrop-filter:blur(4px)}
+  #firsthint .lbl{font-size:10px;letter-spacing:.24em;color:rgba(255,255,255,.6)}
+  #firsthint .drag .glyph{animation:fhdrag 1.9s ease-in-out infinite}
+  #firsthint .zoom .glyph{animation:fhzoom 1.9s ease-in-out infinite}
+  #firsthint .tap .glyph{position:relative;animation:fhtap 1.9s ease-in-out infinite}
+  #firsthint .tap .glyph::after{content:"";position:absolute;inset:-7px;border:1px solid rgba(255,255,255,.45);
+    border-radius:50%;animation:fhripple 1.9s ease-out infinite}
+  @keyframes fhdrag{0%,100%{transform:translateX(-10px)}50%{transform:translateX(10px)}}
+  @keyframes fhzoom{0%,100%{transform:scale(.8)}50%{transform:scale(1.14)}}
+  @keyframes fhtap{0%,55%,100%{transform:scale(1)}30%{transform:scale(.85)}}
+  @keyframes fhripple{0%{transform:scale(.65);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+
+  #legend{position:fixed;left:30px;bottom:24px;z-index:5;display:flex;flex-direction:column;gap:6px;
+    max-height:62vh;overflow-y:auto;padding-right:8px;scrollbar-width:thin}
+  #legend::-webkit-scrollbar{width:3px}
+  #legend::-webkit-scrollbar-thumb{background:rgba(255,255,255,.15);border-radius:3px}
+  #legend .it{display:flex;align-items:center;gap:8px;font-size:10.5px;letter-spacing:.14em;
+    color:var(--tx-dim);cursor:pointer;transition:color .2s}
+  #legend .it:hover{color:#fff}
+  #legend .dot{width:7px;height:7px;border-radius:50%;box-shadow:0 0 8px currentColor}
+  #legend .sec{margin-top:6px;padding-top:9px;border-top:1px solid var(--line);
+    font-size:9px;letter-spacing:.3em;color:rgba(255,255,255,.28);cursor:default}
+  #legend .it.sm{font-size:9.5px;gap:7px}
+  #legend .it.sm .dot{width:5px;height:5px}
+
+  /* family blurb: legend/label hover tooltip + enter-family toast */
+  #famtip{position:fixed;z-index:30;max-width:290px;padding:9px 13px;border-radius:9px;
+    background:rgba(10,14,28,.93);border:1px solid rgba(255,255,255,.10);
+    font-size:11px;line-height:1.7;color:#c6cfe6;letter-spacing:.02em;
+    pointer-events:none;opacity:0;transition:opacity .16s;backdrop-filter:blur(8px)}
+  #famtip.on{opacity:1}
+  #famtip b{color:#fff;letter-spacing:.1em;font-size:10px}
+  #famblurb{position:fixed;z-index:24;left:50%;bottom:60px;
+    transform:translateX(-50%) translateY(10px);
+    max-width:min(580px,86vw);padding:10px 18px;border-radius:11px;text-align:center;
+    background:rgba(10,14,28,.86);border:1px solid rgba(255,255,255,.08);
+    font-size:11.5px;line-height:1.75;color:#c6cfe6;pointer-events:none;opacity:0;
+    transition:opacity .55s ease, transform .55s ease;backdrop-filter:blur(8px)}
+  #famblurb.on{opacity:1;transform:translateX(-50%) translateY(0)}
+  #famblurb b{color:#fff;letter-spacing:.09em}
+  @media (max-width:760px){ #famblurb{bottom:14px;font-size:11px} }
+
+  #controls{position:fixed;top:28px;right:30px;z-index:6;display:flex;gap:8px}
+  .btn{background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--tx-dim);
+    font-size:11px;letter-spacing:.15em;padding:7px 14px;border-radius:999px;cursor:pointer;
+    backdrop-filter:blur(8px);transition:all .2s;font-family:inherit}
+  .btn:hover{color:#fff;border-color:rgba(255,255,255,.25)}
+  .btn.on{color:#fff;background:rgba(255,255,255,.12)}
+  /* lite mode: backdrop blurs are a real cost on weak GPUs — swap for flat panels */
+  body.lite #panel,body.lite .btn,body.lite #famtip,body.lite #famblurb{backdrop-filter:none}
+  body.lite #panel{background:rgba(8,11,24,.97)}
+  body.lite #vignette{display:none}
+
+  #credit{position:fixed;right:30px;bottom:22px;z-index:5;font-size:10px;letter-spacing:.1em;
+    color:rgba(255,255,255,.25)}
+  #credit a{color:rgba(255,255,255,.45);text-decoration:none}
+
+  /* ---------- tooltip ---------- */
+  #tip{position:fixed;pointer-events:none;z-index:8;padding:6px 12px;border-radius:8px;
+    background:rgba(10,14,26,.92);border:1px solid var(--line);font-size:12px;
+    letter-spacing:.06em;display:none;white-space:nowrap;backdrop-filter:blur(6px)}
+  #tip .yr{opacity:.5;margin-left:8px;font-size:10.5px}
+
+  /* ---------- constellation labels ---------- */
+  .fam-label{position:fixed;pointer-events:auto;cursor:pointer;z-index:4;font-size:11px;
+    font-family:"Unbounded",sans-serif;font-weight:300;
+    letter-spacing:.45em;color:rgba(255,255,255,.35);transform:translate(-50%,-50%);
+    text-shadow:0 0 12px rgba(0,0,0,.8);white-space:nowrap;transition:opacity .3s,text-shadow .2s}
+  .fam-label:hover{text-shadow:0 0 18px currentColor}
+  .fam-label.ghost,.fam-label.soft{font-size:9.5px;letter-spacing:.38em;opacity:.85}
+  #legend .rtag{opacity:.4;font-size:8.5px;letter-spacing:.1em;margin-left:5px}
+  .fam-label.ring{pointer-events:none!important;cursor:default}
+  .nb-label{position:fixed;pointer-events:none;z-index:4;font-size:10px;
+    letter-spacing:.1em;color:rgba(255,255,255,.75);transform:translate(-50%,-140%);
+    text-shadow:0 1px 6px #000;white-space:nowrap;transition:opacity .3s}
+  .nb-label.sel{font-family:"Unbounded","PingFang SC",sans-serif;font-weight:700;
+    font-size:15px;letter-spacing:.04em;color:#fff;transform:translate(-50%,-175%)}
+  .nb-label.guest{font-style:italic;opacity:.7;color:rgba(255,255,255,.6)}
+  .nb-label.guest::after{content:" ↴";opacity:.5;font-style:normal;font-size:8px}
+
+  /* ---------- info panel ---------- */
+  #panel{position:fixed;top:0;right:0;bottom:0;width:390px;max-width:92vw;z-index:10;
+    background:var(--panel-bg);backdrop-filter:blur(18px);border-left:1px solid var(--line);
+    transform:translateX(105%);transition:transform .45s cubic-bezier(.2,.9,.25,1);
+    display:flex;flex-direction:column}
+  #panel.open{transform:translateX(0)}
+  #panel .inner{padding:30px 28px 24px;overflow-y:auto;flex:1}
+  #panel .inner::-webkit-scrollbar{width:4px}
+  #panel .inner::-webkit-scrollbar-thumb{background:rgba(255,255,255,.15);border-radius:4px}
+  #p-close{position:absolute;top:16px;right:16px;background:none;border:none;color:var(--tx-dim);
+    font-size:20px;cursor:pointer;padding:6px;line-height:1}
+  #p-close:hover{color:#fff}
+  #p-family{display:inline-flex;align-items:center;gap:7px;font-size:10px;letter-spacing:.25em;
+    padding:5px 12px;border-radius:999px;border:1px solid var(--line);color:var(--tx-dim);
+    cursor:pointer;transition:all .15s}
+  #p-family:hover{color:#fff;border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.05)}
+  #p-family .arr{opacity:.5;font-size:9px;margin-left:2px}
+  #p-family .dot{width:6px;height:6px;border-radius:50%;box-shadow:0 0 8px currentColor}
+  #p-name{margin-top:14px;font-size:19px;font-family:"Unbounded","PingFang SC",sans-serif;
+    font-weight:500;line-height:1.5;color:#fff}
+  #p-year{margin-top:5px;font-size:12px;color:var(--tx-dim);letter-spacing:.15em}
+  /* genre-level listen links live in the header zone (they describe the GENRE, not one song) */
+  #p-golinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  #p-golinks a{font-size:9.5px;letter-spacing:.14em;padding:5px 12px;border:1px solid var(--line);
+    border-radius:999px;color:var(--tx-dim);text-decoration:none;transition:all .15s;white-space:nowrap}
+  #p-golinks a:hover{color:#fff;border-color:rgba(255,255,255,.35)}
+  #p-desc{margin-top:16px;font-size:12.5px;line-height:1.75;color:#c3cad8}
+  .p-h{margin-top:22px;font-size:10px;letter-spacing:.3em;color:var(--tx-dim)}
+  #p-links{margin-top:10px;display:flex;flex-direction:column;gap:6px}
+  #p-links .rel{display:flex;align-items:center;gap:8px;font-size:12px;padding:7px 10px;
+    border-radius:8px;cursor:pointer;border:1px solid transparent;transition:all .15s}
+  #p-links .rel:hover{border-color:var(--line);background:rgba(255,255,255,.04)}
+  #p-links .rel .arr{font-size:10px;opacity:.6;width:30px}
+  #p-links .rel .dot{width:6px;height:6px;border-radius:50%;flex:none;box-shadow:0 0 6px currentColor}
+  #p-songs{margin-top:10px;display:flex;flex-direction:column;gap:7px}
+  #p-songs div{font-size:12px;color:#c3cad8;padding-left:14px;position:relative;cursor:pointer}
+  #p-songs div::before{content:"♪";position:absolute;left:0;opacity:.4;font-size:10px;top:1px}
+  #p-songs a{color:#c3cad8;text-decoration:none;border-bottom:1px solid transparent;transition:all .15s}
+  #p-songs a:hover{color:#fff;border-bottom-color:rgba(255,255,255,.3)}
+  /* two row behaviors, two visible affordances:
+     green ♪ (→▶ on hover) = swaps the inline player below; dim ↗ suffix = external YouTube jump */
+  #p-songs div.sp::before{color:#1db954;opacity:.95}
+  #p-songs div.sp:hover::before{content:"▶";font-size:8px;top:3px;opacity:1}
+  #p-songs div.sp a{border-bottom:none}                     /* underline is link-out language — not for inline play */
+  #p-songs div.on a{color:#fff}
+  #p-songs div.on::before{content:"▶";font-size:8px;top:3px;opacity:1}
+  #p-songs .ext{opacity:.4;font-size:10px;margin-left:6px}  /* ↗ marks the row as an external jump */
+  /* genre names mentioned inside a description → tinted, clickable cross-references */
+  .gref{cursor:pointer;border-bottom:1px dotted currentColor;transition:filter .15s}
+  .gref:hover{filter:brightness(1.45)}
+  .listen-links{display:flex;gap:8px}
+  .listen-links a{flex:1;text-align:center;font-size:11px;letter-spacing:.08em;color:var(--tx-dim);
+    padding:10px 8px;border-radius:10px;border:1px solid var(--line);text-decoration:none;
+    transition:all .15s;background:rgba(255,255,255,.03)}
+  .listen-links a:hover{color:#fff;border-color:rgba(255,255,255,.25)}
+  #p-embed{margin-top:12px;border-radius:12px;overflow:hidden;min-height:80px}
+  #p-embed iframe{display:block;border:0;width:100%;height:152px}
+  #p-yt{margin-top:10px;font-size:11px;letter-spacing:.05em}
+  #p-yt a{color:#8ab4ff;text-decoration:none}
+
+  @media (max-width:900px){
+    #title h1{font-size:15px;letter-spacing:.2em}
+    #title{top:18px;left:18px}
+    #title p{font-size:9px;letter-spacing:.14em}
+    #controls{top:18px;right:16px;gap:6px}
+    .btn{padding:6px 9px;font-size:9.5px;letter-spacing:.1em}
+    #legend{display:none}
+    #credit{display:none}
+  }
+  /* phones: compact top row so title + buttons never overlap */
+  @media (max-width:600px){
+    #title h1{font-size:12.5px;letter-spacing:.1em}
+    #title p{display:none}
+    #controls{gap:5px}
+    .btn{padding:6px 8px;font-size:9px;letter-spacing:.05em}
+  }
+  /* narrow viewport: panel = bottom sheet, sized to content, never covers the top HUD */
+  @media (max-width:760px){
+    #panel{top:auto;left:0;right:0;bottom:0;width:100%;max-width:100%;height:auto;max-height:62vh;
+      border-left:none;border-top:1px solid var(--line);border-radius:20px 20px 0 0;
+      transform:translateY(110%);box-shadow:0 -20px 50px rgba(0,0,0,.5)}
+    #panel.open{transform:translateY(0)}
+    #panel .inner{padding:26px 22px calc(24px + env(safe-area-inset-bottom))}
+    #panel::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);
+      width:40px;height:4px;border-radius:2px;background:rgba(255,255,255,.28)}
+    #p-close{top:11px;right:12px;font-size:22px;padding:8px}
+    #p-embed iframe{height:132px}
+    #firsthint{gap:24px}
+    #firsthint .glyph{width:48px;height:48px;font-size:21px}
+  }
+
+  #loading{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;
+    background:#020409;transition:opacity .8s;flex-direction:column;gap:14px}
+  #loading .ring{width:26px;height:26px;border-radius:50%;border:1px solid rgba(255,255,255,.15);
+    border-top-color:rgba(255,255,255,.7);animation:spin 1s linear infinite}
+  #loading p{font-size:11px;letter-spacing:.4em;color:var(--tx-dim)}
+  @keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="vignette"></div>
+
+<div id="title">
+  <h1><span class="grad">MUSIC GALAXY</span></h1>
+  <p id="t-sub"></p>
+</div>
+
+<div id="controls">
+  <button class="btn" id="b-veins"></button>
+  <button class="btn on" id="b-rings"></button>
+  <button class="btn" id="b-lite"></button>
+  <button class="btn" id="b-lang"></button>
+</div>
+
+<div id="legend"></div>
+<div id="firsthint" aria-hidden="true">
+  <div class="cue drag"><span class="glyph">⇆</span><span class="lbl" data-h="hOrbit"></span></div>
+  <div class="cue zoom"><span class="glyph">⊙</span><span class="lbl" data-h="hZoom"></span></div>
+  <div class="cue tap"><span class="glyph">✦</span><span class="lbl" data-h="hTap"></span></div>
+</div>
+<div id="credit"><span id="t-credit"></span></div>
+<div id="tip"></div>
+
+<aside id="panel">
+  <button id="p-close">✕</button>
+  <div class="inner">
+    <span id="p-family" title="进入该大类"><span class="dot"></span><span id="p-family-t"></span><span class="arr">↗</span></span>
+    <h2 id="p-name"></h2>
+    <div id="p-year"></div>
+    <div id="p-golinks"></div>
+    <p id="p-desc"></p>
+    <div class="p-h" id="p-rel-h"></div>
+    <div id="p-links"></div>
+    <div class="p-h" id="p-songs-h"></div>
+    <div id="p-songs"></div>
+    <div class="p-h" id="p-listen-h"></div>
+    <div id="p-embed"></div>
+    <div id="p-yt"></div>
+  </div>
+</aside>
+
+<div id="loading"><div class="ring"></div><p>MUSIC GALAXY</p></div>
+
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+
+/* ================= i18n ================= */
+const I18N={
+  en:{
+    docTitle:'Music Galaxy — a 3D map of music genres',
+    sub:'A 3D MAP OF MUSIC GENRES',
+    veins:'SHOW LINKS', rings:'TIMELINE', langBtn:'中文', lite:'LITE',
+    liteTip:'Lite mode — drops the glow, nebulae and background shader for smoother performance',
+    hOrbit:'DRAG', hZoom:'SCROLL', hTap:'TAP A STAR',
+    credit:'ORIGINAL TEXT · FACTS FROM WIKIPEDIA', roots:'ROOTS · BLOODLINE', galaxies:'OTHER GALAXIES',
+    lineage:'LINEAGE', songs:'SIGNATURE SONGS', listen:'LISTEN',
+    from:'←from', to:'→into', yt:'Full playlist on YouTube ↗',
+    spSearch:'Search on Spotify ↗', ytSearch:'Search on YouTube ↗', playTip:'Play preview below',
+  },
+  zh:{
+    docTitle:'Music Galaxy — 3D 音乐流派星图',
+    sub:'3D 音乐流派星图',
+    veins:'显示脉络', rings:'时间标尺', langBtn:'EN', lite:'简洁',
+    liteTip:'简洁模式——关闭辉光、星云与背景着色器,换取更流畅的性能',
+    hOrbit:'拖动', hZoom:'缩放', hTap:'点击星星',
+    credit:'原创文本 · 事实参考 Wikipedia', roots:'根基 · 血缘', galaxies:'其他星系',
+    lineage:'血缘 LINEAGE', songs:'代表曲目 SONGS', listen:'试听 LISTEN',
+    from:'←源', to:'→衍', yt:'YouTube 完整歌单 ↗',
+    spSearch:'在 Spotify 搜索 ↗', ytSearch:'在 YouTube 搜索 ↗', playTip:'在下方试听',
+  },
+};
+let lang=localStorage.getItem('mo-lang')||'en';
+let STATS='';
+const L=()=>I18N[lang];
+function applyLang(){
+  const t=L();
+  document.title=t.docTitle;
+  document.getElementById('t-sub').textContent=t.sub+(STATS?` · ${STATS}`:'');
+  document.getElementById('b-veins').textContent=t.veins;
+  document.getElementById('b-rings').textContent=t.rings;
+  document.getElementById('b-lang').textContent=t.langBtn;
+  const bl=document.getElementById('b-lite');
+  bl.textContent=t.lite; bl.title=t.liteTip;
+  document.querySelectorAll('#firsthint .lbl').forEach(el=>{ el.textContent = t[el.dataset.h]||''; });
+  document.getElementById('t-credit').textContent=t.credit;
+  document.getElementById('p-rel-h').textContent=t.lineage;
+  document.getElementById('p-songs-h').textContent=t.songs;
+  document.getElementById('p-listen-h').textContent=t.listen;
+  const secs=document.querySelectorAll('#legend .sec');
+  if(secs[0]) secs[0].textContent=t.roots;
+  if(secs[1]) secs[1].textContent=t.galaxies;
+}
+applyLang();
+document.getElementById('b-lang').onclick=()=>{
+  lang = lang==='en' ? 'zh' : 'en';
+  localStorage.setItem('mo-lang',lang);
+  applyLang();
+  if(selected) openPanel(selected); // re-render dynamic strings
+};
+
+/* ================= palette ================= */
+const FAM_COLOR = {
+  brb:'#f5a623', dnb:'#ff6b4a', hct:'#ff3d6e', tec:'#d94dff',
+  hou:'#4dd2ff', tra:'#7c5cff', dtp:'#4dffc3', inr:'#93a0c4',
+  // 彼岸血缘来源(幽灵星)——柔和一档,与电子乐区分层次
+  jaz:'#d9b96a', rap:'#9fbf60', rnb:'#e79ac0', jam:'#6fce8f',
+  pop:'#e8e6f0', alt:'#ba8d7a', con:'#d1cfa0', pwv:'#d67b8a',
+};
+const GHOST_COLOR = '#6b7487';
+const colorOf = n => FAM_COLOR[n.familyId] || GHOST_COLOR;
+const COL_PARENT = '#ffd27d', COL_CHILD = '#7de8ff';
+
+/* ================= data ================= */
+const data = await fetch('./data/genres.json', {cache:'no-store'}).then(r=>r.json());
+const nodes = data.nodes, edges = data.edges;
+const byId = Object.fromEntries(nodes.map(n=>[n.id,n]));
+Object.assign(FAM_COLOR, data.famColors||{}); // data-driven palette
+const famTier = Object.fromEntries((data.families||[]).map(f=>[f.id, f.tier]));
+const tierOf = n => famTier[n.familyId] || 'electronic';
+{
+  const g=nodes.filter(n=>tierOf(n)==='electronic').length;
+  const r=nodes.filter(n=>tierOf(n)==='root').length;
+  STATS=`${g} GENRES · ${r} ROOTS · ${edges.length} LINKS`;
+  applyLang();
+}
+
+/* ---- layout: positions are precomputed in the dataset ---- */
+const R_ELEC=96;                                                       // decade-ring radius
+const yearY = y => (Math.min(Math.max(y??1980,1960),2016)-1982)*2.0;   // matches build script
+const hash = s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return (h>>>0)/4294967295;};
+for(const n of nodes) n.pos = new THREE.Vector3(n.pos.x, n.pos.y, n.pos.z);
+
+/* per-family bounding info (centroid + radius) for the focus level */
+const famMeta={};
+for(const n of nodes) (famMeta[n.familyId] ??= {members:[]}).members.push(n);
+const _pctl=(s,p)=>{const k=(s.length-1)*p,f=Math.floor(k),c=Math.ceil(k);return f===c?s[f]:s[f]+(s[c]-s[f])*(k-f);};
+for(const [fid,f] of Object.entries(famMeta)){
+  const c=new THREE.Vector3();
+  f.members.forEach(n=>c.add(n.pos)); c.divideScalar(f.members.length);
+  f.centroid=c;                                          // focus target = real members' centroid
+  f.radius=Math.max(...f.members.map(n=>n.pos.distanceTo(c)));
+  // framing uses MEMBERS ONLY — ghost echoes must not stretch the frame (e.g. the pre-internet
+  // Chiptune echo sitting far below the Internet-Microgenres cluster). And a single lone outlier
+  // (e.g. Melodic House & Techno atop the Techno body) extends the frame only partially, so the
+  // camera focuses the dense body instead of zooming way out for one distant star.
+  const dy=f.members.map(n=>Math.abs(n.pos.y-c.y)).sort((a,b)=>a-b);
+  const p90=_pctl(dy,0.90), mx=dy[dy.length-1];
+  f.halfY=p90 + (mx-p90)*0.35;                                        // body-focused vertical half-span
+  f.halfR=Math.max(...f.members.map(n=>Math.hypot(n.pos.x-c.x,n.pos.z-c.z)));  // horizontal radius
+}
+
+/* ================= scene ================= */
+const app = document.getElementById('app');
+const renderer = new THREE.WebGLRenderer({antialias:true, alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.setSize(innerWidth,innerHeight);
+app.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = null; // CSS deep-space gradient shows through
+scene.fog = new THREE.FogExp2('#050a1e', 0.0015);
+
+const camera = new THREE.PerspectiveCamera(55, innerWidth/innerHeight, 0.1, 4000);
+camera.position.set(340, 150, 340);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true; controls.dampingFactor = 0.06;
+controls.autoRotate = true; controls.autoRotateSpeed = 0.35;
+controls.minDistance = 30; controls.maxDistance = 900;
+
+/* ---- textures: soft glow (dust) & diffraction star (genres) ---- */
+function makeTexture(withSpikes){
+  const S=256, c=document.createElement('canvas'); c.width=c.height=S;
+  const g=c.getContext('2d'), ctr=S/2;
+  const grd=g.createRadialGradient(ctr,ctr,0,ctr,ctr,ctr);
+  grd.addColorStop(0,'rgba(255,255,255,1)'); grd.addColorStop(0.18,'rgba(255,255,255,.9)');
+  grd.addColorStop(0.4,'rgba(255,255,255,.28)'); grd.addColorStop(1,'rgba(255,255,255,0)');
+  g.fillStyle=grd; g.fillRect(0,0,S,S);
+  if(withSpikes){ // 衍射星芒:主十字 + 微弱 45°,参考 Galaxy 的 Star() rays
+    const ray=(len,w,alpha,rot)=>{
+      g.save(); g.translate(ctr,ctr); g.rotate(rot);
+      const lg=g.createLinearGradient(-len,0,len,0);
+      lg.addColorStop(0,'rgba(255,255,255,0)');
+      lg.addColorStop(0.5,`rgba(255,255,255,${alpha})`);
+      lg.addColorStop(1,'rgba(255,255,255,0)');
+      g.fillStyle=lg;
+      g.beginPath(); g.moveTo(-len,0); g.lineTo(0,-w); g.lineTo(len,0); g.lineTo(0,w); g.closePath(); g.fill();
+      g.restore();
+    };
+    ray(ctr*0.98,2.8,0.8,0); ray(ctr*0.98,2.8,0.8,Math.PI/2);
+    ray(ctr*0.58,1.8,0.35,Math.PI/4); ray(ctr*0.58,1.8,0.35,-Math.PI/4);
+  }
+  return new THREE.CanvasTexture(c);
+}
+const TEX = makeTexture(false);
+const TEX_STAR = makeTexture(true);
+
+/* ---- genre stars (sprites) ---- */
+const starGroup = new THREE.Group(); scene.add(starGroup);
+const TIER_STYLE = {
+  electronic:{op:0.95, sc:()=>8.5, jit:3},
+  root:      {op:0.82, sc:()=>7.5, jit:2},   // warm foundation, slightly softer
+  galaxy:    {op:0.7,  sc:()=>15,  jit:5},   // big, soft, distant
+};
+for(const n of nodes){
+  const color = colorOf(n);
+  const st = TIER_STYLE[tierOf(n)] || TIER_STYLE.electronic;
+  const m = new THREE.SpriteMaterial({map:TEX_STAR, color, transparent:true,
+    blending:THREE.AdditiveBlending, depthWrite:false, opacity:st.op});
+  const s = new THREE.Sprite(m);
+  s.position.copy(n.pos);
+  const sc = st.sc() + hash(n.id+'s')*st.jit;
+  s.scale.setScalar(sc);
+  s.userData = n; n.sprite = s; n.baseScale = sc; n.baseOpacity = m.opacity;
+  starGroup.add(s);
+}
+
+/* ---- echoes: faint "guest" appearances of boundary-blurring genres in a 2nd family.
+   Soft (no diffraction spikes) so they read as ghosts, not real stars. ---- */
+const echoGroup=new THREE.Group(); scene.add(echoGroup);
+const echoList=[];                       // {sprite, node, fam, pos}
+const ECHO_DIM=0.13, ECHO_LIT=0.9;
+for(const e of (data.echoes||[])){
+  const n=byId[e.id]; if(!n) continue;
+  const m=new THREE.SpriteMaterial({map:TEX, color:colorOf(n), transparent:true,
+    blending:THREE.AdditiveBlending, depthWrite:false, opacity:ECHO_DIM});
+  const s=new THREE.Sprite(m); s.position.set(e.pos.x,e.pos.y,e.pos.z); s.scale.setScalar(5.5);
+  s.userData=n; echoGroup.add(s);
+  echoList.push({sprite:s, node:n, fam:e.fam, pos:s.position});
+}
+function setEchoes(fid){ for(const e of echoList) e.sprite.material.opacity = e.fam===fid ? ECHO_LIT : ECHO_DIM*0.4; }
+function resetEchoes(){ for(const e of echoList) e.sprite.material.opacity = ECHO_DIM; }
+
+/* ---- background dust ---- */
+{
+  const N=2600, pos=new Float32Array(N*3), col=new Float32Array(N*3);
+  const cTmp=new THREE.Color();
+  for(let i=0;i<N;i++){
+    const r=380+Math.random()*900, th=Math.random()*Math.PI*2, ph=Math.acos(2*Math.random()-1);
+    pos[i*3]=r*Math.sin(ph)*Math.cos(th); pos[i*3+1]=r*Math.cos(ph)*0.6; pos[i*3+2]=r*Math.sin(ph)*Math.sin(th);
+    cTmp.setHSL(0.55+Math.random()*0.15, 0.32, 0.35+Math.random()*0.35);
+    col[i*3]=cTmp.r; col[i*3+1]=cTmp.g; col[i*3+2]=cTmp.b;
+  }
+  const g=new THREE.BufferGeometry();
+  g.setAttribute('position',new THREE.BufferAttribute(pos,3));
+  g.setAttribute('color',new THREE.BufferAttribute(col,3));
+  scene.add(new THREE.Points(g,new THREE.PointsMaterial({size:1.6,vertexColors:true,
+    transparent:true,opacity:0.45,map:TEX,blending:THREE.AdditiveBlending,depthWrite:false})));
+}
+
+/* ---- milky-way band: a tilted disc of fine stars cutting through the deep ---- */
+{
+  const N=4200, pos=new Float32Array(N*3), col=new Float32Array(N*3);
+  const cTmp=new THREE.Color();
+  const gauss=()=> (Math.random()+Math.random()+Math.random()-1.5)/1.5;
+  for(let i=0;i<N;i++){
+    const r=200+Math.pow(Math.random(),0.6)*1100, th=Math.random()*Math.PI*2;
+    pos[i*3]=r*Math.cos(th); pos[i*3+1]=gauss()*55; pos[i*3+2]=r*Math.sin(th);
+    const warm=Math.random();
+    cTmp.setHSL(warm<0.15?0.08:0.58+Math.random()*0.08, 0.22, 0.5+Math.random()*0.3);
+    const near=THREE.MathUtils.smoothstep(r,170,400)*0.75+0.25; // 靠近星团的带星减弱
+    col[i*3]=cTmp.r*near; col[i*3+1]=cTmp.g*near; col[i*3+2]=cTmp.b*near;
+  }
+  const g=new THREE.BufferGeometry();
+  g.setAttribute('position',new THREE.BufferAttribute(pos,3));
+  g.setAttribute('color',new THREE.BufferAttribute(col,3));
+  const band=new THREE.Points(g,new THREE.PointsMaterial({size:1.5,vertexColors:true,
+    transparent:true,opacity:0.55,map:TEX,blending:THREE.AdditiveBlending,depthWrite:false}));
+  band.rotation.set(0.42,0,0.28);
+  scene.add(band);
+}
+
+/* ---- nebulae: vast soft clouds behind everything ---- */
+function nebulaTexture(){
+  // a single clean radial halo — bright core easing smoothly to zero at the edge.
+  // no blobs / no square: reads as pure glow, not a picture.
+  const S=256, c=document.createElement('canvas'); c.width=c.height=S;
+  const g=c.getContext('2d');
+  const grd=g.createRadialGradient(S/2,S/2,0,S/2,S/2,S/2);
+  grd.addColorStop(0,   'rgba(255,255,255,.85)');
+  grd.addColorStop(0.18,'rgba(255,255,255,.45)');
+  grd.addColorStop(0.45,'rgba(255,255,255,.14)');
+  grd.addColorStop(0.75,'rgba(255,255,255,.03)');
+  grd.addColorStop(1,   'rgba(255,255,255,0)');
+  g.fillStyle=grd; g.fillRect(0,0,S,S);
+  return new THREE.CanvasTexture(c);
+}
+const decorSprites=[];   // ambience-only (big additive nebulae) — first thing dropped in lite mode
+{
+  const NEB=nebulaTexture();
+  const tints=['#22348c','#4a1f7e','#12495c','#5e1440','#16255e','#28607a'];
+  for(let i=0;i<9;i++){
+    const m=new THREE.SpriteMaterial({map:NEB,color:tints[i%tints.length],transparent:true,
+      opacity:0.13+Math.random()*0.09,blending:THREE.AdditiveBlending,depthWrite:false});
+    const s=new THREE.Sprite(m);
+    const r=320+Math.random()*520, th=Math.random()*Math.PI*2;
+    s.position.set(r*Math.cos(th),(Math.random()-0.5)*260,r*Math.sin(th));
+    s.scale.setScalar(420+Math.random()*480);
+    scene.add(s); decorSprites.push(s);
+  }
+}
+
+/* ---- a few bright twinkling beacons ---- */
+let beacons;
+{
+  const N=90, pos=new Float32Array(N*3);
+  for(let i=0;i<N;i++){
+    const r=460+Math.random()*700, th=Math.random()*Math.PI*2, ph=Math.acos(2*Math.random()-1);
+    pos[i*3]=r*Math.sin(ph)*Math.cos(th); pos[i*3+1]=r*Math.cos(ph)*0.7; pos[i*3+2]=r*Math.sin(ph)*Math.sin(th);
+  }
+  const g=new THREE.BufferGeometry();
+  g.setAttribute('position',new THREE.BufferAttribute(pos,3));
+  beacons=new THREE.Points(g,new THREE.PointsMaterial({size:4.5,color:'#dfe8ff',
+    transparent:true,opacity:0.8,map:TEX,blending:THREE.AdditiveBlending,depthWrite:false}));
+  scene.add(beacons);
+}
+
+/* ---- galaxy backdrop: adapted from React Bits <Galaxy/> shader (procedural multi-layer starfield) ---- */
+const bgScene=new THREE.Scene();
+const bgCam=new THREE.Camera();
+const galaxyMat=new THREE.ShaderMaterial({
+  transparent:false, depthWrite:false, depthTest:false,
+  uniforms:{
+    uTime:{value:0}, uRes:{value:new THREE.Vector2(innerWidth,innerHeight)},
+    uStarSpeed:{value:0}, uDensity:{value:0.9}, uHueShift:{value:230},
+    uSpeed:{value:0.6}, uGlowIntensity:{value:0.10}, uSaturation:{value:0.15},
+    uTwinkleIntensity:{value:0.4}, uRotationSpeed:{value:0.018},
+  },
+  vertexShader:`varying vec2 vUv;
+    void main(){ vUv=uv; gl_Position=vec4(position.xy,0.0,1.0); }`,
+  fragmentShader:`precision highp float;
+    uniform float uTime; uniform vec2 uRes;
+    uniform float uStarSpeed,uDensity,uHueShift,uSpeed,uGlowIntensity,uSaturation,uTwinkleIntensity,uRotationSpeed;
+    varying vec2 vUv;
+    #define NUM_LAYER 4.0
+    #define STAR_COLOR_CUTOFF 0.2
+    #define MAT45 mat2(0.7071,-0.7071,0.7071,0.7071)
+    #define PERIOD 3.0
+    float Hash21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+    float tri(float x){return abs(fract(x)*2.0-1.0);}
+    float tris(float x){float t=fract(x);return 1.0-smoothstep(0.0,1.0,abs(2.0*t-1.0));}
+    float trisn(float x){float t=fract(x);return 2.0*(1.0-smoothstep(0.0,1.0,abs(2.0*t-1.0)))-1.0;}
+    vec3 hsv2rgb(vec3 c){vec4 K=vec4(1.0,2.0/3.0,1.0/3.0,3.0);
+      vec3 p=abs(fract(c.xxx+K.xyz)*6.0-K.www);
+      return c.z*mix(K.xxx,clamp(p-K.xxx,0.0,1.0),c.y);}
+    float Star(vec2 uv,float flare){
+      float d=length(uv);
+      float m=(0.05*uGlowIntensity)/d;
+      float rays=smoothstep(0.0,1.0,1.0-abs(uv.x*uv.y*1000.0));
+      m+=rays*flare*uGlowIntensity;
+      uv*=MAT45;
+      rays=smoothstep(0.0,1.0,1.0-abs(uv.x*uv.y*1000.0));
+      m+=rays*0.3*flare*uGlowIntensity;
+      m*=smoothstep(1.0,0.2,d);
+      return m;}
+    vec3 StarLayer(vec2 uv){
+      vec3 col=vec3(0.0);
+      vec2 gv=fract(uv)-0.5; vec2 id=floor(uv);
+      for(int y=-1;y<=1;y++){for(int x=-1;x<=1;x++){
+        vec2 offset=vec2(float(x),float(y));
+        vec2 si=id+offset;
+        float seed=Hash21(si);
+        float size=fract(seed*345.32);
+        float glossLocal=tri(uStarSpeed/(PERIOD*seed+1.0));
+        float flareSize=smoothstep(0.9,1.0,size)*glossLocal;
+        float red=smoothstep(STAR_COLOR_CUTOFF,1.0,Hash21(si+1.0))+STAR_COLOR_CUTOFF;
+        float blu=smoothstep(STAR_COLOR_CUTOFF,1.0,Hash21(si+3.0))+STAR_COLOR_CUTOFF;
+        float grn=min(red,blu)*seed;
+        vec3 base=vec3(red,grn,blu);
+        float hue=atan(base.g-base.r,base.b-base.r)/6.28318+0.5;
+        hue=fract(hue+uHueShift/360.0);
+        float sat=length(base-vec3(dot(base,vec3(0.299,0.587,0.114))))*uSaturation;
+        float val=max(max(base.r,base.g),base.b);
+        base=hsv2rgb(vec3(hue,sat,val));
+        vec2 pad=vec2(tris(seed*34.0+uTime*uSpeed/10.0),tris(seed*38.0+uTime*uSpeed/30.0))-0.5;
+        float star=Star(gv-offset-pad,flareSize);
+        float twinkle=trisn(uTime*uSpeed+seed*6.2831)*0.5+1.0;
+        twinkle=mix(1.0,twinkle,uTwinkleIntensity);
+        star*=twinkle;
+        col+=star*size*base;
+      }}
+      return col;}
+    void main(){
+      vec2 uv=(vUv*uRes-0.5*uRes)/uRes.y;
+      float a=uTime*uRotationSpeed;
+      uv=mat2(cos(a),-sin(a),sin(a),cos(a))*uv;
+      vec3 col=vec3(0.0);
+      for(float i=0.0;i<1.0;i+=1.0/NUM_LAYER){
+        float depth=fract(i+uStarSpeed*uSpeed);
+        float scale=mix(20.0*uDensity,0.5*uDensity,depth);
+        float fade=depth*smoothstep(1.0,0.9,depth);
+        col+=StarLayer(uv*scale+i*453.32)*fade;
+      }
+      // deep-space gradient baked in (canvas stays opaque -> no alpha compositing artifacts)
+      float aspect=uRes.x/uRes.y;
+      float d=length((vUv-vec2(0.5,0.35))*vec2(aspect,1.0));
+      vec3 base=mix(vec3(0.047,0.075,0.22),vec3(0.008,0.016,0.035),smoothstep(0.0,0.95,d));
+      // 屏幕中心(主体星团所在)背景星减弱,越远越亮
+      float centerFade=mix(0.35,1.0,smoothstep(0.12,0.55,length((vUv-vec2(0.5,0.45))*vec2(aspect,1.0))));
+      gl_FragColor=vec4(base+col*0.6*centerFade,1.0);
+    }`,
+});
+bgScene.add(new THREE.Mesh(new THREE.PlaneGeometry(2,2), galaxyMat));
+renderer.autoClear=false;
+
+/* ---- black hole at the cluster core: adapted from React Bits <BlackHole/> orbital shader ---- */
+const holeMat=new THREE.ShaderMaterial({
+  transparent:true, depthWrite:false, blending:THREE.AdditiveBlending,
+  uniforms:{ uTime:{value:0} },
+  vertexShader:`varying vec2 vUv;
+    void main(){ vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0); }`,
+  fragmentShader:`precision highp float;
+    uniform float uTime; varying vec2 vUv;
+    const float TAU=6.2831853; const float PI=3.14159265;
+    vec2 mirror(vec2 p,float seg){
+      float a=atan(p.y,p.x);
+      a=((a/PI)+1.0)*0.5;
+      a=mod(a,1.0/seg)*seg;
+      a=-abs(2.0*a-1.0)+1.0;
+      float r=length(p);
+      return vec2(a*r,r);}
+    void main(){
+      vec2 st=(vUv*2.0-1.0)*1.8;
+      float dist=length(st);
+      vec2 warpSt=st*mirror(st,2.0);
+      vec3 acc=vec3(0.0);
+      for(float i=0.0;i<10.0;i++){
+        float t=uTime*0.5-i*PI/10.0*cos(uTime*0.5/max(i,0.0001));
+        vec2 orb=vec2(cos(t),sin(t))/sin(i/10.0*PI/dist+uTime*0.5);
+        // 冷色系吸积弧:压低辉光,整体向背景靛蓝靠拢,不与主体星团争色
+        vec3 hue=(cos(vec3(-6.15,-6.05,-5.85)*TAU/PI+PI*(uTime*0.5/(i+1.0)*0.18))*0.05+0.05)*vec3(0.6,0.72,1.05);
+        acc+=dist*0.32/length(warpSt-orb*0.75)*hue;
+      }
+      acc=pow(max(acc,vec3(0.0)),vec3(3.0))*0.75;
+      float edge=smoothstep(1.0,0.42,length(vUv*2.0-1.0));
+      gl_FragColor=vec4(acc*edge,edge);
+    }`,
+});
+const hole=new THREE.Mesh(new THREE.PlaneGeometry(1,1), holeMat);
+hole.scale.setScalar(120);
+hole.position.set(0,-4,0);
+scene.add(hole);
+
+/* ================= lite mode (opt-in, for weak GPUs) =================
+   Drops the two full-screen procedural shaders (galaxy backdrop + black hole),
+   the ambience nebulae, the retina pixel ratio and the CSS blurs. Keeps every
+   star, edge, label and interaction — content is identical, only the show is off. */
+let lite = localStorage.getItem('mg-lite')==='1';
+function applyLite(){
+  renderer.setPixelRatio(lite ? 1 : Math.min(devicePixelRatio,2));
+  renderer.setSize(innerWidth,innerHeight);
+  hole.visible=!lite;
+  decorSprites.forEach(s=>s.visible=!lite);
+  document.body.classList.toggle('lite',lite);
+  document.getElementById('b-lite').classList.toggle('on',lite);
+}
+document.getElementById('b-lite').onclick=()=>{
+  lite=!lite; localStorage.setItem('mg-lite',lite?'1':'0'); applyLite();
+};
+applyLite();   // default OFF (full quality) unless the user opted in earlier
+
+/* ---- decade rings ---- */
+const ringGroup = new THREE.Group(); scene.add(ringGroup);
+const ringLabels = [];
+for(let yr=1950; yr<=2010; yr+=10){
+  const pts=[]; const R=R_ELEC+34;
+  for(let i=0;i<=90;i++){const a=i/90*Math.PI*2; pts.push(new THREE.Vector3(R*Math.cos(a),yearY(yr),R*Math.sin(a)));}
+  const g=new THREE.BufferGeometry().setFromPoints(pts);
+  ringGroup.add(new THREE.Line(g,new THREE.LineBasicMaterial({color:'#ffffff',transparent:true,opacity:0.045})));
+  const div=document.createElement('div'); div.className='fam-label ring';
+  div.style.letterSpacing='.2em'; div.style.fontSize='10.5px'; div.style.color='rgba(255,255,255,.55)';
+  div.textContent=yr;
+  document.body.appendChild(div);
+  ringLabels.push({div, pos:new THREE.Vector3(R*Math.cos(2.4),yearY(yr),R*Math.sin(2.4))});
+}
+
+/* ---- all-edge "veins" layer (toggle) ---- */
+function edgeGeometry(list){
+  const pos=new Float32Array(list.length*6);
+  list.forEach((e,i)=>{
+    const a=byId[e.from].pos,b=byId[e.to].pos;
+    pos.set([a.x,a.y,a.z,b.x,b.y,b.z],i*6);
+  });
+  const g=new THREE.BufferGeometry();
+  g.setAttribute('position',new THREE.BufferAttribute(pos,3));
+  return g;
+}
+const veins = new THREE.LineSegments(edgeGeometry(edges),
+  new THREE.LineBasicMaterial({color:'#7aa8ff',transparent:true,opacity:0.06,
+    blending:THREE.AdditiveBlending,depthWrite:false}));
+veins.visible=false; scene.add(veins);
+
+/* ---- family constellation labels (one per family, incl. roots & galaxies) ---- */
+const famLabels=[];
+for(const f of data.families){
+  const members=nodes.filter(n=>n.familyId===f.id);
+  if(!members.length) continue;
+  const c=new THREE.Vector3();
+  members.forEach(n=>c.add(n.pos)); c.divideScalar(members.length);
+  const gal=f.tier==='galaxy';
+  c.multiplyScalar(gal?1.0:1.32); c.y+=gal?34:14;
+  const div=document.createElement('div');
+  div.className='fam-label'+(f.tier!=='electronic'?' soft':'');
+  div.textContent=f.name.toUpperCase(); div.style.color=FAM_COLOR[f.id]+'66';
+  div.onclick=()=>enterFamily(f.id);
+  div.onmouseenter=()=>{ const r=div.getBoundingClientRect(); showFamTip(f.id, r.right+10, r.top+r.height/2); };
+  div.onmouseleave=()=>hideFamTip();
+  document.body.appendChild(div);
+  famLabels.push({div,pos:c,fid:f.id,color:FAM_COLOR[f.id],dim:'66',defaultOn:true});
+}
+
+/* ---- soft nebulae behind the two distant galaxies ---- */
+for(const f of data.families.filter(f=>f.tier==='galaxy')){
+  const members=nodes.filter(n=>n.familyId===f.id);
+  const c=new THREE.Vector3();
+  members.forEach(n=>c.add(n.pos)); c.divideScalar(members.length);
+  const m=new THREE.SpriteMaterial({map:nebulaTexture(),color:FAM_COLOR[f.id],transparent:true,
+    opacity:0.30,blending:THREE.AdditiveBlending,depthWrite:false});
+  const s=new THREE.Sprite(m); s.position.copy(c); s.scale.setScalar(300); scene.add(s);
+}
+
+/* ---- family blurbs: one-sentence classification logic per family ---- */
+const famBlurb=Object.fromEntries(data.families.map(f=>[f.id,f.blurb||null]));
+const famName =Object.fromEntries(data.families.map(f=>[f.id,f.name]));
+const famtip=document.createElement('div'); famtip.id='famtip'; document.body.appendChild(famtip);
+function showFamTip(fid,x,yMid){
+  const b=famBlurb[fid]; if(!b) return;
+  famtip.innerHTML=`<b>${famName[fid].toUpperCase()}</b><br>${b[lang]||b.en}`;
+  famtip.classList.add('on');
+  const w=famtip.offsetWidth, h=famtip.offsetHeight;
+  famtip.style.left=Math.min(Math.max(8,x), innerWidth -w-8)+'px';
+  famtip.style.top =Math.min(Math.max(8,yMid-h/2), innerHeight-h-8)+'px';
+}
+function hideFamTip(){ famtip.classList.remove('on'); }
+const famblurbEl=document.createElement('div'); famblurbEl.id='famblurb'; document.body.appendChild(famblurbEl);
+let _fbT=null;
+function showFamBlurb(fid){                       // toast on family entry (works on touch too)
+  const b=famBlurb[fid]; if(!b) return;
+  famblurbEl.innerHTML=`<b>${famName[fid].toUpperCase()}</b><br>${b[lang]||b.en}`;
+  famblurbEl.classList.add('on');
+  clearTimeout(_fbT); _fbT=setTimeout(()=>famblurbEl.classList.remove('on'),5200);
+}
+function hideFamBlurb(){ clearTimeout(_fbT); famblurbEl.classList.remove('on'); }
+
+/* ---- legend: grouped by tier ---- */
+{
+  const lg=document.getElementById('legend');
+  const addItem=(f,cls)=>{
+    const c=FAM_COLOR[f.id]||GHOST_COLOR;
+    const it=document.createElement('div'); it.className='it'+(cls?' '+cls:'');
+    const tag = f.tier==='root' ? '<span class="rtag">· root</span>'
+              : f.tier==='galaxy' ? '<span class="rtag">· galaxy</span>' : '';
+    it.innerHTML=`<span class="dot" style="color:${c};background:${c}"></span>${f.name}${tag}`;
+    it.onmouseenter=()=>{ hoverFamily(f.id);
+      const r=it.getBoundingClientRect(); if(r.width) showFamTip(f.id, r.right+14, r.top+r.height/2); };
+    it.onmouseleave=()=>{ unhoverFamily(); hideFamTip(); };
+    it.onclick=()=>enterFamily(f.id);
+    lg.appendChild(it);
+  };
+  const sec=t=>{const d=document.createElement('div');d.className='sec';d.textContent=t;lg.appendChild(d);};
+  for(const f of data.families.filter(f=>f.tier==='electronic')) addItem(f);
+  sec(L().roots);
+  for(const f of data.families.filter(f=>f.tier==='root')) addItem(f,'sm');
+  sec(L().galaxies);
+  for(const f of data.families.filter(f=>f.tier==='galaxy')) addItem(f,'sm');
+}
+
+/* ================= interaction ================= */
+const tip=document.getElementById('tip');
+let hovered=null, selected=null, focusFam=null;
+let hlLines=null; const nbLabels=[];
+let famEdges=null; const famStarLabels=[];
+
+/* screen-space nearest-star picker — forgiving where sprites overlap.
+   Within a pixel radius, prefer the star closest to the cursor; break ties
+   toward the one nearest the camera (visually on top). */
+const _pv=new THREE.Vector3();
+function pickNode(cx, cy){
+  const R=30, R2=R*R;
+  let best=null, bestScore=Infinity;
+  const consider=(pos,node,op)=>{
+    if(op<0.2) return;
+    _pv.copy(pos).project(camera);
+    if(_pv.z>1) return;
+    const sx=(_pv.x*0.5+0.5)*innerWidth, sy=(-_pv.y*0.5+0.5)*innerHeight;
+    const d2=(sx-cx)*(sx-cx)+(sy-cy)*(sy-cy);
+    if(d2>R2) return;
+    const score=Math.sqrt(d2)+camera.position.distanceTo(pos)*0.02;
+    if(score<bestScore){ bestScore=score; best=node; }
+  };
+  for(const n of nodes) consider(n.pos, n, n.sprite.material.opacity);
+  for(const e of echoList) consider(e.pos, e.node, e.sprite.material.opacity); // lit guests are clickable
+  return best;
+}
+
+function dimExcept(keep){
+  for(const n of nodes){
+    const k=keep(n);
+    n.sprite.material.opacity = k ? n.baseOpacity : 0.08;
+    n.sprite.scale.setScalar(k ? n.baseScale : n.baseScale*0.7);
+  }
+}
+/* legend hover: hard spotlight on one family */
+let hoverFam=null;
+function hoverFamily(fid){
+  hoverFam=fid;
+  for(const n of nodes){
+    const k=n.familyId===fid;
+    n.sprite.material.opacity = k ? 1 : 0.04;
+  }
+  setEchoes(fid);                       // guests of this family glow too
+  famLabels.forEach(l=>{ if(l.fid===fid) l.div.style.color=l.color; });
+}
+function unhoverFamily(){
+  hoverFam=null;
+  famLabels.forEach(l=>l.div.style.color=l.color+l.dim);
+  applyStateDim();
+}
+/* restore dimming appropriate to the current level (star > family > overview) */
+function applyStateDim(){
+  if(selected){ applySelection(selected); }
+  else if(focusFam){ for(const n of nodes) n.sprite.material.opacity = n.familyId===focusFam ? 1 : 0.05; setEchoes(focusFam); }
+  else { resetDim(); resetEchoes(); }
+}
+
+/* ================= family focus level ================= */
+function famDist(fid){
+  // zoom just close enough that the family's full vertical (year) span AND horizontal
+  // span fit the screen with a little margin — so the tallest member never overflows.
+  const m=famMeta[fid], th=Math.tan(THREE.MathUtils.degToRad(camera.fov/2));
+  // crowded, tall families need extra breathing room so members aren't jammed at the edges
+  const crowd=Math.min(1,Math.max(0,(m.members.length-7)/9));   // 0 at ≤7 members → 1 at ≥16
+  const tall =Math.min(1,Math.max(0,(m.halfY-14)/20));          // 0 at small span → 1 at large span
+  const margin=1.3 + 0.5*crowd*tall;                            // 1.3 … 1.8, only when BOTH big & tall
+  const vfit=m.halfY/th*margin;                        // fit worst vertical deviation from target
+  const hfit=m.halfR/(th*camera.aspect)*margin;        // fit worst horizontal radius from target
+  return Math.max(vfit, hfit, 52);
+}
+function applyFamilyFocus(fid){
+  clearFamilyFX();
+  for(const n of nodes) n.sprite.material.opacity = n.familyId===fid ? 1 : 0.05;
+  const list=edges.filter(e=>byId[e.from].familyId===fid && byId[e.to].familyId===fid);
+  if(list.length){
+    famEdges=new THREE.LineSegments(edgeGeometry(list),
+      new THREE.LineBasicMaterial({color:FAM_COLOR[fid]||GHOST_COLOR,transparent:true,
+        opacity:0.3,blending:THREE.AdditiveBlending,depthWrite:false}));
+    scene.add(famEdges);
+  }
+  for(const n of nodes) if(n.familyId===fid){
+    const d=document.createElement('div'); d.className='nb-label';
+    d.textContent=n.name; document.body.appendChild(d);
+    famStarLabels.push({div:d,pos:n.pos});
+  }
+  setEchoes(fid);                        // light this family's guest echoes
+  for(const e of echoList) if(e.fam===fid){
+    const d=document.createElement('div'); d.className='nb-label guest';
+    d.textContent=e.node.name; document.body.appendChild(d);
+    famStarLabels.push({div:d,pos:e.pos});
+  }
+}
+function clearFamilyFX(){
+  if(famEdges){scene.remove(famEdges);famEdges=null;}
+  famStarLabels.forEach(l=>l.div.remove()); famStarLabels.length=0;
+  resetEchoes();
+}
+function enterFamily(fid){
+  if(selected){selected=null;panel.classList.remove('open');clearHighlight();}
+  focusFam=fid; hoverFam=null;
+  applyFamilyFocus(fid);
+  controls.autoRotate=true; controls.autoRotateSpeed=0.5;
+  flyTo(famMeta[fid].centroid, famDist(fid));
+  hideFamTip(); showFamBlurb(fid);
+}
+function exitFamily(){
+  focusFam=null; hideFamBlurb();
+  clearFamilyFX(); resetDim();
+  controls.autoRotate=true; controls.autoRotateSpeed=0.35;
+  flyTo(new THREE.Vector3(0,0,0),330);
+}
+function resetDim(){
+  for(const n of nodes){
+    n.sprite.material.opacity=n.baseOpacity;
+    n.sprite.scale.setScalar(n.baseScale);
+  }
+}
+function clearHighlight(){
+  if(hlLines){scene.remove(hlLines.p);scene.remove(hlLines.c);hlLines=null;}
+  nbLabels.forEach(l=>l.div.remove()); nbLabels.length=0;
+}
+function applySelection(n){
+  clearHighlight();
+  const parents=edges.filter(e=>e.to===n.id), children=edges.filter(e=>e.from===n.id);
+  const nb=new Set([n.id,...parents.map(e=>e.from),...children.map(e=>e.to)]);
+  dimExcept(x=>nb.has(x.id));
+  const mk=(list,color)=>new THREE.LineSegments(edgeGeometry(list),
+    new THREE.LineBasicMaterial({color,transparent:true,opacity:0.85,
+      blending:THREE.AdditiveBlending,depthWrite:false}));
+  hlLines={p:mk(parents,COL_PARENT),c:mk(children,COL_CHILD)};
+  scene.add(hlLines.p); scene.add(hlLines.c);
+  // selected node's own name — bold, bright, tinted with its family colour
+  const sd=document.createElement('div'); sd.className='nb-label sel';
+  sd.textContent=n.name;
+  const c=colorOf(n);
+  sd.style.textShadow=`0 0 4px #000,0 0 14px rgba(0,0,0,.9),0 0 22px ${c},0 0 30px ${c}`;
+  document.body.appendChild(sd);
+  nbLabels.push({div:sd,pos:n.pos});
+  for(const id of nb){
+    if(id===n.id) continue;
+    const d=document.createElement('div'); d.className='nb-label';
+    d.textContent=byId[id].name; document.body.appendChild(d);
+    nbLabels.push({div:d,pos:byId[id].pos});
+  }
+}
+
+/* ---- camera fly ---- */
+let fly=null;
+// ndc: where the target should land on screen ([-1,1], x right / y up); default dead center
+function flyTo(target, dist=70, ndc=null){
+  const dir=camera.position.clone().sub(controls.target).normalize();
+  const c1=target.clone().add(dir.clone().multiplyScalar(dist));
+  const o1=target.clone();
+  if(ndc){
+    const tanHalf=Math.tan(THREE.MathUtils.degToRad(camera.fov/2));
+    const up=new THREE.Vector3(0,1,0);
+    const right=new THREE.Vector3().crossVectors(up,dir).normalize(); // camera-right
+    o1.add(right.multiplyScalar(-ndc.x*dist*tanHalf*camera.aspect));
+    o1.add(up.clone().multiplyScalar(-ndc.y*dist*tanHalf));
+  }
+  fly={t0:performance.now(),dur:900,c0:camera.position.clone(),c1,o0:controls.target.clone(),o1};
+}
+
+/* ---- panel ---- */
+const panel=document.getElementById('panel');
+
+/* ---- desc cross-references: highlight other genres mentioned in a description ---- */
+const _escH=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const _escR=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+// common-noun genre names: only link when they appear Capitalized exactly (avoids "a wave of", "soul of")
+const GREF_STRICT=new Set(['Wave','Breaks','Swing','Drone','Noise','Glitch','Soul','Boogie','Freestyle','Electro','Blues','Gospel','Trap','Drill']);
+const GREF_MAP={};   // lowercase escaped alias -> node
+for(const n of nodes) GREF_MAP[_escH(n.name).toLowerCase()]=n;
+GREF_MAP['hip-hop']=byId[Object.keys(byId).find(i=>byId[i].name==='Hip Hop')]||GREF_MAP['hip hop'];
+GREF_MAP['drum &amp; bass']=GREF_MAP['drum and bass'];
+GREF_MAP['dnb']=GREF_MAP['drum and bass'];
+const GREF_RE=new RegExp(Object.keys(GREF_MAP).sort((a,b)=>b.length-a.length).map(_escR).join('|'),'gi');
+const _bnd=c=>c===undefined||!/[A-Za-z0-9-]/.test(c);   // word boundary (hyphen counts as joined)
+function linkifyDesc(text, selfId){
+  const esc=_escH(text);
+  return esc.replace(GREF_RE,(m,off,str)=>{
+    if(!_bnd(str[off-1])||!_bnd(str[off+m.length])) return m;      // inside a word → skip
+    const g=GREF_MAP[m.toLowerCase()];
+    if(!g||g.id===selfId) return m;                                 // unknown or self → plain
+    if(GREF_STRICT.has(g.name)&&m!==g.name) return m;               // risky noun needs exact case
+    return `<span class="gref" data-g="${g.id}" style="color:${colorOf(g)}">${m}</span>`;
+  });
+}
+document.getElementById('p-desc').addEventListener('click',e=>{
+  const g=e.target?.dataset?.g;
+  if(g&&byId[g]) select(byId[g]);
+});
+
+function openPanel(n){
+  const color=colorOf(n);
+  document.getElementById('p-family-t').textContent=n.family.toUpperCase();
+  document.querySelector('#p-family .dot').style.cssText=`color:${color};background:${color}`;
+  document.getElementById('p-family').onclick=()=>enterFamily(n.familyId); // chip = its legend item
+  document.getElementById('p-name').textContent=n.name;
+  document.getElementById('p-year').textContent=n.year?`b. ${n.year}`:'';
+  const desc = typeof n.desc==='object' ? (n.desc[lang]||n.desc.en||'') : (n.desc||'');
+  document.getElementById('p-desc').innerHTML=linkifyDesc(desc, n.id);
+  const links=document.getElementById('p-links'); links.innerHTML='';
+  const parents=edges.filter(e=>e.to===n.id).map(e=>byId[e.from]);
+  const children=edges.filter(e=>e.from===n.id).map(e=>byId[e.to]);
+  const row=(g,tag,tagColor)=>{
+    const c=colorOf(g);
+    const d=document.createElement('div'); d.className='rel';
+    d.innerHTML=`<span class="arr" style="color:${tagColor}">${tag}</span><span class="dot" style="color:${c};background:${c}"></span><span>${g.name}</span>`;
+    d.onclick=()=>select(g);
+    links.appendChild(d);
+  };
+  parents.forEach(g=>row(g,L().from,'#ffd27d'));
+  children.forEach(g=>row(g,L().to,'#7de8ff'));
+  document.getElementById('p-rel-h').style.display=(parents.length+children.length)?'block':'none';
+  const songs=document.getElementById('p-songs'); songs.innerHTML='';
+  const emb=document.getElementById('p-embed');
+  const q=n.sq||n.name;   // sq = per-node disambiguated search query (e.g. "latin freestyle")
+  // genre-level search links live in the HEADER (they describe the genre, not one song)
+  document.getElementById('p-golinks').innerHTML=`
+      <a href="https://open.spotify.com/search/${encodeURIComponent(q)}" target="_blank">${L().spSearch}</a>
+      <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(q+' music mix')}" target="_blank">${L().ytSearch}</a>`;
+  // verified Spotify track ids (baked offline from a hand-checked playlist export); null = no perfect match
+  const renderEmbed=tid=>{
+    emb.innerHTML=`<iframe src="https://open.spotify.com/embed/track/${tid}?theme=0" loading="lazy"
+      allow="encrypted-media" style="width:100%;height:80px;border:0;border-radius:12px"></iframe>`;
+  };
+  // playable (Spotify) rows first, then YouTube rows — each group keeps its curated
+  // iconic-first order, so the first green row is the most iconic *available* track
+  const items=(n.songs||[]).map((s,i)=>({s, tid:n.songIds?.[i]||null}));
+  items.sort((a,b)=>(b.tid?1:0)-(a.tid?1:0));            // stable: preserves in-group order
+  items.forEach(({s,tid})=>{
+    const d=document.createElement('div');
+    const a=document.createElement('a');
+    a.textContent=s;
+    if(tid){
+      d.className='sp';                                  // green note → swaps the inline player
+      a.href='#'; a.title=L().playTip;
+      a.onclick=ev=>{ev.preventDefault(); renderEmbed(tid);
+        songs.querySelectorAll('.on').forEach(x=>x.classList.remove('on')); d.classList.add('on');};
+      d.appendChild(a);
+    }else{
+      a.target='_blank'; a.title=L().ytSearch;           // no perfect Spotify match → YouTube search
+      a.href='https://www.youtube.com/results?search_query='+encodeURIComponent(s);
+      d.appendChild(a);
+      const ext=document.createElement('span'); ext.className='ext'; ext.textContent='↗';
+      d.appendChild(ext);                                // visible "this jumps out" marker
+    }
+    d.onclick=ev=>{ if(ev.target!==a) a.click(); };      // whole row (icon incl.) is the hit area
+    songs.appendChild(d);
+  });
+  const firstId=items[0]?.tid||null;
+  const listenOn = !!(n.spotify||firstId);
+  document.getElementById('p-listen-h').style.display = listenOn?'':'none';
+  emb.style.display = listenOn?'':'none';
+  if(n.spotify){
+    emb.innerHTML=`<iframe src="https://open.spotify.com/embed/playlist/${n.spotify}?theme=0" loading="lazy" allow="encrypted-media"></iframe>`;
+  }else if(firstId){
+    renderEmbed(firstId);
+    songs.children[0]?.classList.add('on');
+  }else{
+    emb.innerHTML='';
+  }
+  document.getElementById('p-yt').innerHTML = n.youtube
+    ? `<a href="https://www.youtube.com/playlist?list=${n.youtube}" target="_blank">${L().yt}</a>` : '';
+  panel.classList.add('open');
+}
+function select(n){
+  selected=n;
+  controls.autoRotate=false;
+  clearFamilyFX(); // member labels/edges give way to lineage view; focusFam remembered for Esc
+  applySelection(n); openPanel(n);
+  tip.style.display='none';
+  // camera distance adapts to how far the lineage neighbours spread
+  let spread=60;
+  for(const e of edges){
+    if(e.from===n.id) spread=Math.max(spread, n.pos.distanceTo(byId[e.to].pos));
+    if(e.to===n.id) spread=Math.max(spread, n.pos.distanceTo(byId[e.from].pos));
+  }
+  const dist=Math.min(90+spread*1.05, 420);
+  // land the star in the space the panel leaves free
+  const ndc = innerWidth>760
+    ? {x:(Math.max(innerWidth-390,0)/2)/innerWidth*2-1, y:0}   // left of side panel
+    : {x:0, y:-(innerHeight*0.22)/innerHeight*2+1};            // above bottom sheet
+  flyTo(n.pos, dist, ndc);
+}
+function deselect(){ // one level up: star -> family -> overview
+  if(selected){
+    selected=null;
+    panel.classList.remove('open');
+    clearHighlight();
+    if(focusFam){
+      applyFamilyFocus(focusFam);
+      controls.autoRotate=true; controls.autoRotateSpeed=0.5;
+      flyTo(famMeta[focusFam].centroid, famDist(focusFam));
+    }else{
+      resetDim();
+      controls.autoRotate=true;
+      flyTo(new THREE.Vector3(0,0,0), 330);
+    }
+  }else if(focusFam){
+    exitFamily();
+  }
+}
+document.getElementById('p-close').onclick=deselect;
+addEventListener('keydown',e=>{if(e.key==='Escape')deselect();});
+
+/* ---- pointer ---- */
+let downAt=null;
+renderer.domElement.addEventListener('pointerdown',e=>downAt=[e.clientX,e.clientY]);
+renderer.domElement.addEventListener('pointerup',e=>{
+  if(!downAt) return;
+  const moved=Math.hypot(e.clientX-downAt[0],e.clientY-downAt[1]); downAt=null;
+  if(moved>5) return;
+  const n=pickNode(e.clientX,e.clientY);
+  if(n) select(n); else deselect();
+});
+renderer.domElement.addEventListener('pointermove',e=>{
+  hovered=pickNode(e.clientX,e.clientY);
+  if(hovered){
+    tip.style.display='block';
+    tip.style.left=(e.clientX+14)+'px'; tip.style.top=(e.clientY+10)+'px';
+    tip.innerHTML=`${hovered.name}<span class="yr">${hovered.year??''}</span>`;
+    renderer.domElement.style.cursor='pointer';
+  }else{
+    tip.style.display='none';
+    renderer.domElement.style.cursor='grab';
+  }
+});
+
+/* ---- toggles ---- */
+document.getElementById('b-veins').onclick=function(){
+  veins.visible=!veins.visible; this.classList.toggle('on',veins.visible);
+};
+document.getElementById('b-rings').onclick=function(){
+  ringGroup.visible=!ringGroup.visible;
+  ringLabels.forEach(l=>l.div.style.display=ringGroup.visible?'block':'none');
+  this.classList.toggle('on',ringGroup.visible);
+};
+
+/* ================= render loop ================= */
+const V=new THREE.Vector3();
+function project(pos,div,vis=true){
+  V.copy(pos).project(camera);
+  const hidden=V.z>1||!vis;
+  div.style.opacity=hidden?0:'';
+  div.style.pointerEvents=hidden?'none':'';
+  div.style.left=(V.x*0.5+0.5)*innerWidth+'px';
+  div.style.top=(-V.y*0.5+0.5)*innerHeight+'px';
+}
+/* de-cluttered layout for the big family labels: bigger/nearer families win,
+   labels whose screen box collides with an already-placed one fade out */
+const famCount={}; for(const n of nodes) famCount[n.familyId]=(famCount[n.familyId]||0)+1;
+const _lv=new THREE.Vector3();
+function layoutFamLabels(){
+  const cand=[];
+  for(const l of famLabels){
+    const vis = hoverFam ? l.fid===hoverFam : focusFam ? l.fid===focusFam : l.defaultOn;
+    _lv.copy(l.pos).project(camera);
+    if(!vis || _lv.z>1){ l.div.style.opacity=0; l.div.style.pointerEvents='none'; continue; }
+    const x=(_lv.x*0.5+0.5)*innerWidth, y=(-_lv.y*0.5+0.5)*innerHeight;
+    l.div.style.left=x+'px'; l.div.style.top=y+'px';
+    const focused = l.fid===hoverFam || l.fid===focusFam;
+    cand.push({l, x, y, w:(l.div.textContent.length*8.5+20), pri:(famCount[l.fid]||0)+(focused?9999:0)});
+  }
+  cand.sort((a,b)=>b.pri-a.pri);
+  const placed=[];
+  for(const c of cand){
+    let ok=true;
+    for(const p of placed){ if(Math.abs(c.x-p.x)<(c.w+p.w)/2 && Math.abs(c.y-p.y)<22){ ok=false; break; } }
+    c.l.div.style.opacity = ok?'':0;
+    c.l.div.style.pointerEvents = ok?'':'none';
+    if(ok) placed.push(c);
+  }
+}
+const ease=t=>t<0.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+let _frame=0;
+function tick(now){
+  requestAnimationFrame(tick);
+  if(fly){
+    const k=Math.min((now-fly.t0)/fly.dur,1), e=ease(k);
+    camera.position.lerpVectors(fly.c0,fly.c1,e);
+    controls.target.lerpVectors(fly.o0,fly.o1,e);
+    if(k>=1)fly=null;
+  }
+  controls.update();
+  // subtle breathing + distance-adaptive size (shrink glow up close so clusters don't merge)
+  const t=now*0.001;
+  _frame++;
+  if(!lite) beacons.material.opacity=0.48+0.2*Math.sin(t*0.9)*Math.sin(t*1.7);
+  const NEARD=60, FARD=200, MINF=0.40;   // <=60u → 40% size, >=200u → full size
+  const smul=p=>MINF+(1-MINF)*Math.min(1,Math.max(0,(camera.position.distanceTo(p)-NEARD)/(FARD-NEARD)));
+  for(let i=0;i<nodes.length;i+=1){
+    const n=nodes[i];
+    const boost=hoverFam ? (n.familyId===hoverFam?1.5:0.85)
+              : focusFam ? (n.familyId===focusFam?1.12:0.85) : 1;
+    const breathe = (selected||lite) ? 1 : (1+0.06*Math.sin(t*1.4+i*1.7));
+    n.sprite.scale.setScalar(n.baseScale*boost*breathe*smul(n.pos));
+  }
+  for(const e of echoList) e.sprite.scale.setScalar(5.5*smul(e.pos));
+  if(!lite || _frame%3===0) layoutFamLabels();   // greedy de-overlap → throttle when lite
+  famStarLabels.forEach(l=>project(l.pos,l.div));
+  nbLabels.forEach(l=>project(l.pos,l.div));
+  ringLabels.forEach(l=>{if(ringGroup.visible)project(l.pos,l.div);});
+  renderer.clear();
+  if(!lite){                                     // the two full-screen procedural shaders
+    galaxyMat.uniforms.uTime.value=t;
+    galaxyMat.uniforms.uStarSpeed.value=t*0.4/10.0;
+    holeMat.uniforms.uTime.value=t;
+    hole.quaternion.copy(camera.quaternion);     // billboard the core toward the camera
+    renderer.render(bgScene,bgCam);              // (lite falls through to the #app CSS gradient)
+  }
+  renderer.render(scene,camera);
+}
+requestAnimationFrame(tick);
+
+addEventListener('resize',()=>{
+  camera.aspect=innerWidth/innerHeight; camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth,innerHeight);
+  galaxyMat.uniforms.uRes.value.set(innerWidth,innerHeight);
+});
+
+/* ---- intro ---- */
+document.getElementById('loading').style.opacity=0;
+setTimeout(()=>document.getElementById('loading').remove(),900);
+flyTo(new THREE.Vector3(0,0,0),320);
+
+/* one-time immersive hint: appears after the fly-in, dismisses on first interaction */
+(function(){
+  const fh=document.getElementById('firsthint');
+  if(!fh) return;
+  const force=/hint/i.test(location.search+location.hash);   // open ?hint to always replay (for demos/video)
+  if(localStorage.getItem('mg-hint-seen') && !force){ fh.remove(); return; }
+  let done=false;
+  const show=setTimeout(()=>fh.classList.add('show'),1400);
+  const dismiss=()=>{
+    if(done) return; done=true;
+    clearTimeout(show); clearTimeout(auto);
+    if(!force) localStorage.setItem('mg-hint-seen','1');
+    fh.classList.remove('show');
+    setTimeout(()=>fh.remove(),900);
+    removeEventListener('pointerdown',dismiss,true);
+    removeEventListener('wheel',dismiss,true);
+    removeEventListener('keydown',dismiss,true);
+    removeEventListener('touchstart',dismiss,true);
+  };
+  const auto=setTimeout(dismiss,8000);
+  // only start listening for the dismissing interaction after it's actually shown
+  setTimeout(()=>{
+    addEventListener('pointerdown',dismiss,true);
+    addEventListener('wheel',dismiss,{capture:true,passive:true});
+    addEventListener('keydown',dismiss,true);
+    addEventListener('touchstart',dismiss,{capture:true,passive:true});
+  },1600);
+})();
+</script>
+</body>
+</html>
