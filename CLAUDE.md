@@ -37,9 +37,14 @@ musicmap.info; all data & prose are original (see Attribution).
   // principle in a fixed frame — ZH "围绕「X」展开——…" / EN "Built around X: …":
   // Ambient=SPACE/空间, Downtempo=SLOW GROOVE/慢律动, Electronica=LIVE PLAYING/真人演奏,
   // Experimental=TECHNIQUE/手法, Synth-Pop=the SONG/歌曲, Internet=ONLINE AESTHETICS/网络美学,
-  // Industrial=AGGRESSION/攻击性. Rule: the slot word carries what is UNIQUE to that family
-  // (Industrial's slot is AGGRESSION, not MACHINE — every family is machines); the body sentence
-  // carries the rest. Two deliberate parallels: "played, not programmed" / "songs, not DJ tracks".
+  // Industrial=AGGRESSION/攻击性 (ZH slot for Electronica is 「LIVE」, kept in English on purpose).
+  // Rule: the slot word carries what is UNIQUE to that family (Industrial's slot is AGGRESSION,
+  // not MACHINE — every family is machines); the body sentence carries the rest.
+  // ZH COPY RULE (author's voice, 2026-07): genre names and scene jargon stay in ENGLISH inside
+  // Chinese prose — House / Disco / Funk / Gospel / Reggae / Soul / Hip-Hop / rave / breakbeat /
+  // drum break / sub-bass / groove / growl / drop / breakdown / Sound System / four-on-the-floor.
+  // Only general musical vocabulary is Chinese (合成器/采样/鼓机/失真/人声/贝斯/底鼓/舞池/律动).
+  // Always put a space between CJK and Latin ("把 Disco 做成", not "把Disco做成").
 }
 ```
 

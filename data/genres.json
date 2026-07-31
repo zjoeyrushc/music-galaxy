@@ -13,8 +13,8 @@
    "tier": "electronic",
    "color": "#45e7ed",
    "blurb": {
-    "en": "Born in Chicago's warehouses: disco reborn as four-on-the-floor machine soul — the mother tongue of dance music.",
-    "zh": "生于芝加哥的仓库——迪斯科被鼓机重生为四拍到底的机器灵魂,舞曲世界的母语。"
+    "en": "Early-1980s Chicago: disco rebuilt on drum machines into four-on-the-floor dance music, the starting point for much of what followed.",
+    "zh": "源于 1980 年代初的芝加哥,用鼓机把 Disco 做成 four-on-the-floor 的舞曲,是后来很多舞曲的起点。"
    }
   },
   {
@@ -23,8 +23,8 @@
    "tier": "electronic",
    "color": "#6ad7f0",
    "blurb": {
-    "en": "The mirror-ball ancestor: orchestral funk built for the dancefloor, later accelerating into synthetic Hi-NRG.",
-    "zh": "镜面球时代的祖先——为舞池而生的管弦放克,后来加速成全合成的 Hi-NRG。"
+    "en": "1970s dancefloor music played by bands and string sections, later sped up and switched to synths as Hi-NRG.",
+    "zh": "源于 1970 年代由乐队和弦乐演奏的舞池音乐,后来提速、换成合成器,变成 Hi-NRG。"
    }
   },
   {
@@ -33,8 +33,8 @@
    "tier": "electronic",
    "color": "#45b3ed",
    "blurb": {
-    "en": "Detroit's Afro-futurist machine funk: stripped, hypnotic, forever pointed at the future.",
-    "zh": "Detroit 的非洲未来主义机器放克——极简、催眠,永远指向未来。"
+    "en": "1980s Detroit: minimal arrangements that move by repetition, born as an industrial city's vision of the future.",
+    "zh": "源于 1980 年代的底特律,编排极简、靠重复推进,最初是这座工业城市对未来的想象。"
    }
   },
   {
@@ -43,8 +43,8 @@
    "tier": "electronic",
    "color": "#6aadf0",
    "blurb": {
-    "en": "German-engineered hypnosis: long builds rising to euphoric melodic peaks, all for the moment of release.",
-    "zh": "德国工程的催眠术——漫长的铺垫堆向欣快的旋律顶点,一切只为释放的那一刻。"
+    "en": "Early-1990s Frankfurt: layered melody and long repetition to induce a trance state; a decade later the Dutch turned it into the breakdown-and-climax formula.",
+    "zh": "源于 1990 年代初的法兰克福,靠旋律叠加和长时间重复让人“出神”;十年后在荷兰变成 breakdown 加高潮的套路。"
    }
   },
   {
@@ -53,8 +53,8 @@
    "tier": "electronic",
    "color": "#457fed",
    "blurb": {
-    "en": "Rave pushed into the red — ever faster, harder, louder, from Rotterdam gabber to Tokyo's J-core.",
-    "zh": "把锐舞推进红区——更快、更硬、更响,从 Rotterdam 的 Gabber 到东京的 J-core。"
+    "en": "Distortion taken to the limit: faster, harder, louder, from Rotterdam gabber to Japan's J-core.",
+    "zh": "失真到极致,更快、更硬、更响的舞曲,从鹿特丹的 Gabber 一直到日本的 J-core。"
    }
   },
   {
@@ -63,8 +63,8 @@
    "tier": "electronic",
    "color": "#6a84f0",
    "blurb": {
-    "en": "The stadium-sized hard wing: hardstyle's pitched kicks standing between trance euphoria and hardcore muscle.",
-    "zh": "体育场规格的硬派一翼——Hardstyle 的调音底鼓,站在 Trance 的欣快与 Hardcore 的肌肉之间。"
+    "en": "Built around hardstyle and its signature kick, sitting between trance and hardcore in intensity.",
+    "zh": "以 Hardstyle 为核心的一派,标志的 Hardstyle Kick,硬度在 Trance 和 Hardcore 中间。"
    }
   },
   {
@@ -73,8 +73,8 @@
    "tier": "electronic",
    "color": "#454bed",
    "blurb": {
-    "en": "Funk breaks accelerated past 170 BPM over cavernous sub-bass — UK rave's fastest bloodline.",
-    "zh": "放克碎拍被加速到 170 以上,底下是深渊般的低音——英国锐舞最快的一支血脉。"
+    "en": "Breakbeats pushed past 170 BPM over deep sub-bass, the fastest branch of UK rave.",
+    "zh": "把 breakbeat 推到 170 BPM 以上,底下垫极低的 sub-bass,是英国 rave 里最快的一支。"
    }
   },
   {
@@ -83,8 +83,8 @@
    "tier": "electronic",
    "color": "#7b6af0",
    "blurb": {
-    "en": "American funk breaks as raw material, branching into UK rave and US street scenes — drum & bass took off from here.",
-    "zh": "以美国放克碎拍为原料,在英国锐舞与美国街头各自开枝——Drum & Bass 就是从这里加速飞出去的。"
+    "en": "Raw material: drum breaks from American funk records, grown into dance music in UK rave. Jungle and drum & bass both came out of here.",
+    "zh": "原料是美国 funk 唱片里的 drum break,在英国 rave 里长成舞曲;Jungle 和 Drum & Bass 都是从这里出去的。"
    }
   },
   {
@@ -93,8 +93,8 @@
    "tier": "electronic",
    "color": "#7445ed",
    "blurb": {
-    "en": "One machine binds this family — the Roland 808: electro-funk, Miami bass and the club sounds of Black American cities, one city one sound.",
-    "zh": "一台 Roland 808 串起全家——电气放克、Miami 低音与美国黑人城市的 club 之声,一城一音。"
+    "en": "808 bass and drum-machine programming from the local clubs of Black American cities. One city, one sound, sharing its origins with hip-hop.",
+    "zh": "808 低音加鼓机编排,出自美国黑人城市的本地舞厅,一座城一个声音,和 Hip-Hop 同源。"
    }
   },
   {
@@ -103,8 +103,8 @@
    "tier": "electronic",
    "color": "#a46af0",
    "blurb": {
-    "en": "One London continuum: pirate-radio soundsystem culture mutating every few years — garage, grime, dubstep and onward.",
-    "zh": "一条伦敦连续体——海盗电台与声音系统文化每隔几年变异一次:Garage、Grime、Dubstep 一脉相承。"
+    "en": "One London line running through pirate radio and soundsystem culture, changing shape every few years: garage, grime, dubstep.",
+    "zh": "伦敦海盗电台和 Sound System 文化里长出来的一条线,每几年换一次形态:Garage、Grime、Dubstep。"
    }
   },
   {
@@ -113,8 +113,8 @@
    "tier": "electronic",
    "color": "#ce6af0",
    "blurb": {
-    "en": "Dubstep's American festival mutation: brostep drops, trap EDM and future bass engineered for the main stage.",
-    "zh": "Dubstep 的美国音乐节变体——Brostep 的 drop、Trap EDM 与 Future Bass,为主舞台而造。"
+    "en": "Dubstep's American mutation: the bass moves from sub to midrange and twists into a distorted growl, and the whole track is a wait for the drop.",
+    "zh": "Dubstep 到美国的变种,贝斯从低频挪到中频、拧成失真的 growl,整首歌都在等 drop。"
    }
   },
   {
@@ -123,8 +123,8 @@
    "tier": "electronic",
    "color": "#dc45ed",
    "blurb": {
-    "en": "Built around SPACE: music as environment and atmosphere, where the pulse recedes into the background.",
-    "zh": "围绕「空间」展开——音乐作为环境与大气,律动退到幕后。"
+    "en": "Built around SPACE. Sound used to convey a scene, a mood, an atmosphere.",
+    "zh": "围绕「空间」展开,用声音表达某种场景、情绪或氛围。"
    }
   },
   {
@@ -133,8 +133,8 @@
    "tier": "electronic",
    "color": "#f06ae9",
    "blurb": {
-    "en": "Built around SLOW GROOVE: head-nod music made for sofas and headphones rather than dancefloors.",
-    "zh": "围绕「慢律动」展开——有 groove 却不为舞池,属于沙发与耳机的点头音乐。"
+    "en": "Built around SLOW GROOVE. Tempos around 80–100 BPM, made for listening rather than dancing.",
+    "zh": "围绕「慢律动」展开,速度落在 80–100 BPM 左右,注重聆听而不是舞动。"
    }
   },
   {
@@ -143,8 +143,8 @@
    "tier": "electronic",
    "color": "#ed45c9",
    "blurb": {
-    "en": "Built around LIVE PLAYING: played, not programmed — all the '-tronica' hybrids.",
-    "zh": "围绕「真人演奏」展开——乐手弹出来的,不是编出来的,一切 “-tronica” 融合。"
+    "en": "Built around LIVE PLAYING. Jazz, funk and folk musicians colliding with electronic production.",
+    "zh": "围绕「LIVE」展开,Jazz、Funk、Folk 音乐人与电子制作的碰撞。"
    }
   },
   {
@@ -153,8 +153,8 @@
    "tier": "electronic",
    "color": "#f06abf",
    "blurb": {
-    "en": "Built around TECHNIQUE: sound itself treated as raw material — glitch, noise, tape and code.",
-    "zh": "围绕「手法」展开——把声音本身当材料玩:故障、噪音、磁带与代码。"
+    "en": "Built around TECHNIQUE. Pushing at the edges of sound: spliced tape, glitches, appropriated samples, sustained tones…",
+    "zh": "围绕「手法」展开,探索声音的边界:剪磁带、故障、挪用采样、拉长持续音……"
    }
   },
   {
@@ -163,8 +163,8 @@
    "tier": "electronic",
    "color": "#ed4595",
    "blurb": {
-    "en": "Built around the SONG: singers and choruses — songs, not DJ tracks.",
-    "zh": "围绕「歌曲」展开——有主唱、有主歌副歌,不是给 DJ 放的曲目。"
+    "en": "Built around the SONG. The bands and singers who wrote pop songs on synthesizers from 1978 onward.",
+    "zh": "围绕「歌曲」展开,1978 年之后那批用合成器写流行歌的乐队和歌手。"
    }
   },
   {
@@ -173,8 +173,8 @@
    "tier": "electronic",
    "color": "#f06a96",
    "blurb": {
-    "en": "Built around ONLINE AESTHETICS: microgenres born online, united by a look and a feeling rather than a sound.",
-    "zh": "围绕「网络美学」展开——生于互联网的微流派,靠视觉与情绪而非声音结盟。"
+    "en": "Built around ONLINE AESTHETICS. Mostly nostalgic, and inseparable from a mood and a look.",
+    "zh": "围绕「网络美学」展开,怀旧居多,与情绪与视觉密不可分。"
    }
   },
   {
@@ -183,8 +183,8 @@
    "tier": "electronic",
    "color": "#ed4561",
    "blurb": {
-    "en": "Built around AGGRESSION: machine noise and factory rhythm, meant to confront.",
-    "zh": "围绕「攻击性」展开——机器噪音与工厂节奏,故意让人不舒服。"
+    "en": "Built around AGGRESSION. Clanging metal and machine noise, deliberately made to unsettle.",
+    "zh": "围绕「攻击性」展开,刻意用金属碰撞和机器噪音给听众带来“不适”。"
    }
   },
   {
@@ -193,8 +193,8 @@
    "tier": "root",
    "color": "#c5b163",
    "blurb": {
-    "en": "The improvising root: swing, blue notes and harmonic daring whose echoes reach house, drum & bass and beyond.",
-    "zh": "即兴的根——摇摆、蓝调音与和声冒险,回声一直传进 House 与 Drum & Bass。"
+    "en": "Black American music from the early 20th century, centred on improvisation and complex harmony. Electronic music has absorbed a great deal from it.",
+    "zh": "20 世纪初的美国黑人音乐,核心是即兴和复杂的和声,大量元素被电子音乐吸收。"
    }
   },
   {
@@ -203,8 +203,8 @@
    "tier": "root",
    "color": "#c18957",
    "blurb": {
-    "en": "The groove root: gospel fire and funk's downbeat that all dance music still stands on.",
-    "zh": "律动的根——福音的火与放克踩下的重拍,至今垫在所有舞曲脚下。"
+    "en": "The line running from blues and gospel into soul and funk, the source of almost all dance music's groove.",
+    "zh": "从 Blues、Gospel 一路走到 Soul 和 Funk 的这条线,几乎是所有舞曲的 groove 的根源。"
    }
   },
   {
@@ -213,8 +213,8 @@
    "tier": "root",
    "color": "#bf694f",
    "blurb": {
-    "en": "The block-party root: looped breaks, scratched records and rapping voices — half of electronic music's DNA.",
-    "zh": "街区派对的根——循环的碎拍、搓碟与说唱,占了电子乐一半的 DNA。"
+    "en": "Music formed at 1970s New York block parties: looping other people's drum breaks, scratching records and rapping over them. Electronic music's sampling culture is closely tied to it.",
+    "zh": "1970 年代纽约街区派对里成型的音乐,做法是循环别人的鼓点、搓碟,再加上说唱。电子乐的采样文化与其关联很深。"
    }
   },
   {
@@ -223,8 +223,8 @@
    "tier": "root",
    "color": "#bc5c5c",
    "blurb": {
-    "en": "The electric-guitar root: psychedelia, krautrock and post-punk lending machines their attitude.",
-    "zh": "电吉他的根——迷幻、Krautrock 与后朋克,把「态度」借给了机器。"
+    "en": "Here it is psychedelia, krautrock, post-punk and prog: the branches that first brought synthesizers and experimentation into popular music.",
+    "zh": "此处以迷幻、Krautrock、后朋克和前卫摇滚为主,它们最早把合成器和实验性带进流行音乐。"
    }
   },
   {
@@ -232,8 +232,8 @@
    "name": "Reggae & Sound System",
    "tier": "root",
    "blurb": {
-    "en": "The Jamaican root: sound systems, dub space and MC culture — the bass philosophy beneath the whole UK lineage.",
-    "zh": "牙买加的根——声音系统、Dub 的留白与 MC 文化,整个英国低音血脉脚下的哲学。"
+    "en": "The Jamaican line from ska through dub to dancehall, including its soundsystem and MC culture. British bass music is largely built on it.",
+    "zh": "牙买加从 Ska、Dub 再到 Dancehall 的一整条线,包括其中的 Sound System 和 MC 文化。英国的 Bass 音乐基本建立在这套东西上。"
    }
   },
   {
@@ -242,8 +242,8 @@
    "tier": "galaxy",
    "color": "#9dabbe",
    "blurb": {
-    "en": "A separate universe: centuries of art music whose minimalist wing quietly seeded ambient and techno.",
-    "zh": "另一个宇宙——数百年的艺术音乐,其简约主义一翼悄悄播种了 Ambient 与 Techno。"
+    "en": "The European art-music tradition, centuries old and separate from popular music. Its minimalism fed ambient and techno; its film scores fed synthwave.",
+    "zh": "独立于流行音乐之外的欧洲艺术音乐传统,有几百年历史。其中简约主义直接影响了 Ambient 和 Techno,电影配乐则影响了 Synthwave。"
    }
   },
   {
@@ -252,8 +252,8 @@
    "tier": "galaxy",
    "color": "#81b1a0",
    "blurb": {
-    "en": "A separate universe: the planet's folk and traditional musics, forever lending dance music new rhythms.",
-    "zh": "另一个宇宙——全球的民族与传统音乐,永远在借给舞曲新的节奏。"
+    "en": "A catch-all for folk and traditional music from around the world. Electronic music keeps taking rhythms from it; Goa trance and amapiano both came that way.",
+    "zh": "世界各地民族与传统音乐的统称。电子乐不断从这里取节奏,Goa Trance 和 Amapiano 都是这么来的。"
    }
   }
  ],
@@ -300,7 +300,7 @@
    },
    "desc": {
     "en": "House music was born in early-1980s Chicago, where DJs at clubs like the Warehouse stretched disco records with drum machines and stripped-down basslines. The result was a raw four-on-the-floor sound built on Roland rhythm boxes, at once mechanical and warm. Frankie Knuckles, later crowned the Godfather of House, turned these late-night experiments into a blueprint that reshaped dance music everywhere.",
-    "zh": "上世纪八十年代初,芝加哥的仓库俱乐部里诞生了House音乐。DJ们用鼓机和贝斯线改造Disco唱片,做出四四拍、粗粝又温暖的全新律动,被誉为House教父的Frankie Knuckles正是这场革命的核心人物。这种简洁而催眠的节奏很快席卷全球,成为几乎所有现代电子舞曲的共同源头。"
+    "zh": "上世纪八十年代初,芝加哥的仓库俱乐部里诞生了 House 音乐。DJ 们用鼓机和贝斯线改造 Disco 唱片,做出四四拍、粗粝又温暖的全新律动,被誉为 House 教父的 Frankie Knuckles 正是这场革命的核心人物。这种简洁而催眠的节奏很快席卷全球,成为几乎所有现代电子舞曲的共同源头。"
    },
    "songs": [
     "Frankie Knuckles – Your Love",
@@ -333,7 +333,7 @@
    },
    "desc": {
     "en": "Named after New York's Paradise Garage club, garage house grew up alongside Chicago house in the mid-1980s East Coast scene. It kept disco's lush strings, gospel-charged vocals and soulful piano chords, favoring uplifting songcraft over raw machine grooves. Larry Levan's marathon DJ sets defined its spirit, and groups like Ten City carried the sound into anthems that later inspired UK garage.",
-    "zh": "Garage House得名于纽约传奇俱乐部Paradise Garage,八十年代中期与Chicago House并肩成长。它保留了Disco的弦乐、Gospel式人声与Soul味的钢琴,比机器味十足的芝加哥之声更强调歌曲性与情感升华。驻场DJ Larry Levan的马拉松式打碟奠定了它的气质,这一脉后来还启发了英国的UK Garage。"
+    "zh": "Garage House 得名于纽约传奇俱乐部 Paradise Garage,八十年代中期与 Chicago House 并肩成长。它保留了 Disco 的弦乐、Gospel 式人声与 Soul 味的钢琴,比机器味十足的芝加哥之声更强调歌曲性与情感升华。驻场 DJ Larry Levan 的马拉松式打碟奠定了它的气质,这一脉后来还启发了英国的 UK Garage。"
    },
    "songs": [
     "Colonel Abrams – Trapped",
@@ -366,7 +366,7 @@
    },
    "desc": {
     "en": "Emerging from mid-1980s Chicago, deep house slowed the tempo and softened the edges of early house, folding in jazzy chords, warm analog pads and soulful vocals. Larry Heard, recording as Mr. Fingers, set the template with dreamlike tracks that felt introspective rather than frantic. Decades later its mellow, late-night atmosphere still anchors countless club rooms and chill playlists worldwide.",
-    "zh": "Deep House于八十年代中期出现在芝加哥,它放慢了节奏,加入Jazz和弦、温暖的模拟合成器铺底与深情人声,让House从狂热转向内省。Larry Heard以Mr. Fingers名义录制的作品如梦似幻,奠定了整个流派的模板。这种深夜氛围感十足的声音,至今仍是全球俱乐部与休闲歌单里的常客。"
+    "zh": "Deep House 于八十年代中期出现在芝加哥,它放慢了节奏,加入 Jazz 和弦、温暖的模拟合成器铺底与深情人声,让 House 从狂热转向内省。Larry Heard 以 Mr. Fingers 名义录制的作品如梦似幻,奠定了整个流派的模板。这种深夜氛围感十足的声音,至今仍是全球俱乐部与休闲歌单里的常客。"
    },
    "songs": [
     "Mr. Fingers – Can You Feel It",
@@ -399,7 +399,7 @@
    },
    "desc": {
     "en": "Acid house appeared in Chicago in the mid-1980s when producers began abusing the Roland TB-303 bass synthesizer, coaxing out its squelchy, liquid resonance. Phuture's 'Acid Tracks' crystallized the style, and by 1988 the sound had ignited Britain's rave explosion and the so-called Second Summer of Love. Hypnotic, repetitive and gleefully psychedelic, it remains one of dance music's most influential mutations.",
-    "zh": "Acid House诞生于八十年代中期的芝加哥,制作人把Roland TB-303贝斯合成器玩出了黏稠尖啸的迷幻音色。Phuture的《Acid Tracks》确立了范式,到一九八八年这股声浪点燃了英国锐舞狂潮,催生了所谓第二个爱之夏。它循环往复、致幻上头,是舞曲历史上影响最深远的变异之一。"
+    "zh": "Acid House 诞生于八十年代中期的芝加哥,制作人把 Roland TB-303 贝斯合成器玩出了黏稠尖啸的迷幻音色。Phuture 的《Acid Tracks》确立了范式,到一九八八年这股声浪点燃了英国 rave 狂潮,催生了所谓第二个爱之夏。它循环往复、致幻上头,是舞曲历史上影响最深远的变异之一。"
    },
    "songs": [
     "Phuture – Acid Tracks",
@@ -432,7 +432,7 @@
    },
    "desc": {
     "en": "Hip house fused rap vocals with pounding house beats in the late 1980s, developing simultaneously in Chicago and London. Fast Eddie and Tyree Cooper rhymed over jacking four-on-the-floor rhythms, while New York's Jungle Brothers scored a crossover hit with 'I'll House You'. Brash, party-focused and radio-friendly, the style briefly ruled dancefloors and paved the way for countless rap-dance hybrids.",
-    "zh": "Hip House在八十年代后期同时兴起于芝加哥与伦敦,它把说唱人声直接架在强劲的四四拍House节奏上。Fast Eddie与Tyree Cooper在跳跃的鼓点上押韵,纽约的Jungle Brothers则凭《I'll House You》红遍大西洋两岸。这种热闹直接的派对之声虽然流行期不长,却为后来无数说唱与舞曲的混血打开了大门。"
+    "zh": "Hip House 在八十年代后期同时兴起于芝加哥与伦敦,它把说唱人声直接架在强劲的四四拍 House 节奏上。Fast Eddie 与 Tyree Cooper 在跳跃的鼓点上押韵,纽约的 Jungle Brothers 则凭《I'll House You》红遍大西洋两岸。这种热闹直接的派对之声虽然流行期不长,却为后来无数说唱与舞曲的混血打开了大门。"
    },
    "songs": [
     "Fast Eddie – Yo Yo Get Funky",
@@ -465,7 +465,7 @@
    },
    "desc": {
     "en": "In the late 1980s Italian producers poured Mediterranean sunshine into house music, layering rolling piano riffs and euphoric diva vocals over crisp beats. Italo house lit up clubs at home and Britain's rave scene alike, where its piano anthems became closing-time staples. Black Box's chart-topping 'Ride on Time' took the sound worldwide and made unfiltered joy its lasting trademark.",
-    "zh": "八十年代末,意大利制作人为House注入了地中海式的阳光:滚动的钢琴连复段、高亢的女声与明快的节拍。Italo House不仅点亮了本土俱乐部,更在英国锐舞现场大放异彩,Piano House成了狂欢收尾的标配。Black Box的《Ride on Time》横扫各地排行榜,把这种纯粹的快乐带给了全世界。"
+    "zh": "八十年代末,意大利制作人为 House 注入了地中海式的阳光:滚动的钢琴连复段、高亢的女声与明快的节拍。Italo House 不仅点亮了本土俱乐部,更在英国 rave 现场大放异彩,Piano House 成了狂欢收尾的标配。Black Box 的《Ride on Time》横扫各地排行榜,把这种纯粹的快乐带给了全世界。"
    },
    "songs": [
     "Black Box – Ride on Time",
@@ -498,7 +498,7 @@
    },
    "desc": {
     "en": "Progressive house took shape in early-1990s Britain, stretching house music into longer, layered journeys that build and release tension gradually. Dubby basslines, tribal percussion and cinematic breakdowns replaced pop hooks, making it the natural language of marathon DJ sets. Sasha, whose 'Xpander' remains a landmark, helped turn the style into the signature sound of club nights from London to Ibiza.",
-    "zh": "Progressive House成形于九十年代初的英国,它把House拉伸成层层递进的漫长旅程,靠氛围铺垫与张力的积累释放取代直白的流行旋律,Dub式低音回响、部落打击乐与电影感的段落转换是其标志。Sasha的《Xpander》堪称里程碑,这种声音也成为从伦敦到Ibiza的传奇夜店和巨星DJ长套曲的通用语言。"
+    "zh": "Progressive House 成形于九十年代初的英国,它把 House 拉伸成层层递进的漫长旅程,靠氛围铺垫与张力的积累释放取代直白的流行旋律,Dub 式低音回响、部落打击乐与电影感的段落转换是其标志。Sasha 的《Xpander》堪称里程碑,这种声音也成为从伦敦到 Ibiza 的传奇夜店和巨星 DJ 长套曲的通用语言。"
    },
    "songs": [
     "Leftfield – Not Forgotten",
@@ -533,7 +533,7 @@
    },
    "desc": {
     "en": "Tech house splits the difference between techno's machine drive and house music's warm groove. Coalescing in mid-1990s London clubs and later flourishing in Ibiza, it favors rolling basslines, crisp minimal drums and hypnotic restraint over big melodies. Once a connoisseur's underground sound, artists like Green Velvet helped push it onto festival main stages, where it now dominates global DJ charts.",
-    "zh": "Tech House介于Techno的机械推进与House的温暖律动之间。它于九十年代中期在伦敦的俱乐部成形,随后在Ibiza发扬光大,以滚动的低音线、干净利落的极简鼓点和克制的催眠感取代宏大旋律。Green Velvet等人把这种原本属于地下的声音推上音乐节主舞台,如今它已是各大DJ榜单上的霸主。"
+    "zh": "Tech House 介于 Techno 的机械推进与 House 的温暖律动之间。它于九十年代中期在伦敦的俱乐部成形,随后在 Ibiza 发扬光大,以滚动的低音线、干净利落的极简鼓点和克制的催眠感取代宏大旋律。Green Velvet 等人把这种原本属于地下的声音推上音乐节主舞台,如今它已是各大 DJ 榜单上的霸主。"
    },
    "songs": [
     "Green Velvet – Flash",
@@ -564,7 +564,7 @@
    },
    "desc": {
     "en": "Ghetto house is Chicago house stripped to the bone: raw drum-machine tracks, blunt repetitive chants and tempos built for sweat-drenched dancing. Emerging from the city's South and West Side party scene in the late 1980s and defined by the Dance Mania label, DJ Deeon made minimalism sound explicit and fun, laying the groundwork for juke and footwork.",
-    "zh": "Ghetto House是被剥到只剩骨架的Chicago House:粗糙的鼓机节奏、直白重复的口号式人声,以及为汗流浃背的舞池准备的速度。它于八十年代末在芝加哥南区与西区的街头派对中兴起,由厂牌Dance Mania定型,DJ Deeon让极简变得放肆又好玩,也为日后的Juke与Footwork铺平了道路。"
+    "zh": "Ghetto House 是被剥到只剩骨架的 Chicago House:粗糙的鼓机节奏、直白重复的口号式人声,以及为汗流浃背的舞池准备的速度。它于八十年代末在芝加哥南区与西区的街头派对中兴起,由厂牌 Dance Mania 定型,DJ Deeon 让极简变得放肆又好玩,也为日后的 Juke 与 Footwork 铺平了道路。"
    },
    "songs": [
     "DJ Deeon – Freak Like Me",
@@ -595,7 +595,7 @@
    },
    "desc": {
     "en": "In the mid-1990s Parisian producers reimagined house through a filtered, disco-sampling lens, looping vintage funk grooves beneath pumping compression until they shimmered. Nicknamed the French touch, the style made global superstars of Daft Punk and delivered era-defining singles like Stardust's 'Music Sounds Better with You'. Glossy, nostalgic and irresistibly funky, it remains France's most celebrated electronic export.",
-    "zh": "九十年代中期,巴黎的制作人用滤波器和Disco采样重塑House:把老Funk唱片的律动切成循环,再用强烈的泵吸式压缩让它闪闪发光。这股French Touch令Daft Punk成为全球巨星,Stardust的《Music Sounds Better with You》更是时代金曲。华丽、怀旧又极度Funky,它是法国最引以为傲的音乐输出。"
+    "zh": "九十年代中期,巴黎的制作人用滤波器和 Disco 采样重塑 House:把老 Funk 唱片的律动切成循环,再用强烈的泵吸式压缩让它闪闪发光。这股 French Touch 令 Daft Punk 成为全球巨星,Stardust 的《Music Sounds Better with You》更是时代金曲。华丽、怀旧又极度 Funky,它是法国最引以为傲的音乐输出。"
    },
    "songs": [
     "Daft Punk – Da Funk",
@@ -628,7 +628,7 @@
    },
    "desc": {
     "en": "Microhouse shrank house music to its tiniest components in late-1990s Europe, especially Germany. Producers chopped vocals into syllables and built beats from clicks, pops and digital dust, keeping the groove while erasing nearly everything else. Labels like Perlon and Kompakt nurtured the scene, and Akufen's sample-collage classic 'Deck the House' showed how playful such radical minimalism could be.",
-    "zh": "Microhouse在九十年代末的欧洲、尤其是德国,把House拆解到最小颗粒:人声被切成音节,节拍由咔哒声、爆裂声与数字碎屑拼成,律动仍在,冗余全无。Perlon、Kompakt等厂牌滋养了这一场景,Akufen的采样拼贴名作《Deck the House》证明了极简也可以妙趣横生。"
+    "zh": "Microhouse 在九十年代末的欧洲、尤其是德国,把 House 拆解到最小颗粒:人声被切成音节,节拍由咔哒声、爆裂声与数字碎屑拼成,律动仍在,冗余全无。Perlon、Kompakt 等厂牌滋养了这一场景,Akufen 的采样拼贴名作《Deck the House》证明了极简也可以妙趣横生。"
    },
    "songs": [
     "Isolée – Beau Mot Plage",
@@ -661,7 +661,7 @@
    },
    "desc": {
     "en": "Electro house surfaced in the late 1990s and exploded in the mid-2000s, pairing house tempos with gritty saw-toothed basslines and stadium-sized drops. Benny Benassi's 'Satisfaction' announced the style, and later champions like Deadmau5 and Swedish House Mafia carried it into the EDM festival era. Loud, punchy and instantly recognizable, it became the gateway sound for a whole generation of ravers.",
-    "zh": "Electro House出现于九十年代末,并在千禧年代中期全面爆发:House的速度配上锯齿般粗粝的低音与体育场级的高潮段落。Benny Benassi的《Satisfaction》宣告了它的到来,随后Deadmau5、Swedish House Mafia把它带入电子音乐节的黄金时代。响亮、有冲击力、辨识度极高,它是整整一代锐舞青年的入门之声。"
+    "zh": "Electro House 出现于九十年代末,并在千禧年代中期全面爆发:House 的速度配上锯齿般粗粝的低音与体育场级的高潮段落。Benny Benassi 的《Satisfaction》宣告了它的到来,随后 Deadmau5、Swedish House Mafia 把它带入电子音乐节的黄金时代。响亮、有冲击力、辨识度极高,它是整整一代 rave 青年的入门之声。"
    },
    "songs": [
     "Benny Benassi – Satisfaction",
@@ -694,7 +694,7 @@
    },
    "desc": {
     "en": "Moombahton was born in 2009 when Washington, D.C. DJ Dave Nada slowed a Dutch house record to reggaeton tempo at a house party, discovering a sultry hybrid around 108 BPM. Its swaying dembow rhythm and EDM energy spread rapidly through blogs and clubs, with Dillon Francis and Major Lazer turning the happy accident into a worldwide movement that reshaped pop rhythms.",
-    "zh": "Moombahton诞生于二〇〇九年:华盛顿特区的DJ Dave Nada在派对上把一首Dutch House唱片降速到Reggaeton的节奏,意外造出约一百零八拍的慵懒混血之声。它摇摆的鼓点与电子舞曲的能量借助网络迅速扩散,Dillon Francis与Major Lazer把这个美丽的意外推成全球风潮,连流行乐的节奏语汇也被改写。"
+    "zh": "Moombahton 诞生于二〇〇九年:华盛顿特区的 DJ Dave Nada 在派对上把一首 Dutch House 唱片降速到 Reggaeton 的节奏,意外造出约一百零八拍的慵懒混血之声。它摇摆的鼓点与电子舞曲的能量借助网络迅速扩散,Dillon Francis 与 Major Lazer 把这个美丽的意外推成全球风潮,连流行乐的节奏语汇也被改写。"
    },
    "songs": [
     "Dave Nada – Moombahton",
@@ -729,7 +729,7 @@
    },
    "desc": {
     "en": "In late-1980s Britain, DJs began slowing acid house down and stretching it out, layering four-on-the-floor pulses beneath oceanic pads, spoken-word samples, and dub echo. Ambient house was made for the chill-out room rather than the dancefloor's center—psychedelic, weightless, and gently propulsive. The Orb perfected the formula, and their playful 1990 single Little Fluffy Clouds remains the style's defining transmission.",
-    "zh": "1980年代末的英国,一些DJ把Acid House的节奏放慢、拉长,在四拍底鼓之上铺陈海洋般的合成器音色、语音采样与Dub式回声,专为夜店里供人歇息的冷静房间而作。Ambient House是舞池边缘的音乐,让人漂浮而非狂舞。The Orb是集大成者,他们1990年的《Little Fluffy Clouds》至今仍是这一流派的名片。"
+    "zh": "1980 年代末的英国,一些 DJ 把 Acid House 的节奏放慢、拉长,在四拍底鼓之上铺陈海洋般的合成器音色、语音采样与 Dub 式回声,专为夜店里供人歇息的冷静房间而作。Ambient House 是舞池边缘的音乐,让人漂浮而非狂舞。The Orb 是集大成者,他们 1990 年的《Little Fluffy Clouds》至今仍是这一流派的名片。"
    },
    "songs": [
     "The Orb – Little Fluffy Clouds",
@@ -762,7 +762,7 @@
    },
    "desc": {
     "en": "Reggaeton grew from Spanish-language dancehall in late-1980s Panama, then took definitive shape in early-1990s Puerto Rico, where the relentless boom-ch-boom-chick dembow rhythm met hip hop attitude. Long an underground barrio sound traded on mixtapes, it exploded globally with Daddy Yankee's 2004 anthem Gasolina and has since reshaped mainstream pop across the Spanish-speaking world and far beyond it.",
-    "zh": "1980年代末,巴拿马的音乐人用西班牙语演绎牙买加Dancehall,Reggaetón由此萌芽;1990年代初它在波多黎各正式成形,标志性的Dembow节奏与Hip Hop的街头态度融为一体。它长期是贫民社区的地下之声,2004年Daddy Yankee的《Gasolina》使其火遍全球,从此重塑了西语世界乃至整个国际流行乐的版图。"
+    "zh": "1980 年代末,巴拿马的音乐人用西班牙语演绎牙买加 Dancehall,Reggaetón 由此萌芽;1990 年代初它在波多黎各正式成形,标志性的 Dembow 节奏与 Hip Hop 的街头态度融为一体。它长期是贫民社区的地下之声,2004 年 Daddy Yankee 的《Gasolina》使其火遍全球,从此重塑了西语世界乃至整个国际流行乐的版图。"
    },
    "songs": [
     "Daddy Yankee – Gasolina",
@@ -897,7 +897,7 @@
    },
    "desc": {
     "en": "Balearic beat took shape on the island of Ibiza in the late 1980s, defined by the eclectic, anything-goes sets spun at the Amnesia nightclub. It blends deep house with post-disco, Mediterranean melodies, Europop and even bossa nova into a warm, sun-soaked mood suited to open-air dancing. DJ Alfredo, credited as the father of the sound, inspired the British acid-house pioneers who carried it home.",
-    "zh": "Balearic Beat 于 1980 年代末在西班牙的伊比萨岛成形,以 Amnesia 夜店里那种兼容并蓄、无所不包的选曲风格著称。它把 deep house 与 post-disco、地中海旋律、Europop 甚至 bossa nova 融为一体,营造出温暖、洒满阳光的氛围,特别适合露天起舞。被誉为这一声音之父的 DJ Alfredo,启发了随后把它带回英国的锐舞先驱们。"
+    "zh": "Balearic Beat 于 1980 年代末在西班牙的伊比萨岛成形,以 Amnesia 夜店里那种兼容并蓄、无所不包的选曲风格著称。它把 deep house 与 post-disco、地中海旋律、Europop 甚至 bossa nova 融为一体,营造出温暖、洒满阳光的氛围,特别适合露天起舞。被誉为这一声音之父的 DJ Alfredo,启发了随后把它带回英国的 rave 先驱们。"
    },
    "songs": [
     "Electra – Jibaro",
@@ -996,7 +996,7 @@
    },
    "desc": {
     "en": "Kwaito took shape in early-1990s Soweto, South Africa, as the sound of the first post-apartheid generation. It slows imported house music to a laid-back tempo, adding deep synthesized basslines, drum-machine grooves, and conversational vocals in Zulu, Sotho and other local tongues. Pioneered by artists such as Arthur Mafokate and Mandoza, it became a defining township cultural movement.",
-    "zh": "Kwaito 于1990年代初诞生于南非约翰内斯堡的 Soweto,是种族隔离结束后第一代年轻人的声音。它把外来的 House 音乐放慢到慵懒的节奏,加入深沉的合成器贝斯、鼓机节拍,以及用祖鲁语、索托语等本地语言念白般的人声。在 Arthur Mafokate、Mandoza 等艺人的推动下,它成为南非黑人城镇极具代表性的文化运动。"
+    "zh": "Kwaito 于 1990 年代初诞生于南非约翰内斯堡的 Soweto,是种族隔离结束后第一代年轻人的声音。它把外来的 House 音乐放慢到慵懒的节奏,加入深沉的合成器贝斯、鼓机节拍,以及用祖鲁语、索托语等本地语言念白般的人声。在 Arthur Mafokate、Mandoza 等艺人的推动下,它成为南非黑人城镇极具代表性的文化运动。"
    },
    "songs": [
     "Arthur Mafokate – Kaffir",
@@ -1029,7 +1029,7 @@
    },
    "desc": {
     "en": "Italo disco flowered in Italy around 1980, keeping disco's romance alive after America declared it dead. Cheap drum machines, arpeggiated synthesizer basslines, dreamy melodies, and charmingly accented English vocals gave it a naive, cosmic glamour. Producer Giorgio Moroder's electronic disco pointed the way, and hits like Gazebo's 'I Like Chopin' swept Europe, later inspiring house pioneers in Chicago and Detroit techno alike.",
-    "zh": "1980 年前后,当美国宣告迪斯科已死,意大利人却让它的浪漫延续了下去,Italo Disco 就此绽放。廉价鼓机、琶音合成器贝斯线、如梦似幻的旋律,加上带着可爱口音的英语演唱,构成一种天真而宇宙感十足的华丽。制作人 Giorgio Moroder 的电子迪斯科指明方向,Gazebo 的 I Like Chopin 等金曲席卷欧洲,日后连芝加哥浩室与底特律 Techno 的先驱都从中汲取灵感。"
+    "zh": "1980 年前后,当美国宣告 Disco 已死,意大利人却让它的浪漫延续了下去,Italo Disco 就此绽放。廉价鼓机、琶音合成器贝斯线、如梦似幻的旋律,加上带着可爱口音的英语演唱,构成一种天真而宇宙感十足的华丽。制作人 Giorgio Moroder 的电子 Disco 指明方向,Gazebo 的 I Like Chopin 等金曲席卷欧洲,日后连芝加哥 House 与底特律 Techno 的先驱都从中汲取灵感。"
    },
    "songs": [
     "Kano – I'm Ready",
@@ -1062,7 +1062,7 @@
    },
    "desc": {
     "en": "Hi-NRG surged out of late-1970s San Francisco and London, accelerating disco into a faster, fully electronic pulse built on octave-jumping synth basslines and relentless energy. Born in gay club culture, it prized euphoria, sweat, and soaring vocals over subtlety. Producer Patrick Cowley's work with Sylvester defined the blueprint, and the style later shaped Italo disco, Eurobeat, and the Stock Aitken Waterman pop machine.",
-    "zh": "七十年代末,Hi-NRG 从旧金山和伦敦喷涌而出:它把迪斯科加速,变成完全电子化的脉动,标志是八度跳跃的合成器贝斯线和一往无前的能量。它诞生于同志俱乐部文化,追求汗水、狂喜与高亢的歌声。制作人 Patrick Cowley 与歌手 Sylvester 的合作定下蓝图,这种风格后来深刻影响了 Italo Disco、Eurobeat 和英国的流行金曲工厂。"
+    "zh": "七十年代末,Hi-NRG 从旧金山和伦敦喷涌而出:它把 Disco 加速,变成完全电子化的脉动,标志是八度跳跃的合成器贝斯线和一往无前的能量。它诞生于同志俱乐部文化,追求汗水、狂喜与高亢的歌声。制作人 Patrick Cowley 与歌手 Sylvester 的合作定下蓝图,这种风格后来深刻影响了 Italo Disco、Eurobeat 和英国的流行金曲工厂。"
    },
    "songs": [
     "Sylvester – You Make Me Feel (Mighty Real)",
@@ -1095,7 +1095,7 @@
    },
    "desc": {
     "en": "After disco's commercial collapse in 1979, New York's underground kept dancing but stripped the sound down: leaner grooves, dub-influenced mixing, drum machines, and rubbery boogie basslines in place of orchestral excess. Club figures like Larry Levan at the Paradise Garage shaped its aesthetic, and its electronic experiments flowed directly into house and techno. D Train's You're the One for Me typifies the era.",
-    "zh": "1979年Disco在美国主流市场崩盘后,纽约的地下舞池并未停摆,而是给声音做减法:更精干的律动、受Dub影响的混音手法、鼓机与弹性十足的Boogie贝斯线取代了繁复的管弦乐。Paradise Garage俱乐部的传奇人物Larry Levan塑造了这一时期的审美,其电子化实验直接汇入了日后的House与Techno。"
+    "zh": "1979 年 Disco 在美国主流市场崩盘后,纽约的地下舞池并未停摆,而是给声音做减法:更精干的律动、受 Dub 影响的混音手法、鼓机与弹性十足的 Boogie 贝斯线取代了繁复的管弦乐。Paradise Garage 俱乐部的传奇人物 Larry Levan 塑造了这一时期的审美,其电子化实验直接汇入了日后的 House 与 Techno。"
    },
    "songs": [
     "D Train – You're the One for Me",
@@ -1128,7 +1128,7 @@
    },
    "desc": {
     "en": "Eurodance blossomed across late-1980s and early-1990s Europe, welding house and hi-NRG beats to rap verses, soaring diva choruses and glittering synth hooks. Built for radio as much as for clubs, it produced an avalanche of continent-conquering hits from acts like Snap!, 2 Unlimited and Haddaway. Relentlessly upbeat and unashamedly commercial, it defined the sound of 1990s European pop dancefloors.",
-    "zh": "Eurodance在八十年代末至九十年代初的欧洲遍地开花,它把House与Hi-NRG的节拍、说唱段落、嘹亮的女声副歌和闪亮的合成器旋律焊接在一起,既为电台也为舞池而生。Snap!、2 Unlimited、Haddaway等组合制造了一波波席卷全欧的金曲,乐观直白的旋律定义了九十年代欧洲流行舞池的面貌。"
+    "zh": "Eurodance 在八十年代末至九十年代初的欧洲遍地开花,它把 House 与 Hi-NRG 的节拍、说唱段落、嘹亮的女声副歌和闪亮的合成器旋律焊接在一起,既为电台也为舞池而生。Snap!、2 Unlimited、Haddaway 等组合制造了一波波席卷全欧的金曲,乐观直白的旋律定义了九十年代欧洲流行舞池的面貌。"
    },
    "songs": [
     "Snap! – Rhythm Is a Dancer",
@@ -1161,7 +1161,7 @@
    },
    "desc": {
     "en": "Disco rose from Black, Latino, and gay club scenes in early-1970s Philadelphia and New York, fusing funk grooves with lush orchestration into a steady four-on-the-floor heartbeat. By 1977's Saturday Night Fever it had conquered the world, and its DJ culture and dance-first ethos seeded virtually all later club music. Donna Summer's I Feel Love pointed straight toward the electronic future.",
-    "zh": "Disco于1970年代初兴起于费城与纽约的黑人、拉丁裔及同志俱乐部,把Funk的律动与华丽的弦乐编排融进稳定的四拍底鼓。1977年电影《Saturday Night Fever》将它推向全球,而它的DJ文化与为跳舞而生的理念,更是几乎所有后世俱乐部音乐的源头。Donna Summer的《I Feel Love》直接预示了电子化的未来。"
+    "zh": "Disco 于 1970 年代初兴起于费城与纽约的黑人、拉丁裔及同志俱乐部,把 Funk 的律动与华丽的弦乐编排融进稳定的四拍底鼓。1977 年电影《Saturday Night Fever》将它推向全球,而它的 DJ 文化与为跳舞而生的理念,更是几乎所有后世俱乐部音乐的源头。Donna Summer 的《I Feel Love》直接预示了电子化的未来。"
    },
    "songs": [
     "Donna Summer – I Feel Love",
@@ -1194,7 +1194,7 @@
    },
    "desc": {
     "en": "Freestyle exploded across early-1980s New York, New Jersey and Miami, created largely by Latin and Italian-American youth. Blending electro's drum-machine beats and Miami bass with synth-pop melodies and Latin percussion, it filled dance floors with tracks like Shannon's Let the Music Play. This danceable electro-pop bridged post-disco and later house, shaping the syncopated 808 rhythms and emotive vocals of 1980s club culture.",
-    "zh": "Freestyle 于1980年代初在纽约、新泽西与迈阿密爆发,主要由拉丁裔和意大利裔青年创造。它把 electro 的鼓机节拍、Miami bass 与合成器流行旋律、拉丁打击乐糅合在一起,用 Shannon 的《Let the Music Play》等曲目点燃舞池。这种适合起舞的电子流行乐衔接了 post-disco 与后来的 house,塑造了1980年代俱乐部文化中切分的 808 律动与充满情感的人声。"
+    "zh": "Freestyle 于 1980 年代初在纽约、新泽西与迈阿密爆发,主要由拉丁裔和意大利裔青年创造。它把 electro 的鼓机节拍、Miami bass 与合成器流行旋律、拉丁打击乐糅合在一起,用 Shannon 的《Let the Music Play》等曲目点燃舞池。这种适合起舞的电子流行乐衔接了 post-disco 与后来的 house,塑造了 1980 年代俱乐部文化中切分的 808 律动与充满情感的人声。"
    },
    "songs": [
     "Shannon – Let the Music Play",
@@ -1230,7 +1230,7 @@
    },
    "desc": {
     "en": "Nu-disco emerged in mid-1990s Britain, reviving the warmth of 1970s disco through modern house production. Built on four-on-the-floor grooves, live bass and guitar, and lush synthesizers, it favors organic, danceable textures over raw electronics. After a strong 2010s revival, Daft Punk's 'Get Lucky,' featuring Chic guitarist Nile Rodgers, became its defining crossover moment.",
-    "zh": "Nu-disco 兴起于1990年代中期的英国,把1970年代 Disco 的温暖质感与现代 House 的制作手法融合。它以四四拍节奏为骨架,大量使用真实的贝斯、吉他与丰富的合成器音色,追求有机、律动而适合舞池的声响,而非冷硬的电子音。进入2010年代后它迎来复兴,Daft Punk 与 Chic 吉他手 Nile Rodgers 合作的《Get Lucky》成为其最具代表性的跨界名曲。"
+    "zh": "Nu-disco 兴起于 1990 年代中期的英国,把 1970 年代 Disco 的温暖质感与现代 House 的制作手法融合。它以四四拍节奏为骨架,大量使用真实的贝斯、吉他与丰富的合成器音色,追求有机、律动而适合舞池的声响,而非冷硬的电子音。进入 2010 年代后它迎来复兴,Daft Punk 与 Chic 吉他手 Nile Rodgers 合作的《Get Lucky》成为其最具代表性的跨界名曲。"
    },
    "songs": [
     "Lindstrøm – I Feel Space",
@@ -1263,7 +1263,7 @@
    },
    "desc": {
     "en": "Eurobeat is a high-energy dance style rooted in mid-1980s Britain and refined in Italy from the late 1980s. Descending from Hi-NRG and Italo disco, it pairs driving octave basslines with dense, layered synth riffs and soaring vocals. Though it faded in the West, Japan embraced it, and Dave Rodgers became a genre figurehead through anime like Initial D.",
-    "zh": "Eurobeat 是一种高能量的舞曲,1980年代中期发源于英国,并在1980年代末的意大利发展成熟。它承袭 Hi-NRG 与 Italo Disco,以强劲的八度贝斯、层层叠加的密集合成器旋律和高亢的人声为特征。虽然在欧美逐渐式微,却在日本大受欢迎,制作人 Dave Rodgers 更凭借《头文字D》等动画配乐成为该流派的标志人物。"
+    "zh": "Eurobeat 是一种高能量的舞曲,1980 年代中期发源于英国,并在 1980 年代末的意大利发展成熟。它承袭 Hi-NRG 与 Italo Disco,以强劲的八度贝斯、层层叠加的密集合成器旋律和高亢的人声为特征。虽然在欧美逐渐式微,却在日本大受欢迎,制作人 Dave Rodgers 更凭借《头文字 D》等动画配乐成为该流派的标志人物。"
    },
    "songs": [
     "Dave Rodgers – Deja Vu",
@@ -1296,7 +1296,7 @@
    },
    "desc": {
     "en": "In mid-1980s Detroit, three high-school friends — Juan Atkins, Derrick May and Kevin Saunderson — fused funk's groove with the cold precision of European synth music, imagining a hi-tech future for their post-industrial city. Built on drum machines and spare, soulful melodies, Detroit techno became the blueprint for global techno culture; May's ecstatic 'Strings of Life' remains its defining anthem.",
-    "zh": "上世纪八十年代中期,底特律郊区的三位高中好友 Juan Atkins、Derrick May 和 Kevin Saunderson,把放克的律动与欧洲合成器音乐的冷峻质感融为一体,用鼓机描绘这座衰落工业城市的未来图景。这种简洁而富有灵魂的机器舞曲,日后成为全球 Techno 文化的源头,《Strings of Life》至今仍被奉为传世经典。"
+    "zh": "上世纪八十年代中期,底特律郊区的三位高中好友 Juan Atkins、Derrick May 和 Kevin Saunderson,把 Funk 的律动与欧洲合成器音乐的冷峻质感融为一体,用鼓机描绘这座衰落工业城市的未来图景。这种简洁而富有灵魂的机器舞曲,日后成为全球 Techno 文化的源头,《Strings of Life》至今仍被奉为传世经典。"
    },
    "songs": [
     "Rhythim Is Rhythim – Strings of Life",
@@ -1395,7 +1395,7 @@
    },
    "desc": {
     "en": "Minimal techno strips the genre to bare essentials: a locked groove, a handful of percussive elements, and micro-changes that unfold hypnotically over time. Rooted in early-1990s Detroit and Berlin, it answered rave's excess with austerity. Robert Hood's 1994 album 'Minimal Nation' set the template, while Richie Hawtin's Plastikman project carried the reduced aesthetic to clubs and festivals worldwide.",
-    "zh": "九十年代初,当锐舞音乐愈发喧闹浮夸时,底特律与柏林的制作人反其道而行,把 Techno 削减到只剩最核心的律动:一条循环、几件打击乐器,加上缓慢累积的细微变化,产生催眠般的吸引力。Robert Hood 的专辑《Minimal Nation》奠定了范式,Richie Hawtin 则以 Plastikman 名义把极简美学带向全球舞池。"
+    "zh": "九十年代初,当 rave 音乐愈发喧闹浮夸时,底特律与柏林的制作人反其道而行,把 Techno 削减到只剩最核心的律动:一条循环、几件打击乐器,加上缓慢累积的细微变化,产生催眠般的吸引力。Robert Hood 的专辑《Minimal Nation》奠定了范式,Richie Hawtin 则以 Plastikman 名义把极简美学带向全球舞池。"
    },
    "songs": [
     "Robert Hood – Minus",
@@ -1463,7 +1463,7 @@
    },
    "desc": {
     "en": "Industrial techno grafts the grinding textures, noise and dystopian mood of industrial music onto techno's four-to-the-floor engine. Coalescing in the late 1980s and early 1990s, it was forged into an uncompromising UK strain by Birmingham's Downwards label, home of Surgeon and Regis. Distorted kicks, metallic percussion and warehouse-scale bleakness define it, and a 2010s revival made it a dark staple of Berlin clubbing.",
-    "zh": "Industrial Techno 把工业音乐的噪声质感与末世氛围,焊接到 Techno 的四拍引擎上:失真的底鼓、金属般的打击乐、仓库空间般的冷酷回响。它成形于八九十年代之交,英国伯明翰厂牌 Downwards 旗下的 Surgeon 与 Regis 塑造了其毫不妥协的路线,2010年代的复兴浪潮更令它成为柏林夜店文化的黑暗支柱。"
+    "zh": "Industrial Techno 把 Industrial 音乐的噪声质感与末世氛围,焊接到 Techno 的四拍引擎上:失真的底鼓、金属般的打击乐、仓库空间般的冷酷回响。它成形于八九十年代之交,英国伯明翰厂牌 Downwards 旗下的 Surgeon 与 Regis 塑造了其毫不妥协的路线,2010 年代的复兴浪潮更令它成为柏林夜店文化的黑暗支柱。"
    },
    "songs": [
     "Surgeon – Magneze",
@@ -1494,7 +1494,7 @@
    },
    "desc": {
     "en": "Hard techno cranks tempo, distortion and percussive aggression far beyond club techno's comfort zone. Its German 'schranz' strain — a term coined by DJ Chris Liebing — ruled the late-1990s and 2000s scene with pounding loops and grinding filtered noise, while Chicago's DJ Rush added raw vocal energy. A 2020s social-media-fuelled revival returned the style to festival main stages at ever-higher BPMs.",
-    "zh": "Hard Techno 把速度、失真与打击乐的攻击性推向极限,德语圈称之为 Schranz,这一叫法源自德国 DJ Chris Liebing。上世纪九十年代末至二十一世纪初,它以碾压式的循环节奏与咆哮的滤波噪声统治德国硬派舞池,芝加哥的 DJ Rush 亦是标志人物。2020年代,它借社交媒体热潮以更快的速度重回音乐节主舞台。"
+    "zh": "Hard Techno 把速度、失真与打击乐的攻击性推向极限,德语圈称之为 Schranz,这一叫法源自德国 DJ Chris Liebing。上世纪九十年代末至二十一世纪初,它以碾压式的循环节奏与咆哮的滤波噪声统治德国硬派舞池,芝加哥的 DJ Rush 亦是标志人物。2020 年代,它借社交媒体热潮以更快的速度重回音乐节主舞台。"
    },
    "songs": [
     "DJ Rush – Motherfucking Bass",
@@ -1555,7 +1555,7 @@
    },
    "desc": {
     "en": "Bleep techno, also called bleep and bass, emerged in Yorkshire, northern England, around 1989. Pairing minimalist electro-style synth 'bleeps' with deep sub-bass borrowed from dub and reggae soundsystems, it became arguably Britain's first homegrown dance style. Warp Records was its epicentre, releasing defining tracks by LFO, Sweet Exorcist and Nightmares on Wax before the sound peaked around 1991.",
-    "zh": "Bleep Techno(又称 bleep and bass)约于 1989 年诞生于英格兰北部的约克郡。它把极简的 electro 风格合成器\"哔哔\"音色,同借自 dub 与雷鬼音响系统的深沉次低音结合起来,可以说是英国本土第一种舞曲风格。厂牌 Warp Records 是它的中心,发行了 LFO、Sweet Exorcist 与 Nightmares on Wax 等人的代表作,声音在 1991 年前后达到顶峰。"
+    "zh": "Bleep Techno(又称 bleep and bass)约于 1989 年诞生于英格兰北部的约克郡。它把极简的 electro 风格合成器\"哔哔\"音色,同借自 dub 与 Reggae 音响系统的深沉次低音结合起来,可以说是英国本土第一种舞曲风格。厂牌 Warp Records 是它的中心,发行了 LFO、Sweet Exorcist 与 Nightmares on Wax 等人的代表作,声音在 1991 年前后达到顶峰。"
    },
    "songs": [
     "LFO – LFO",
@@ -1588,7 +1588,7 @@
    },
    "desc": {
     "en": "Trance emerged around 1990 in Germany and neighboring Western Europe, spinning techno's drive and house's pulse into long hypnotic builds and emotional melodic peaks. Frankfurt and Berlin clubs incubated the sound, with Age of Love and Jam & Spoon supplying early landmarks. Its cathartic formula of tension, breakdown and release made it one of the world's most beloved dance styles.",
-    "zh": "Trance约在一九九〇年前后兴起于德国及西欧邻国,它把Techno的推进感与House的脉动拉长为催眠式的铺垫和情绪化的旋律高潮。法兰克福与柏林的俱乐部孕育了这种声音,Age of Love与Jam & Spoon留下了早期里程碑。积蓄与释放交替的宣泄公式,让它成为九十年代以来最受喜爱的舞曲类型之一。"
+    "zh": "Trance 约在一九九〇年前后兴起于德国及西欧邻国,它把 Techno 的推进感与 House 的脉动拉长为催眠式的铺垫和情绪化的旋律高潮。法兰克福与柏林的俱乐部孕育了这种声音,Age of Love 与 Jam & Spoon 留下了早期里程碑。积蓄与释放交替的宣泄公式,让它成为九十年代以来最受喜爱的舞曲类型之一。"
    },
    "songs": [
     "Age of Love – The Age of Love",
@@ -1621,7 +1621,7 @@
    },
    "desc": {
     "en": "Progressive trance rose in the mid-1990s, mostly in Britain, smoothing trance's euphoric peaks into deeper, groove-led journeys borrowed from progressive house. Labels like Platipus and Hooj Choons shaped its rolling basslines and slow-burning atmospheres, while BT's 'Flaming June' captured its bittersweet glow. By the decade's end this polished sound was everywhere, defining superclub culture around the world.",
-    "zh": "Progressive Trance在九十年代中期主要于英国成形,它削平了Trance过于亢奋的棱角,借鉴Progressive House的思路,用滚动低音与缓慢升温的氛围铺陈出更深邃的旅程。Platipus、Hooj Choons等厂牌塑造了它的质感,BT的《Flaming June》是其代表作。到九十年代末,这种精致声响已成为全球超级俱乐部的主旋律。"
+    "zh": "Progressive Trance 在九十年代中期主要于英国成形,它削平了 Trance 过于亢奋的棱角,借鉴 Progressive House 的思路,用滚动低音与缓慢升温的氛围铺陈出更深邃的旅程。Platipus、Hooj Choons 等厂牌塑造了它的质感,BT 的《Flaming June》是其代表作。到九十年代末,这种精致声响已成为全球超级俱乐部的主旋律。"
    },
    "songs": [
     "BT – Flaming June",
@@ -1654,7 +1654,7 @@
    },
    "desc": {
     "en": "Goa trance crystallized in the early 1990s at beach parties on India's Goa coast, where traveling DJs melded acid squelch, EBM muscle and Eastern melodic mysticism into swirling psychedelic marathons. Designed for all-night dancing under open skies, it favored layered arpeggios and spiritual overtones. Astral Projection and Man With No Name defined its golden mid-1990s era.",
-    "zh": "Goa Trance于九十年代初在印度果阿海滩的派对上成型:云游四方的DJ把Acid音色、EBM的力量感与东方旋律的神秘主义,搅拌成漩涡般的迷幻长旅。它为星空下彻夜起舞而生,层叠的琶音与灵性氛围是其标志。Astral Projection与Man With No Name定义了九十年代中期的黄金时代。"
+    "zh": "Goa Trance 于九十年代初在印度果阿海滩的派对上成型:云游四方的 DJ 把 Acid 音色、EBM 的力量感与东方旋律的神秘主义,搅拌成漩涡般的迷幻长旅。它为星空下彻夜起舞而生,层叠的琶音与灵性氛围是其标志。Astral Projection 与 Man With No Name 定义了九十年代中期的黄金时代。"
    },
    "songs": [
     "Astral Projection – Mahadeva",
@@ -1687,7 +1687,7 @@
    },
    "desc": {
     "en": "Hard trance took shape in early-1990s Belgium, Germany and the Netherlands, cranking up tempo, kick-drum weight and acid aggression while keeping trance's melodic hooks. Frankfurt's club scene and labels pushed its pounding, hoover-laced sound across Europe, and it later fed directly into hardstyle. Scot Project's 'U (I Got a Feeling)' remains one of its most instantly recognizable anthems.",
-    "zh": "Hard Trance九十年代初在比利时、德国与荷兰淬炼成形:更快的速度、更重的底鼓、更凶悍的Acid音色,却仍保留Trance的旋律钩子。法兰克福的俱乐部与厂牌把这种轰鸣之声推向全欧,它后来更直接催生了Hardstyle。Scot Project的《U (I Got a Feeling)》至今仍是辨识度最高的战歌之一。"
+    "zh": "Hard Trance 九十年代初在比利时、德国与荷兰淬炼成形:更快的速度、更重的底鼓、更凶悍的 Acid 音色,却仍保留 Trance 的旋律钩子。法兰克福的俱乐部与厂牌把这种轰鸣之声推向全欧,它后来更直接催生了 Hardstyle。Scot Project 的《U (I Got a Feeling)》至今仍是辨识度最高的战歌之一。"
    },
    "songs": [
     "Commander Tom – Are Am Eye?",
@@ -1720,7 +1720,7 @@
    },
    "desc": {
     "en": "Uplifting trance blossomed in the mid-to-late 1990s across the Netherlands, Germany and Britain, chasing pure euphoria through soaring supersaw melodies, dramatic breakdowns and near-classical chord progressions around 138 BPM. Dutch producer Ferry Corsten, via projects like System F, perfected its hands-in-the-air formula, and anthems such as 'Out of the Blue' still close festival sets decades later.",
-    "zh": "Uplifting Trance于九十年代中后期在荷兰、德国与英国绽放,它以约一百三十八拍的速度、翱翔的锯齿波旋律、戏剧化的间奏与近乎古典的和声进行,追求纯粹的欣快感。荷兰制作人Ferry Corsten借System F等名义完善了这套让全场举手的公式,《Out of the Blue》等颂歌至今仍是音乐节的压轴曲目。"
+    "zh": "Uplifting Trance 于九十年代中后期在荷兰、德国与英国绽放,它以约一百三十八拍的速度、翱翔的锯齿波旋律、戏剧化的间奏与近乎古典的和声进行,追求纯粹的欣快感。荷兰制作人 Ferry Corsten 借 System F 等名义完善了这套让全场举手的公式,《Out of the Blue》等颂歌至今仍是音乐节的压轴曲目。"
    },
    "songs": [
     "System F – Out of the Blue",
@@ -1753,7 +1753,7 @@
    },
    "desc": {
     "en": "Psytrance evolved from Goa trance in the late 1990s as producers in Israel and Europe swapped Eastern melody for darker, more precise sound design: rubbery rolling basslines, alien effects and a relentless drive beyond 140 BPM. Israel's Infected Mushroom became its global face, while outdoor gatherings like Boom Festival grew the style into a worldwide psychedelic subculture.",
-    "zh": "Psytrance在九十年代末由Goa Trance演化而来,以色列与欧洲的制作人用更暗、更精密的声音设计取代东方旋律:橡胶般滚动的低音、外星质感的音效和一百四十拍以上的不懈推进。以色列的Infected Mushroom成为其全球代言人,Boom等户外音乐节则把它培育成遍布世界的迷幻亚文化。"
+    "zh": "Psytrance 在九十年代末由 Goa Trance 演化而来,以色列与欧洲的制作人用更暗、更精密的声音设计取代东方旋律:橡胶般滚动的低音、外星质感的音效和一百四十拍以上的不懈推进。以色列的 Infected Mushroom 成为其全球代言人,Boom 等户外音乐节则把它培育成遍布世界的迷幻亚文化。"
    },
    "songs": [
     "Infected Mushroom – Cities of the Future",
@@ -1786,7 +1786,7 @@
    },
    "desc": {
     "en": "Vocal trance took hold in the mid-1990s as producers draped full song vocals, often ethereal female leads, over trance's surging synths and dramatic breakdowns. It brought pop emotion to the rave, peaking in the early 2000s with worldwide hits like the Tiësto remix of Delerium's 'Silence'. Radio-friendly yet euphoric, it became many listeners' first doorway into trance music.",
-    "zh": "Vocal Trance在九十年代中期兴起,制作人把完整的歌曲式人声——常是空灵的女声——铺在Trance汹涌的合成器与间奏之上,为锐舞注入流行乐的情感。二〇〇〇年代初,Delerium的《Silence》经Tiësto混音后风靡全球,标志其巅峰。它悦耳又亢奋,是许多听众认识Trance的第一扇门。"
+    "zh": "Vocal Trance 在九十年代中期兴起,制作人把完整的歌曲式人声——常是空灵的女声——铺在 Trance 汹涌的合成器与间奏之上,为 rave 注入流行乐的情感。二〇〇〇年代初,Delerium 的《Silence》经 Tiësto 混音后风靡全球,标志其巅峰。它悦耳又亢奋,是许多听众认识 Trance 的第一扇门。"
    },
    "songs": [
     "Delerium feat. Sarah McLachlan – Silence (Tiësto Remix)",
@@ -1821,7 +1821,7 @@
    },
    "desc": {
     "en": "Tech trance emerged in late-1990s Europe, bolting techno's stripped percussion and driving low end onto trance's arrangement and energy. Colder and tougher than uplifting styles, it thrives on relentless grooves and razor-edged synth stabs rather than sentimental melody. Dutch producer Marco V, with tracks like 'Simulated', defined a sound that peak-time DJs such as Sander van Doorn made a main-stage weapon.",
-    "zh": "Tech Trance于九十年代末在欧洲出现,它把Techno精简的打击乐与强劲低频,嫁接到Trance的结构与能量之上,比Uplifting路线更冷峻、更硬朗,靠不停歇的律动与锋利的合成器切音取胜。荷兰制作人Marco V以《Simulated》等曲目定义了这种声音,Sander van Doorn等DJ更把它变成巅峰时段的主舞台武器。"
+    "zh": "Tech Trance 于九十年代末在欧洲出现,它把 Techno 精简的打击乐与强劲低频,嫁接到 Trance 的结构与能量之上,比 Uplifting 路线更冷峻、更硬朗,靠不停歇的律动与锋利的合成器切音取胜。荷兰制作人 Marco V 以《Simulated》等曲目定义了这种声音,Sander van Doorn 等 DJ 更把它变成巅峰时段的主舞台武器。"
    },
    "songs": [
     "Marco V – Simulated",
@@ -1885,7 +1885,7 @@
    },
    "desc": {
     "en": "Hardcore techno emerged around 1990 as producers in Rotterdam, Belgium and Frankfurt pushed techno into faster, angrier territory: distorted kick drums, sawing 'hoover' synths and confrontational rave energy. Joey Beltram's 'Mentasm' supplied its signature sound and Human Resource's 'Dominator' its swagger. The style became the trunk of an entire family tree, spawning gabber, happy hardcore, speedcore and hardstyle.",
-    "zh": "1990年前后,鹿特丹、比利时与法兰克福的制作人把 Techno 推向更快、更狂暴的极端:失真的底鼓、电锯般的 Hoover 合成器音色和充满挑衅的能量,Hardcore 就此成形。Joey Beltram 的《Mentasm》贡献了标志性音色。此后 Gabber、Happy Hardcore、Hardstyle 等众多分支,都从这棵大树上生长出来。"
+    "zh": "1990 年前后,鹿特丹、比利时与法兰克福的制作人把 Techno 推向更快、更狂暴的极端:失真的底鼓、电锯般的 Hoover 合成器音色和充满挑衅的能量,Hardcore 就此成形。Joey Beltram 的《Mentasm》贡献了标志性音色。此后 Gabber、Happy Hardcore、Hardstyle 等众多分支,都从这棵大树上生长出来。"
    },
    "songs": [
     "Second Phase – Mentasm",
@@ -1918,7 +1918,7 @@
    },
    "desc": {
     "en": "Gabber is Rotterdam's brutalist answer to dance music: early-1990s producers distorted the kick drum into a punching wall of sound at 160–190 BPM, layered with menacing samples and terrace-chant hooks. Complete with shaved heads, tracksuits and the frantic 'hakken' dance, it became a full-blown Dutch youth culture. Euromasters' 'Alles naar de klote' remains its defiant hometown anthem.",
-    "zh": "九十年代初的鹿特丹,制作人把底鼓失真成一堵每分钟一百六十拍以上的音墙,Gabber 就此诞生。它音色凶悍、采样挑衅,配上光头、运动服和名为 Hakken 的急促舞步,发展成荷兰一套完整的青年亚文化,与阿姆斯特丹的浩室场景针锋相对。Euromasters 的《Alles naar de klote》是这股狂潮最具代表性的战歌。"
+    "zh": "九十年代初的鹿特丹,制作人把底鼓失真成一堵每分钟一百六十拍以上的音墙,Gabber 就此诞生。它音色凶悍、采样挑衅,配上光头、运动服和名为 Hakken 的急促舞步,发展成荷兰一套完整的青年亚文化,与阿姆斯特丹的 House 场景针锋相对。Euromasters 的《Alles naar de klote》是这股狂潮最具代表性的战歌。"
    },
    "songs": [
     "Euromasters – Alles naar de klote",
@@ -1951,7 +1951,7 @@
    },
    "desc": {
     "en": "Happy hardcore emerged in the early-to-mid 1990s as rave's sugar-rush offshoot: four-on-the-floor stompers around 165–180 BPM crowned with helium vocals, piano riffs and unashamedly euphoric melodies. It thrived in the UK, where DJs like Hixxy and Sharkey ruled, and in Dutch and German scenes, keeping the smiley-face rave spirit alive. Paul Elstak's 'Rainbow in the Sky' is pure bottled joy.",
-    "zh": "九十年代前中期,当锐舞音乐日趋阴暗时,Happy Hardcore 反其道而行:每分钟约一百七十拍的强劲四拍鼓点,配上加速的高音人声、钢琴连复段和毫不掩饰的欢快旋律,像一剂糖分过量的兴奋剂。它在英国、荷兰与德国都拥有狂热拥趸,Paul Elstak 的《Rainbow in the Sky》就是被装进唱片里的纯粹快乐。"
+    "zh": "九十年代前中期,当 rave 音乐日趋阴暗时,Happy Hardcore 反其道而行:每分钟约一百七十拍的强劲四拍鼓点,配上加速的高音人声、钢琴连复段和毫不掩饰的欢快旋律,像一剂糖分过量的兴奋剂。它在英国、荷兰与德国都拥有狂热拥趸,Paul Elstak 的《Rainbow in the Sky》就是被装进唱片里的纯粹快乐。"
    },
    "songs": [
     "DJ Paul Elstak – Rainbow in the Sky",
@@ -2015,7 +2015,7 @@
    },
    "desc": {
     "en": "Breakcore emerged in the mid-1990s across Europe, the UK and Australia, as misfit producers collided jungle breakbeats, gabber kicks and avant-garde sampling into chaotic, hyper-edited collages. Anything is fair game — classical strings, cartoon audio, black metal — chopped over frantic Amen breaks. Venetian Snares brought compositional rigor to the mayhem, and a 2020s internet revival won its splintered rhythms a new generation.",
-    "zh": "九十年代中期,欧洲与澳洲的一群离经叛道者把 Jungle 的碎拍、Gabber 的失真底鼓与天马行空的采样剪辑在一起,拼贴出混乱而精密的 Breakcore。古典弦乐、动画配音乃至金属乐都可成为素材,被切碎后铺在狂乱的 Amen 碎拍之上。Venetian Snares 为这种狂乱注入了作曲家式的严谨,2020年代它又借网络文化迎来复兴。"
+    "zh": "九十年代中期,欧洲与澳洲的一群离经叛道者把 Jungle 的 breakbeat、Gabber 的失真底鼓与天马行空的采样剪辑在一起,拼贴出混乱而精密的 Breakcore。古典弦乐、动画配音乃至金属乐都可成为素材,被切碎后铺在狂乱的 Amen breakbeat 之上。Venetian Snares 为这种狂乱注入了作曲家式的严谨,2020 年代它又借网络文化迎来复兴。"
    },
    "songs": [
     "Venetian Snares – Szamár Madár",
@@ -2046,7 +2046,7 @@
    },
    "desc": {
     "en": "Frenchcore emerged from the mid-1990s French rave and freetekno underground, a fierce offshoot of hardcore techno. It runs fast, typically 160–185 BPM, driven by a loud, distorted offbeat bassline and pounding kicks. Long confined to teknivals, it broke through internationally in the 2010s, with Dutch artist Dr. Peacock helping turn it into a festival mainstay.",
-    "zh": "Frenchcore 源自1990年代中期法国的锐舞与 freetekno 地下场景,是 Hardcore Techno 的一个凶猛分支。它速度极快,通常在每分钟160至185拍之间,以响亮、失真的反拍贝斯和轰鸣的底鼓为核心。它曾长期局限于露天狂欢派对,直到2010年代才走向国际,荷兰艺人 Dr. Peacock 的推动使其成为大型电音节的常客。"
+    "zh": "Frenchcore 源自 1990 年代中期法国的 rave 与 freetekno 地下场景,是 Hardcore Techno 的一个凶猛分支。它速度极快,通常在每分钟 160 至 185 拍之间,以响亮、失真的反拍贝斯和轰鸣的底鼓为核心。它曾长期局限于露天狂欢派对,直到 2010 年代才走向国际,荷兰艺人 Dr. Peacock 的推动使其成为大型电音节的常客。"
    },
    "songs": [
     "Dr. Peacock – Trip to France",
@@ -2079,7 +2079,7 @@
    },
    "desc": {
     "en": "UK hardcore emerged in Britain during the early 2000s as the upbeat successor to happy hardcore. Producers swapped sped-up breakbeats for punchy distorted kicks, layering euphoric trance melodies, pitched vocals and hard-dance energy around 170 BPM. Championed by labels like Nu Energy and Raver Baby, artists such as Darren Styles defined its anthemic, festival-ready sound, keeping Britain's rave tradition alive through the Clubland era.",
-    "zh": "UK hardcore 兴起于二十一世纪初的英国,是 happy hardcore 更为明亮欢快的延续。制作人放弃了加速的碎拍,改用充满冲击力的失真底鼓,并叠加令人振奋的 trance 旋律、变调人声与硬派舞曲能量,速度约每分钟一百七十拍。在 Nu Energy、Raver Baby 等厂牌推动下,Darren Styles 等艺人塑造了它气势磅礴、适合大型派对的招牌声响,让英国锐舞传统延续至 Clubland 时代。"
+    "zh": "UK hardcore 兴起于二十一世纪初的英国,是 happy hardcore 更为明亮欢快的延续。制作人放弃了加速的 breakbeat,改用充满冲击力的失真底鼓,并叠加令人振奋的 trance 旋律、变调人声与硬派舞曲能量,速度约每分钟一百七十拍。在 Nu Energy、Raver Baby 等厂牌推动下,Darren Styles 等艺人塑造了它气势磅礴、适合大型派对的招牌声响,让英国 rave 传统延续至 Clubland 时代。"
    },
    "songs": [
     "Darren Styles – Save Me",
@@ -2112,7 +2112,7 @@
    },
    "desc": {
     "en": "Digital hardcore was forged in Berlin in 1992 when Alec Empire fused hardcore punk's fury with gabber kicks, breakbeats and drum and bass. Built on distorted guitars, screaming samplers and shouted anti-fascist lyrics, the style was loud, chaotic and overtly political. Empire's band Atari Teenage Riot and his Digital Hardcore Recordings label defined the movement, exporting its confrontational noise well beyond Germany.",
-    "zh": "Digital hardcore 于一九九二年诞生于柏林,由 Alec Empire 将硬核朋克的愤怒与 gabber 底鼓、碎拍及 drum and bass 熔于一炉。它以失真吉他、尖啸采样和呐喊式的反法西斯歌词为核心,喧嚣、混乱且带有鲜明政治色彩。Empire 的乐队 Atari Teenage Riot 与他创立的 Digital Hardcore Recordings 厂牌定义了这场运动,把这种极具对抗性的噪音输出到德国之外。"
+    "zh": "Digital hardcore 于一九九二年诞生于柏林,由 Alec Empire 将硬核朋克的愤怒与 gabber 底鼓、breakbeat 及 drum and bass 熔于一炉。它以失真吉他、尖啸采样和呐喊式的反法西斯歌词为核心,喧嚣、混乱且带有鲜明政治色彩。Empire 的乐队 Atari Teenage Riot 与他创立的 Digital Hardcore Recordings 厂牌定义了这场运动,把这种极具对抗性的噪音输出到德国之外。"
    },
    "songs": [
     "Atari Teenage Riot – Speed",
@@ -2211,7 +2211,7 @@
    },
    "desc": {
     "en": "Hardstyle arose around 2000 in the Netherlands and Italy, slowing hardcore to roughly 150 BPM and giving it a signature bounce: the distorted 'reverse bass' kick, screeching leads and anthemic breakdowns built for stadium-scale festivals like Defqon.1. It later split into euphoric and raw camps. Headhunterz became its global figurehead, turning a niche Dutch sound into main-stage festival fare.",
-    "zh": "2000年前后,荷兰与意大利的制作人把 Hardcore 放慢到约每分钟一百五十拍,并赋予其标志性的反向低音底鼓与嘹亮的合成器主旋律,Hardstyle 就此成型。它天生为大型音乐节而生,Defqon.1 便是其圣殿;后来又分化出旋律华丽的 Euphoric 与阴暗粗粝的 Raw 两大阵营,Headhunterz 是公认的旗手。"
+    "zh": "2000 年前后,荷兰与意大利的制作人把 Hardcore 放慢到约每分钟一百五十拍,并赋予其标志性的反向低音底鼓与嘹亮的合成器主旋律,Hardstyle 就此成型。它天生为大型音乐节而生,Defqon.1 便是其圣殿;后来又分化出旋律华丽的 Euphoric 与阴暗粗粝的 Raw 两大阵营,Headhunterz 是公认的旗手。"
    },
    "songs": [
     "Headhunterz – Dragonborn",
@@ -2333,7 +2333,7 @@
    },
    "desc": {
     "en": "Mákina sprang from Valencia's bakalao scene in the early 1990s, a bright, breakneck Spanish dance style blending happy hardcore, hard trance and Eurodance. Running a furious 150–180 BPM, it layers soaring synth melodies and pounding kicks with an unashamedly euphoric spirit. Chimo Bayo broke it into the mainstream in 1991, and the sound later found a devoted second home in the rave scenes of North East England and Scotland.",
-    "zh": "Mákina 起源于九十年代初西班牙 Valencia 的 bakalao 夜店场景,是一种明亮又飞快的舞曲风格,融合了 happy hardcore、hard trance 和 Eurodance。速度高达每分钟一百五十到一百八十拍,层层叠叠的高亢合成器旋律与捶打的底鼓交织在一起,洋溢着毫不掩饰的兴奋感。Chimo Bayo 在 1991 年把它带进主流,后来这种声音在英格兰东北部和苏格兰的锐舞圈找到了第二故乡。"
+    "zh": "Mákina 起源于九十年代初西班牙 Valencia 的 bakalao 夜店场景,是一种明亮又飞快的舞曲风格,融合了 happy hardcore、hard trance 和 Eurodance。速度高达每分钟一百五十到一百八十拍,层层叠叠的高亢合成器旋律与捶打的底鼓交织在一起,洋溢着毫不掩饰的兴奋感。Chimo Bayo 在 1991 年把它带进主流,后来这种声音在英格兰东北部和苏格兰的 rave 圈找到了第二故乡。"
    },
    "songs": [
     "Chimo Bayo – Así Me Gusta a Mí",
@@ -2364,7 +2364,7 @@
    },
    "desc": {
     "en": "Jungle erupted from the UK's early-1990s rave underground, accelerating chopped funk breakbeats — above all the Amen break — to frantic speeds while deep reggae and dancehall basslines rolled beneath. Born of Black British soundsystem culture and pirate radio, it was raucous, rude and revolutionary. M-Beat and General Levy's 'Incredible' carried the sound into the national charts in 1994.",
-    "zh": "九十年代初的英国,锐舞地下场景孕育出 Jungle:被切碎并加速的放克鼓点(尤其是著名的 Amen 碎拍)在上方翻滚,雷鬼与 Dancehall 式的深沉贝斯在底下涌动。它根植于英国黑人声响系统文化与海盗电台,粗粝张扬而具革命性。1994年,M-Beat 与 General Levy 的《Incredible》把这种声音送进了主流排行榜。"
+    "zh": "九十年代初的英国,rave 地下场景孕育出 Jungle:被切碎并加速的 Funk 鼓点(尤其是著名的 Amen breakbeat)在上方翻滚,Reggae 与 Dancehall 式的深沉贝斯在底下涌动。它根植于英国黑人声响系统文化与海盗电台,粗粝张扬而具革命性。1994 年,M-Beat 与 General Levy 的《Incredible》把这种声音送进了主流排行榜。"
    },
    "songs": [
     "M-Beat feat. General Levy – Incredible",
@@ -2397,7 +2397,7 @@
    },
    "desc": {
     "en": "Drum and bass grew out of jungle in 1990s Britain, refining frantic chopped breakbeats — typically around 170 BPM — over subterranean basslines, and branching into moods from jazzy warmth to sci-fi menace. Goldie's 1995 album 'Timeless' proved it could sustain album-length art, Roni Size won the Mercury Prize, and the style still anchors a devoted worldwide club circuit.",
-    "zh": "Drum and Bass 由 Jungle 演化而来,是九十年代英国最具野心的电子乐形态:每分钟约一百七十拍的精密碎拍之下,涌动着地底般深沉的贝斯,风格可以爵士般温暖,也可以科幻般阴冷。Goldie 的专辑《Timeless》证明了它的艺术高度,Roni Size 更凭此摘得水星音乐奖,如今它仍是全球俱乐部文化的中坚力量。"
+    "zh": "Drum and Bass 由 Jungle 演化而来,是九十年代英国最具野心的电子乐形态:每分钟约一百七十拍的精密 breakbeat 之下,涌动着地底般深沉的贝斯,风格可以爵士般温暖,也可以科幻般阴冷。Goldie 的专辑《Timeless》证明了它的艺术高度,Roni Size 更凭此摘得水星音乐奖,如今它仍是全球俱乐部文化的中坚力量。"
    },
    "songs": [
     "Goldie – Inner City Life",
@@ -2430,7 +2430,7 @@
    },
    "desc": {
     "en": "Atmospheric, or 'intelligent', drum and bass emerged in mid-1990s Britain as jungle's contemplative flipside: rolling breakbeats cushioned by lush pads, jazzy chords and oceanic reverb. LTJ Bukem's Good Looking label and the Speed club night he ran with Fabio defined the style for listeners who wanted beauty at 160 BPM. His 'Atlantis (I Need You)' remains its dreamy high-water mark.",
-    "zh": "九十年代中期,当 Jungle 日渐阴暗躁动时,Atmospheric Drum and Bass 提供了一条冥想式的出路:翻滚的碎拍被绵延的合成器铺底、爵士和声与深海般的混响温柔包裹,快而不躁。LTJ Bukem 的厂牌 Good Looking 以及他与 Fabio 主持的俱乐部之夜奠定了这一流派,《Atlantis (I Need You)》至今仍是梦幻的巅峰之作。"
+    "zh": "九十年代中期,当 Jungle 日渐阴暗躁动时,Atmospheric Drum and Bass 提供了一条冥想式的出路:翻滚的 breakbeat 被绵延的合成器铺底、爵士和声与深海般的混响温柔包裹,快而不躁。LTJ Bukem 的厂牌 Good Looking 以及他与 Fabio 主持的俱乐部之夜奠定了这一流派,《Atlantis (I Need You)》至今仍是梦幻的巅峰之作。"
    },
    "songs": [
     "LTJ Bukem – Atlantis (I Need You)",
@@ -2461,7 +2461,7 @@
    },
    "desc": {
     "en": "Jump-up is drum and bass at its most mischievous: from the mid-1990s, producers stripped the music down to bouncing, hooky basslines and chunky drums engineered for instant dancefloor reaction. DJ Hype's Ganja Kru camp and DJ Zinc's hip-hop-flipping 'Super Sharp Shooter' defined the first wave, while a 2010s revival led by DJ Hazard kept its cartoonish bass wobble ruling raves.",
-    "zh": "Jump-Up 是 Drum and Bass 中最顽皮直接的分支:九十年代中期起,制作人把音乐精简为弹跳感十足、朗朗上口的贝斯线与厚重鼓点,一切为了让舞池瞬间沸腾。DJ Hype 的 Ganja Kru 团队与 DJ Zinc 采样嘻哈的《Super Sharp Shooter》定义了第一波浪潮,2010年代 DJ Hazard 又带领这种夸张的低音摇摆强势回归。"
+    "zh": "Jump-Up 是 Drum and Bass 中最顽皮直接的分支:九十年代中期起,制作人把音乐精简为弹跳感十足、朗朗上口的贝斯线与厚重鼓点,一切为了让舞池瞬间沸腾。DJ Hype 的 Ganja Kru 团队与 DJ Zinc 采样 Hip-Hop 的《Super Sharp Shooter》定义了第一波浪潮,2010 年代 DJ Hazard 又带领这种夸张的低音摇摆强势回归。"
    },
    "songs": [
     "DJ Zinc – Super Sharp Shooter",
@@ -2493,7 +2493,7 @@
    },
    "desc": {
     "en": "Techstep turned drum and bass cold and mechanical in the mid-1990s, swapping jungle's reggae warmth for dystopian synth textures, industrial-strength two-step drums and the notorious growling 'Reese' bass. London's No U Turn label, home to Ed Rush, Trace and Nico, forged its metallic sound; DJ Trace's rework of T.Power's 'Mutant Jazz' is often cited as the spark that lit it.",
-    "zh": "九十年代中期,Techstep 把 Drum and Bass 带入冰冷的机械世界:雷鬼式的温暖被反乌托邦的合成器音色、工业质感的鼓点与咆哮的 Reese 贝斯取代,气氛如科幻噩梦。伦敦厂牌 No U Turn 旗下的 Ed Rush、Trace 与 Nico 锻造了这种金属声响,DJ Trace 重制的《Mutant Jazz》常被视为这一切的起点。"
+    "zh": "九十年代中期,Techstep 把 Drum and Bass 带入冰冷的机械世界:Reggae 式的温暖被反乌托邦的合成器音色、工业质感的鼓点与咆哮的 Reese 贝斯取代,气氛如科幻噩梦。伦敦厂牌 No U Turn 旗下的 Ed Rush、Trace 与 Nico 锻造了这种金属声响,DJ Trace 重制的《Mutant Jazz》常被视为这一切的起点。"
    },
    "songs": [
     "T.Power – Mutant Jazz (DJ Trace Remix)",
@@ -2524,7 +2524,7 @@
    },
    "desc": {
     "en": "Neurofunk evolved from techstep in late-1990s Britain, adding funk-derived syncopation and obsessive sound design: snarling modulated basslines, surgically programmed drums and cinematic sci-fi atmosphere. Ed Rush and Optical's 1998 album 'Wormhole' is its founding document, and Konflict's 'Messiah' its most rewound anthem. In the 2000s, acts like Noisia pushed its engineering precision to spectacular extremes.",
-    "zh": "九十年代末的英国,Neurofunk 在 Techstep 的基础上进化而来:它引入放克式的切分律动,更以偏执的音色设计著称——扭曲咆哮的合成贝斯、手术刀般精准的鼓点和科幻电影般的紧张氛围。Ed Rush 与 Optical 的专辑《Wormhole》是奠基之作,此后 Noisia 等组合把这种声音工程推向了令人瞠目的高度。"
+    "zh": "九十年代末的英国,Neurofunk 在 Techstep 的基础上进化而来:它引入 Funk 式的切分律动,更以偏执的音色设计著称——扭曲咆哮的合成贝斯、手术刀般精准的鼓点和科幻电影般的紧张氛围。Ed Rush 与 Optical 的专辑《Wormhole》是奠基之作,此后 Noisia 等组合把这种声音工程推向了令人瞠目的高度。"
    },
    "songs": [
     "Ed Rush & Optical – Wormhole",
@@ -2555,7 +2555,7 @@
    },
    "desc": {
     "en": "Liquid funk is drum and bass's soulful, melodic stream, named by DJ Fabio around 1999: rolling 170-BPM drums beneath warm chords, soul and jazz samples, and full-blooded vocals. London's Hospital Records became its powerhouse through the 2000s, with High Contrast, Calibre and London Elektricity crafting tracks equally at home on dancefloors, radio playlists and headphones.",
-    "zh": "Liquid Funk 是 Drum and Bass 中最柔美动人的支流,得名于 DJ Fabio 在1999年前后的倡导:每分钟一百七十拍的翻滚鼓点之上,流淌着温暖的和声、灵魂乐与爵士采样以及饱满的人声。伦敦厂牌 Hospital Records 在二十一世纪初将其发扬光大,High Contrast 与 Calibre 的作品既适合舞池,也适合耳机聆听。"
+    "zh": "Liquid Funk 是 Drum and Bass 中最柔美动人的支流,得名于 DJ Fabio 在 1999 年前后的倡导:每分钟一百七十拍的翻滚鼓点之上,流淌着温暖的和声、Soul 与爵士采样以及饱满的人声。伦敦厂牌 Hospital Records 在二十一世纪初将其发扬光大,High Contrast 与 Calibre 的作品既适合舞池,也适合耳机聆听。"
    },
    "songs": [
     "High Contrast – If We Ever",
@@ -2589,7 +2589,7 @@
    },
    "desc": {
     "en": "Drumstep splices drum and bass tempos with dubstep's half-time drop: tracks race along around 170 BPM while the beat lands as a lurching half-speed stomp, leaving room for massive wobbling bass. Crystallizing around 2010 as dubstep peaked, it spread through net labels like Monstercat and gaming culture. Tristam and Braken's 'Frame of Mind' became an internet-era anthem.",
-    "zh": "Drumstep 诞生于2010年前后 Dubstep 声势最盛之时:它保留 Drum and Bass 每分钟约一百七十拍的速度,却让鼓点以半速砸下,为庞大摇摆的低音腾出空间,冲击力十足。这种混血风格借助 Monstercat 等网络厂牌与游戏文化迅速传播,Tristam 与 Braken 的《Frame of Mind》是网络时代的代表作。"
+    "zh": "Drumstep 诞生于 2010 年前后 Dubstep 声势最盛之时:它保留 Drum and Bass 每分钟约一百七十拍的速度,却让鼓点以半速砸下,为庞大摇摆的低音腾出空间,冲击力十足。这种混血风格借助 Monstercat 等网络厂牌与游戏文化迅速传播,Tristam 与 Braken 的《Frame of Mind》是网络时代的代表作。"
    },
    "songs": [
     "Tristam & Braken – Frame of Mind",
@@ -2653,7 +2653,7 @@
    },
    "desc": {
     "en": "Breaks grew from hip hop's looped funk drum breaks into a standalone electronic genre in the late 1980s, as UK and US producers chopped classics like the 'Amen' break under rave synths and heavy bass. Unlike four-on-the-floor house, its syncopated, shuffling drums keep a b-boy swagger at club tempos. Acts like the Freestylers and Stanton Warriors later carried it into the nu-skool era.",
-    "zh": "Breaks 源自嘻哈音乐里循环播放的放克鼓点碎拍。八十年代末,英美制作人把 Amen 等经典鼓段切碎重组,铺上锐舞合成器与厚重低音,让它长成独立的电子流派。它不走四四拍直踩路线,切分跳动的鼓组保留了街舞律动。后来 Freestylers、Stanton Warriors 等人把它带入更硬朗的新学派时代。"
+    "zh": "Breaks 源自 Hip-Hop 音乐里循环播放的 Funk 鼓点 breakbeat。八十年代末,英美制作人把 Amen 等经典鼓段切碎重组,铺上 rave 合成器与厚重低音,让它长成独立的电子流派。它不走四四拍直踩路线,切分跳动的鼓组保留了街舞律动。后来 Freestylers、Stanton Warriors 等人把它带入更硬朗的新学派时代。"
    },
    "songs": [
     "The Winstons – Amen, Brother",
@@ -2689,7 +2689,7 @@
    },
    "desc": {
     "en": "Big beat erupted from early-1990s London and Brighton club nights, mashing hip hop breakbeats with rock riffs, acid squelches, and stadium-sized hooks. Loud, cheeky, and unapologetically fun, it became the crossover face of 1990s electronica, soundtracking ads and films everywhere. The Chemical Brothers, Fatboy Slim, and The Prodigy turned its distorted drums and giant drops into festival anthems on both sides of the Atlantic.",
-    "zh": "九十年代初,伦敦和布莱顿的俱乐部里诞生了 Big Beat:嘻哈碎拍配上摇滚吉他、酸性合成器与体育场级副歌,音量大、玩心重、毫不掩饰的热闹。它成为九十年代电子乐打入主流的门面,广告和电影里随处可闻。The Chemical Brothers、Fatboy Slim 和 The Prodigy 把失真鼓点与巨型段落变成横扫大西洋两岸的音乐节圣歌。"
+    "zh": "九十年代初,伦敦和布莱顿的俱乐部里诞生了 Big Beat:Hip-Hopbreakbeat 配上摇滚吉他、酸性合成器与体育场级副歌,音量大、玩心重、毫不掩饰的热闹。它成为九十年代电子乐打入主流的门面,广告和电影里随处可闻。The Chemical Brothers、Fatboy Slim 和 The Prodigy 把失真鼓点与巨型段落变成横扫大西洋两岸的音乐节圣歌。"
    },
    "songs": [
     "The Chemical Brothers – Block Rockin' Beats",
@@ -2722,7 +2722,7 @@
    },
    "desc": {
     "en": "Breakbeat hardcore powered the UK's early-1990s rave explosion, splicing hip-hop breakbeats onto house tempos and topping them with rave stabs, sped-up vocals and cheeky samples. Frenetic yet euphoric, it filled fields and warehouses across Britain before splintering into jungle, darkcore and happy hardcore. The Prodigy's 'Charly' — built around a public-safety cartoon sample — captured its playful, lawless spirit.",
-    "zh": "九十年代初英国锐舞浪潮的引擎正是 Breakbeat Hardcore:它把嘻哈碎拍嫁接到浩室的速度上,再叠加尖锐的合成器刺音、加速人声与俏皮采样,狂热而亢奋。这种声音席卷了英国的仓库与旷野派对,随后分裂出 Jungle 与 Happy Hardcore 等流派。The Prodigy 采样安全宣传动画的《Charly》最能代表其顽皮无法无天的精神。"
+    "zh": "九十年代初英国 rave 浪潮的引擎正是 Breakbeat Hardcore:它把 Hip-Hopbreakbeat 嫁接到 House 的速度上,再叠加尖锐的合成器刺音、加速人声与俏皮采样,狂热而亢奋。这种声音席卷了英国的仓库与旷野派对,随后分裂出 Jungle 与 Happy Hardcore 等流派。The Prodigy 采样安全宣传动画的《Charly》最能代表其顽皮无法无天的精神。"
    },
    "songs": [
     "The Prodigy – Charly",
@@ -2755,7 +2755,7 @@
    },
    "desc": {
     "en": "Nu skool breaks arrived in Britain between 1998 and 2002, refining breakbeat into a sleeker, more technical club sound. Ditching big beat's hip-hop samples, producers foregrounded rolling basslines, crisp electro edges and touches of drum and bass and UK garage. Adam Freeland and Rennie Pilgrem popularised it through their London night Friction, while Stanton Warriors and the Plump DJs carried it to dancefloors worldwide.",
-    "zh": "Nu skool breaks 于一九九八至二〇〇二年间在英国兴起,将 breakbeat 提炼为更精致、技术化的舞池声响。制作人舍弃了 big beat 惯用的嘻哈采样,转而突出滚动的低音线、清脆的 electro 质感,并融入 drum and bass 与 UK garage 的元素。Adam Freeland 与 Rennie Pilgrem 借伦敦的 Friction 夜店将其推广,Stanton Warriors 与 Plump DJs 则把它带向世界各地的舞池。"
+    "zh": "Nu skool breaks 于一九九八至二〇〇二年间在英国兴起,将 breakbeat 提炼为更精致、技术化的舞池声响。制作人舍弃了 big beat 惯用的 Hip-Hop 采样,转而突出滚动的低音线、清脆的 electro 质感,并融入 drum and bass 与 UK garage 的元素。Adam Freeland 与 Rennie Pilgrem 借伦敦的 Friction 夜店将其推广,Stanton Warriors 与 Plump DJs 则把它带向世界各地的舞池。"
    },
    "songs": [
     "Adam Freeland – We Want Your Soul",
@@ -2790,7 +2790,7 @@
    },
    "desc": {
     "en": "Florida breaks grew out of Orlando's club scene in the early 1990s, blending breakbeat with electro, Miami bass and funk-flavoured samples. Defined by heavy, relentless basslines and dramatic breakdowns, it became the sound of central Florida's rave and superclub culture. DJ Icey championed the style on his Zone Records label, while acts like Rabbit in the Moon and DJ Baby Anne spread its bass-heavy groove nationwide.",
-    "zh": "Florida breaks 于九十年代初脱胎于奥兰多的俱乐部圈,把 breakbeat 与 electro、Miami bass 以及带有放克色彩的采样融合在一起。它以沉重、不停歇的低音线和戏剧化的段落切换著称,成为佛罗里达中部锐舞与超级俱乐部文化的标志之声。DJ Icey 借旗下 Zone Records 厂牌大力推广这一风格,Rabbit in the Moon、DJ Baby Anne 等艺人则将这种低频律动传遍全美。"
+    "zh": "Florida breaks 于九十年代初脱胎于奥兰多的俱乐部圈,把 breakbeat 与 electro、Miami bass 以及带有 Funk 色彩的采样融合在一起。它以沉重、不停歇的低音线和戏剧化的段落切换著称,成为佛罗里达中部 rave 与超级俱乐部文化的标志之声。DJ Icey 借旗下 Zone Records 厂牌大力推广这一风格,Rabbit in the Moon、DJ Baby Anne 等艺人则将这种低频律动传遍全美。"
    },
    "songs": [
     "DJ Icey – Escape",
@@ -2887,7 +2887,7 @@
    },
    "desc": {
     "en": "Speed garage was UK garage's first distinct mutation, taking shape in mid-1990s London before exploding in 1997. Producers grafted jungle's rumbling, pitch-bent basslines and ragga vocal stabs onto a pumped-up house groove around 130 BPM, complete with skipping hats and time-stretched effects. Double 99's 'Ripgroove' remains its defining anthem, and its DNA resurfaced later in bassline and fidget house.",
-    "zh": "Speed Garage 是 UK Garage 最早分化出的形态,九十年代中期在伦敦成形,1997 年火遍全英。制作人把 Jungle 那种翻滚扭曲的弯音贝斯线和雷鬼人声采样,嫁接到约每分钟一百三十拍的强劲浩室律动上,鼓点轻跳、音效拉伸。Double 99 的 Ripgroove 至今仍是它的代表圣歌,其基因后来又在 Bassline 等流派中重现。"
+    "zh": "Speed Garage 是 UK Garage 最早分化出的形态,九十年代中期在伦敦成形,1997 年火遍全英。制作人把 Jungle 那种翻滚扭曲的弯音贝斯线和 Reggae 人声采样,嫁接到约每分钟一百三十拍的强劲 House 律动上,鼓点轻跳、音效拉伸。Double 99 的 Ripgroove 至今仍是它的代表圣歌,其基因后来又在 Bassline 等流派中重现。"
    },
    "songs": [
     "Double 99 – Ripgroove",
@@ -3054,7 +3054,7 @@
    },
    "desc": {
     "en": "Future garage surfaced in the mid-2000s UK as a moodier, more introspective descendant of 2-step and dubstep. Ghostly pitched vocal fragments, vinyl crackle, rain-soaked ambient textures, and off-kilter garage swing evoke night buses and empty city streets. Burial's 2007 album 'Untrue' defined the aesthetic so completely that the entire genre often feels like an extended meditation on his melancholy London.",
-    "zh": "Future Garage 于二十一世纪头十年中期出现在英国,是 2-Step 与 Dubstep 更阴郁内省的后代。幽灵般变调的人声碎片、黑胶底噪、雨夜氛围音色,配上摇曳不稳的车库律动,让人联想到深夜巴士与空荡街头。Burial 在 2007 年的专辑 Untrue 把这种美学定义得如此彻底,整个流派几乎成了对他镜头下忧郁伦敦的绵长冥想。"
+    "zh": "Future Garage 于二十一世纪头十年中期出现在英国,是 2-Step 与 Dubstep 更阴郁内省的后代。幽灵般变调的人声碎片、黑胶底噪、雨夜氛围音色,配上摇曳不稳的 Garage 律动,让人联想到深夜巴士与空荡街头。Burial 在 2007 年的专辑 Untrue 把这种美学定义得如此彻底,整个流派几乎成了对他镜头下忧郁伦敦的绵长冥想。"
    },
    "songs": [
     "Burial – Archangel",
@@ -3089,7 +3089,7 @@
    },
    "desc": {
     "en": "Dub was invented in late-1960s Jamaica when studio engineers began remixing reggae singles into spacious instrumental 'versions.' King Tubby and Lee 'Scratch' Perry stripped songs down to drum and bass, then drenched stray fragments in echo and reverb, effectively turning the mixing desk into an instrument. Its remix logic and cavernous low end echo through techno, jungle, dubstep, and far beyond.",
-    "zh": "1960年代末的牙买加,录音师开始把Reggae单曲重新混音成器乐版本,Dub由此发明。King Tubby与Lee \"Scratch\" Perry把歌曲拆到只剩鼓与贝斯,再让人声与乐器的碎片浸满回声与混响,调音台第一次成了真正的乐器。这种混音即创作的思路与深沉厚重的低音,回荡在Techno、Jungle、Dubstep等无数后辈之中。"
+    "zh": "1960 年代末的牙买加,录音师开始把 Reggae 单曲重新混音成器乐版本,Dub 由此发明。King Tubby 与 Lee \"Scratch\" Perry 把歌曲拆到只剩鼓与贝斯,再让人声与乐器的碎片浸满回声与混响,调音台第一次成了真正的乐器。这种混音即创作的思路与深沉厚重的低音,回荡在 Techno、Jungle、Dubstep 等无数后辈之中。"
    },
    "songs": [
     "Augustus Pablo – King Tubby Meets Rockers Uptown",
@@ -3154,7 +3154,7 @@
    },
    "desc": {
     "en": "UK funky arose in mid-to-late-2000s London, fusing UK garage's swing with soulful and tribal house, soca and dembow percussion at a breezy 130 BPM. Bright, tropical and vocal-led, it brought African and Latin rhythms into the city's bass-music underground. Crazy Cousinz became emblematic of the sound, whose warm, dancefloor-ready grooves briefly crossed over into the UK mainstream.",
-    "zh": "UK Funky 兴起于 2000 年代中后期的伦敦,把 UK Garage 的摇摆感与灵魂浩室、部落浩室、soca 以及 dembow 节奏融合在一起,速度轻快,大约在 130 BPM。它明亮、热带、以人声为主导,把非洲与拉丁的律动带进了城市的贝斯地下场景。Crazy Cousinz 是这种声音的代表,他们温暖、适合舞池的律动一度打入英国主流。"
+    "zh": "UK Funky 兴起于 2000 年代中后期的伦敦,把 UK Garage 的摇摆感与灵魂 House、部落 House、soca 以及 dembow 节奏融合在一起,速度轻快,大约在 130 BPM。它明亮、热带、以人声为主导,把非洲与拉丁的律动带进了城市的贝斯地下场景。Crazy Cousinz 是这种声音的代表,他们温暖、适合舞池的律动一度打入英国主流。"
    },
    "songs": [
     "Crazy Cousinz – Do You Mind",
@@ -3217,7 +3217,7 @@
    },
    "desc": {
     "en": "Reggae crystallized in Kingston, Jamaica in the late 1960s as ska and rocksteady slowed into a heavier, more spacious groove: guitar skanks landing on the offbeat above deep, melodic bass. Entwined with Rastafarian spirituality and social protest, it became the island's voice to the world. Bob Marley carried that voice further than any other musician of his era.",
-    "zh": "1960年代末,牙买加金斯敦的Ska与Rocksteady逐渐放慢,演化成律动更沉、空间更大的Reggae:吉他在反拍上轻扫,贝斯低沉而富于旋律。它与拉斯塔法里信仰及社会抗议紧密相连,成为这座加勒比岛屿面向世界发声的方式。Bob Marley把这个声音带到了同时代任何音乐人都未曾抵达的远方。"
+    "zh": "1960 年代末,牙买加金斯敦的 Ska 与 Rocksteady 逐渐放慢,演化成律动更沉、空间更大的 Reggae:吉他在反拍上轻扫,贝斯低沉而富于旋律。它与拉斯塔法里信仰及社会抗议紧密相连,成为这座加勒比岛屿面向世界发声的方式。Bob Marley 把这个声音带到了同时代任何音乐人都未曾抵达的远方。"
    },
    "songs": [
     "Toots and the Maytals – Do the Reggay",
@@ -3252,7 +3252,7 @@
    },
    "desc": {
     "en": "Dancehall took over Jamaica in the late 1970s as deejays toasting over stripped-down riddims eclipsed roots reggae's spirituality with raw street energy. The 1985 digital riddim behind Wayne Smith's Under Mi Sleng Teng—built on a cheap Casio keyboard—electrified the genre overnight. Its rhythmic blueprint later powered reggaeton, dembow, and a striking share of twenty-first-century global pop.",
-    "zh": "1970年代末的牙买加,舞厅文化盖过了根源雷鬼的宗教气息:表演者在精简克制的节奏版型上即兴念唱,充满街头的生猛能量,这便是Dancehall。1985年,Wayne Smith的《Under Mi Sleng Teng》用一台廉价的卡西欧键盘做出全数字节奏,一夜之间让整个流派电子化。它的律动日后驱动了Reggaetón、Dembow乃至全球流行乐。"
+    "zh": "1970 年代末的牙买加,舞厅文化盖过了根源 Reggae 的宗教气息:表演者在精简克制的节奏版型上即兴念唱,充满街头的生猛能量,这便是 Dancehall。1985 年,Wayne Smith 的《Under Mi Sleng Teng》用一台廉价的卡西欧键盘做出全数字节奏,一夜之间让整个流派电子化。它的律动日后驱动了 Reggaetón、Dembow 乃至全球流行乐。"
    },
    "songs": [
     "Wayne Smith – Under Mi Sleng Teng",
@@ -3387,7 +3387,7 @@
    },
    "desc": {
     "en": "EDM trap blew up in the United States around 2012, when dance producers borrowed Southern hip hop's 808 kicks, triplet hi-hat rolls, and snare snaps, then supersized them with dubstep-style drops for festival main stages. Baauer's 'Harlem Shake' turned the sound into a global meme, while TNGHT and RL Grime proved its booming minimalism could be genuinely inventive club music.",
-    "zh": "2012 年前后,EDM 化的 Trap 在美国爆发:舞曲制作人借来南部嘻哈的 808 底鼓、三连音踩镲和清脆军鼓,再用 Dubstep 式的高潮段落把它放大到音乐节主舞台的规模。Baauer 的 Harlem Shake 让这种声音变成席卷全球的网络热潮,而 TNGHT 和 RL Grime 则证明,这种轰鸣的极简风格也能成为真正有创造力的俱乐部音乐。"
+    "zh": "2012 年前后,EDM 化的 Trap 在美国爆发:舞曲制作人借来南部 Hip-Hop 的 808 底鼓、三连音踩镲和清脆军鼓,再用 Dubstep 式的高潮段落把它放大到音乐节主舞台的规模。Baauer 的 Harlem Shake 让这种声音变成席卷全球的网络热潮,而 TNGHT 和 RL Grime 则证明,这种轰鸣的极简风格也能成为真正有创造力的俱乐部音乐。"
    },
    "songs": [
     "Baauer – Harlem Shake",
@@ -3490,7 +3490,7 @@
    },
    "desc": {
     "en": "Electro crystallized around 1982 in New York and Detroit, when hip hop producers swapped live funk bands for the Roland TR-808 drum machine. The result was robotic, syncopated beats, vocoder voices, and gleaming sci-fi synths built for breakdancers. Afrika Bambaataa's 'Planet Rock', borrowing Kraftwerk melodies, became its big bang, and the style later seeded techno, Miami bass, and countless bass genres.",
-    "zh": "Electro 诞生于八十年代初的纽约与底特律,嘻哈制作人用 TR-808 鼓机取代真人乐队,做出冰冷跳跃的机械节拍,配上声码器人声和科幻感十足的合成器旋律,是街头霹雳舞者的最爱。Afrika Bambaataa 的 Planet Rock 借用 Kraftwerk 的旋律,点燃了整个流派,也为日后的 Techno 和众多贝斯音乐埋下火种。"
+    "zh": "Electro 诞生于八十年代初的纽约与底特律,Hip-Hop 制作人用 TR-808 鼓机取代真人乐队,做出冰冷跳跃的机械节拍,配上声码器人声和科幻感十足的合成器旋律,是街头霹雳舞者的最爱。Afrika Bambaataa 的 Planet Rock 借用 Kraftwerk 的旋律,点燃了整个流派,也为日后的 Techno 和众多贝斯音乐埋下火种。"
    },
    "songs": [
     "Afrika Bambaataa & the Soulsonic Force – Planet Rock",
@@ -3527,7 +3527,7 @@
    },
    "desc": {
     "en": "Miami bass took electro's 808 blueprint and cranked the sub-bass into car-trunk-rattling territory in mid-1980s Florida. Faster tempos, chattering hi-hats, call-and-response party chants, and famously raunchy lyrics defined the sound, built for booming car stereos and block parties. 2 Live Crew became its most notorious ambassadors, and the style's low-end obsession echoes through Southern hip hop and Brazilian funk carioca.",
-    "zh": "八十年代中期的迈阿密,制作人把 Electro 的 808 底鼓低频推到极限,造出能震动整辆汽车的超重低音。节奏更快,踩镲密集,加上喊麦式的派对口号和出了名露骨的歌词,专为汽车音响和街区派对而生。2 Live Crew 是最具争议也最出名的代表,这种对低频的痴迷后来深深影响了美国南部嘻哈和巴西放克。"
+    "zh": "八十年代中期的迈阿密,制作人把 Electro 的 808 底鼓低频推到极限,造出能震动整辆汽车的超重低音。节奏更快,踩镲密集,加上喊麦式的派对口号和出了名露骨的歌词,专为汽车音响和街区派对而生。2 Live Crew 是最具争议也最出名的代表,这种对低频的痴迷后来深深影响了美国南部 Hip-Hop 和巴西 Funk。"
    },
    "songs": [
     "2 Live Crew – Throw the 'D'",
@@ -3668,7 +3668,7 @@
    },
    "desc": {
     "en": "Baltimore club emerged in Maryland in the early 1990s, a frenetic breakbeat-driven dance style running around 130 BPM. DJs like Frank Ski and Scottie B looped chopped vocal snippets over hip hop breaks, ghetto house energy and Miami bass, adding call-and-response chants echoing nearby D.C. go-go. Repetitive, hard-hitting and built for the party, it became Baltimore's own distinctive club sound.",
-    "zh": "Baltimore Club 于九十年代初在美国马里兰州兴起,是一种由碎拍驱动、速度约每分钟一百三十拍的狂热舞曲。Frank Ski、Scottie B 等 DJ 把切碎的人声片段循环叠加在嘻哈碎拍、ghetto house 的能量与 Miami bass 之上,并加入呼应邻近华盛顿 go-go 的一呼一应喊唱。它重复、强劲、专为派对而生,成为巴尔的摩独有的夜店之声。"
+    "zh": "Baltimore Club 于九十年代初在美国马里兰州兴起,是一种由 breakbeat 驱动、速度约每分钟一百三十拍的狂热舞曲。Frank Ski、Scottie B 等 DJ 把切碎的人声片段循环叠加在 Hip-Hopbreakbeat、ghetto house 的能量与 Miami bass 之上,并加入呼应邻近华盛顿 go-go 的一呼一应喊唱。它重复、强劲、专为派对而生,成为巴尔的摩独有的夜店之声。"
    },
    "songs": [
     "Frank Ski – Whores in This House",
@@ -3699,7 +3699,7 @@
    },
    "desc": {
     "en": "Ambient music values atmosphere over rhythm and melody, creating sound you can study closely or simply inhabit. Drawing on dub's studio spaciousness, minimalism's patience, and German kosmische experiments, it crystallized in late-1970s Britain when Brian Eno coined the term for his 1978 album Music for Airports. Its soft, slowly shifting textures work as music for environments as much as for ears.",
-    "zh": "Ambient不追求鲜明的节奏与旋律,而是营造一个可以住进去的声音空间。它吸收了极简音乐的耐心、Dub的混响空间感与德国宇宙音乐的漂浮气质,1978年英国音乐家Brian Eno以专辑《Music for Airports》正式为其命名。柔和而缓慢流动的音色,既可凝神细听,也可化作环境本身的一部分。"
+    "zh": "Ambient 不追求鲜明的节奏与旋律,而是营造一个可以住进去的声音空间。它吸收了极简音乐的耐心、Dub 的混响空间感与德国宇宙音乐的漂浮气质,1978 年英国音乐家 Brian Eno 以专辑《Music for Airports》正式为其命名。柔和而缓慢流动的音色,既可凝神细听,也可化作环境本身的一部分。"
    },
    "songs": [
     "Brian Eno – 1/1",
@@ -3732,7 +3732,7 @@
    },
    "desc": {
     "en": "Emerging across Europe and America in the late 1960s and early 1970s, new-age music aims squarely at calm: gentle synthesizer washes, acoustic textures, and nature sounds crafted for relaxation, meditation, and healing. It borrowed ambient's stillness and the warmth of folk and classical traditions, flourishing commercially through the 1980s. Enya's crystalline, endlessly multi-tracked vocals made her the style's most recognizable star.",
-    "zh": "New Age兴起于1960年代末至70年代初的欧美,以放松、冥想与疗愈为目标:温柔的合成器音墙、原声乐器与自然声响交织,几乎听不到具有攻击性的节奏。它继承了Ambient的静谧,又带着民谣与古典乐的温暖,1980年代进入商业上的黄金期。爱尔兰歌手Enya以层层叠加的空灵人声成为最具代表性的巨星。"
+    "zh": "New Age 兴起于 1960 年代末至 70 年代初的欧美,以放松、冥想与疗愈为目标:温柔的合成器音墙、原声乐器与自然声响交织,几乎听不到具有攻击性的节奏。它继承了 Ambient 的静谧,又带着民谣与古典乐的温暖,1980 年代进入商业上的黄金期。爱尔兰歌手 Enya 以层层叠加的空灵人声成为最具代表性的巨星。"
    },
    "songs": [
     "Enya – Orinoco Flow",
@@ -3835,7 +3835,7 @@
    },
    "desc": {
     "en": "Illbient took root in early-1990s Brooklyn, its name fusing hip-hop slang 'ill' with 'ambient.' Pioneers DJ Spooky and DJ Olive layered dub-heavy bass, industrial texture and hip-hop breaks into murky, collage-like urban soundscapes mirroring New York's grime and diversity. Downtempo and experimental, it treated the mixing desk as an instrument, weaving world-music samples and dissonance into an atmospheric, avant-garde form of city music.",
-    "zh": "Illbient 于 1990 年代初扎根于纽约布鲁克林,名字由嘻哈俚语 ill 与 ambient 拼合而成。先驱 DJ Spooky 与 DJ Olive 把厚重的 dub 低音、industrial 质感与 hip hop 采样节拍层叠成浑浊、拼贴式的都市声景,映照出纽约的杂芜与多元。它节奏舒缓、实验性强,把调音台当作乐器,将世界音乐采样与不协和音织入充满氛围感的前卫城市音乐。"
+    "zh": "Illbient 于 1990 年代初扎根于纽约布鲁克林,名字由 Hip-Hop 俚语 ill 与 ambient 拼合而成。先驱 DJ Spooky 与 DJ Olive 把厚重的 dub 低音、industrial 质感与 hip hop 采样节拍层叠成浑浊、拼贴式的都市声景,映照出纽约的杂芜与多元。它节奏舒缓、实验性强,把调音台当作乐器,将世界音乐采样与不协和音织入充满氛围感的前卫城市音乐。"
    },
    "songs": [
     "DJ Spooky – Galactic Funk",
@@ -3901,7 +3901,7 @@
    },
    "desc": {
     "en": "Chill-out is less a strict genre than a mood: mellow, downtempo electronic music for decompressing after the rave. The name comes from the ambient-filled White Room at London's Heaven club in 1989, and the vibe later migrated to Ibiza sunsets at Café del Mar. Air's languid, jazzy French electronica—epitomized by La Femme d'Argent—captured its golden late-1990s moment perfectly.",
-    "zh": "Chill-out与其说是严格的流派,不如说是一种松弛的氛围:舒缓的电子乐,专治狂欢之后的疲惫。名字源于1989年伦敦Heaven夜店里的白色房间,驻场DJ在那里播放Ambient音乐让舞客歇脚;后来这股风潮蔓延到伊维萨岛Café del Mar的日落时分。法国组合Air慵懒迷人的作品,是90年代末这一风格的巅峰代表。"
+    "zh": "Chill-out 与其说是严格的流派,不如说是一种松弛的氛围:舒缓的电子乐,专治狂欢之后的疲惫。名字源于 1989 年伦敦 Heaven 夜店里的白色房间,驻场 DJ 在那里播放 Ambient 音乐让舞客歇脚;后来这股风潮蔓延到伊维萨岛 Café del Mar 的日落时分。法国组合 Air 慵懒迷人的作品,是 90 年代末这一风格的巅峰代表。"
    },
    "songs": [
     "Air – La Femme d'Argent",
@@ -3938,7 +3938,7 @@
    },
    "desc": {
     "en": "Rising from Bristol's multicultural club scene around the turn of the 1990s, trip hop slowed hip hop breakbeats to a crawl and soaked them in dub bass, jazzy samples, and cinematic melancholy, often fronted by haunted vocals. It became Britain's moodiest musical export. Massive Attack's Unfinished Sympathy proved sampled beats could carry symphonic emotional weight, while Portishead and Tricky deepened the shadows.",
-    "zh": "1990年前后,英国港口城市布里斯托的多元文化俱乐部圈孕育出Trip Hop:把Hip Hop的碎拍放慢到近乎爬行,浸泡在Dub低音、Jazz采样与电影般的忧郁气氛里,常配以幽魂般的人声。Massive Attack、Portishead与Tricky并称布里斯托之声三巨头,《Unfinished Sympathy》证明了采样节拍也能承载交响乐般的深情。"
+    "zh": "1990 年前后,英国港口城市布里斯托的多元文化俱乐部圈孕育出 Trip Hop:把 Hip Hop 的 breakbeat 放慢到近乎爬行,浸泡在 Dub 低音、Jazz 采样与电影般的忧郁气氛里,常配以幽魂般的人声。Massive Attack、Portishead 与 Tricky 并称布里斯托之声三巨头,《Unfinished Sympathy》证明了采样节拍也能承载交响乐般的深情。"
    },
    "songs": [
     "Massive Attack – Unfinished Sympathy",
@@ -4008,7 +4008,7 @@
    },
    "desc": {
     "en": "Instrumental hip-hop foregrounds the producer's beat as a standalone art form, stripping away the rapper to let sampled loops, drum programming and turntable textures carry the piece. Emerging through the 1990s, it reached its creative peak with Detroit's J Dilla, whose 2006 album Donuts became a touchstone, and Madlib, whose crate-digging collages redefined how hip-hop instrumentals could feel.",
-    "zh": "Instrumental hip-hop 把制作人的节拍本身当作独立的艺术形式,去掉说唱歌手,让采样循环、鼓机编排与打碟质感独自撑起整首作品。它在 1990 年代逐渐成形,并在底特律的 J Dilla 手中达到创作巅峰——他 2006 年的专辑《Donuts》成为标杆;Madlib 则以翻挖唱片拼贴的手法,重新定义了嘻哈器乐的听感。"
+    "zh": "Instrumental hip-hop 把制作人的节拍本身当作独立的艺术形式,去掉说唱歌手,让采样循环、鼓机编排与打碟质感独自撑起整首作品。它在 1990 年代逐渐成形,并在底特律的 J Dilla 手中达到创作巅峰——他 2006 年的专辑《Donuts》成为标杆;Madlib 则以翻挖唱片拼贴的手法,重新定义了 Hip-Hop 器乐的听感。"
    },
    "songs": [
     "J Dilla – Workinonit",
@@ -4044,7 +4044,7 @@
    },
    "desc": {
     "en": "Glitch hop emerged in the mid-2000s, splicing the digital errors and clicks of glitch music onto hip-hop's swung, head-nodding rhythms. Producers embraced stutters, buffer bursts and heavily processed samples, later fusing them with heavier, funk-tinged bass for dancefloors. Los Angeles beat-scene figures like Flying Lotus and the electro-leaning Glitch Mob pushed the style toward wider audiences.",
-    "zh": "Glitch hop 兴起于 2000 年代中期,把 glitch 音乐里的数字错误与咔哒声,嫁接到嘻哈那种摇摆、令人点头的节奏之上。制作人偏爱结巴般的卡顿、缓冲爆音与经过重度处理的采样,后来又融入更厚重、带 funk 色彩的低音,走向舞池。洛杉矶节拍圈的 Flying Lotus,以及偏 electro 风格的 The Glitch Mob,把这一风格推向更广的听众。"
+    "zh": "Glitch hop 兴起于 2000 年代中期,把 glitch 音乐里的数字错误与咔哒声,嫁接到 Hip-Hop 那种摇摆、令人点头的节奏之上。制作人偏爱结巴般的卡顿、缓冲爆音与经过重度处理的采样,后来又融入更厚重、带 funk 色彩的低音,走向舞池。洛杉矶节拍圈的 Flying Lotus,以及偏 electro 风格的 The Glitch Mob,把这一风格推向更广的听众。"
    },
    "songs": [
     "The Glitch Mob – We Can Make the World Stop",
@@ -4151,7 +4151,7 @@
    },
    "desc": {
     "en": "Funktronica took shape in the 2000s as American producers welded funk's syncopated basslines and horn stabs to electronic beats, glitch-hop textures and hip-hop swagger. Built for festival dancefloors, it swings between organic live grooves and heavy sampled production. Canadian trio The New Deal pioneered the live approach, while Pretty Lights and GRiZ pushed the genre toward glitchy, bass-heavy heights.",
-    "zh": "Funktronica 成型于二十一世纪初,由美国制作人将 funk 音乐切分的贝斯线与铜管乐句,同电子节拍、glitch hop 音色以及嘻哈的律动嫁接而成。它为音乐节舞池而生,游走于有机的现场律动与厚重的采样制作之间。加拿大三人组 The New Deal 开创了现场演奏的路线,而 Pretty Lights 与 GRiZ 则把这一流派推向充满故障感、低音深沉的境地。"
+    "zh": "Funktronica 成型于二十一世纪初,由美国制作人将 funk 音乐切分的贝斯线与铜管乐句,同电子节拍、glitch hop 音色以及 Hip-Hop 的律动嫁接而成。它为音乐节舞池而生,游走于有机的现场律动与厚重的采样制作之间。加拿大三人组 The New Deal 开创了现场演奏的路线,而 Pretty Lights 与 GRiZ 则把这一流派推向充满故障感、低音深沉的境地。"
    },
    "songs": [
     "The New Deal – The Deal",
@@ -4186,7 +4186,7 @@
    },
    "desc": {
     "en": "Broken beat crystallised in late-1990s West London, centred on the Ladbroke Grove scene. Producers abandoned four-on-the-floor for syncopated, stuttering rhythms laced with 1970s jazz-funk chords, soulful vocals and drum-and-bass energy. The result was clubby yet unpredictable. Collective Bugz in the Attic, alongside IG Culture and 4hero, defined the sound, championed at club nights like Co-Op.",
-    "zh": "Broken Beat 于二十世纪九十年代末在伦敦西区成形,以 Ladbroke Grove 一带的场景为中心。制作人放弃了四四拍的规整律动,转而采用切分、跳跃而破碎的节奏,糅合七十年代 jazz-funk 的和声、灵魂乐人声与鼓打贝斯的能量,既适合舞池又难以预料。团体 Bugz in the Attic 与 IG Culture、4hero 一同奠定了这一声音,并在 Co-Op 等派对上得到推广。"
+    "zh": "Broken Beat 于二十世纪九十年代末在伦敦西区成形,以 Ladbroke Grove 一带的场景为中心。制作人放弃了四四拍的规整律动,转而采用切分、跳跃而破碎的节奏,糅合七十年代 jazz-funk 的和声、Soul 人声与鼓打贝斯的能量,既适合舞池又难以预料。团体 Bugz in the Attic 与 IG Culture、4hero 一同奠定了这一声音,并在 Co-Op 等派对上得到推广。"
    },
    "songs": [
     "4hero – Les Fleur",
@@ -4283,7 +4283,7 @@
    },
    "desc": {
     "en": "In early-1970s West Berlin, musicians pushed krautrock's cosmic side into pure electronics, letting modular synthesizers and hypnotic sequencer patterns unfold across ten- or twenty-minute journeys. The Berlin School sound feels vast and interstellar: slowly mutating arpeggios beneath drifting pads. Tangerine Dream's 1974 album Phaedra set the blueprint, and the style's pulsing sequences directly foreshadowed trance, ambient, and much of modern synthesizer music.",
-    "zh": "1970年代初的西柏林,一批音乐人把Krautrock的迷幻气质推向纯电子领域:模块合成器与音序器编织出不断循环、缓慢变化的琶音,乐曲动辄长达二十分钟,宛如一场太空漫游。Tangerine Dream的专辑《Phaedra》是这一流派的蓝图,Klaus Schulze同为核心人物。柏林学派的脉冲式音序日后深刻影响了Trance与Ambient。"
+    "zh": "1970 年代初的西柏林,一批音乐人把 Krautrock 的迷幻气质推向纯电子领域:模块合成器与音序器编织出不断循环、缓慢变化的琶音,乐曲动辄长达二十分钟,宛如一场太空漫游。Tangerine Dream 的专辑《Phaedra》是这一流派的蓝图,Klaus Schulze 同为核心人物。柏林学派的脉冲式音序日后深刻影响了 Trance 与 Ambient。"
    },
    "songs": [
     "Tangerine Dream – Phaedra",
@@ -4317,7 +4317,7 @@
    },
    "desc": {
     "en": "In 1948 Paris, radio engineer Pierre Schaeffer began treating recorded sound itself as raw musical material, splicing tape captures of trains, voices, and everyday objects into abstract compositions. Musique concrète rejected instruments and notation entirely, working directly with sound on tape—cutting, reversing, and re-pitching it. Its collage logic, sampling decades before samplers existed, laid conceptual foundations for nearly all later electronic music.",
-    "zh": "1948年,法国工程师Pierre Schaeffer在巴黎的广播电台里,把火车、人声和日常器物的录音剪辑拼贴成乐曲,开创了具体音乐。它不依赖乐器与乐谱,而是把录音本身当作创作素材,在磁带上剪切、倒放、变速。这种先有声音、后有作品的思路,堪称采样文化的鼻祖,深刻影响了此后几乎所有电子音乐的发展。"
+    "zh": "1948 年,法国工程师 Pierre Schaeffer 在巴黎的广播电台里,把火车、人声和日常器物的录音剪辑拼贴成乐曲,开创了具体音乐。它不依赖乐器与乐谱,而是把录音本身当作创作素材,在磁带上剪切、倒放、变速。这种先有声音、后有作品的思路,堪称采样文化的鼻祖,深刻影响了此后几乎所有电子音乐的发展。"
    },
    "songs": [
     "Pierre Schaeffer – Étude aux chemins de fer",
@@ -4348,7 +4348,7 @@
    },
    "desc": {
     "en": "Glitch makes music from digital failure: CD skips, software errors, clicks, and static arranged into rhythm and texture. Coalescing during the 1990s across Germany, Japan, and Britain, it turned laptop malfunction into a refined aesthetic—sometimes abrasive, sometimes strangely serene. German project Oval, who painted on compact discs to make them stutter, produced the style's founding statements and inspired a generation of laptop composers.",
-    "zh": "Glitch把数字世界的事故变成音乐:光盘跳针、软件出错、爆音与底噪,被精心编排成节奏与织体。它在1990年代的德国、日本与英国逐渐成形,让电脑故障声升华为一种精致美学,时而刺耳,时而出奇地宁静。德国组合Oval在光盘表面涂画使其跳读,由此创作出这一流派的奠基之作。"
+    "zh": "Glitch 把数字世界的事故变成音乐:光盘跳针、软件出错、爆音与底噪,被精心编排成节奏与织体。它在 1990 年代的德国、日本与英国逐渐成形,让电脑故障声升华为一种精致美学,时而刺耳,时而出奇地宁静。德国组合 Oval 在光盘表面涂画使其跳读,由此创作出这一流派的奠基之作。"
    },
    "songs": [
     "Oval – Do While",
@@ -4382,7 +4382,7 @@
    },
    "desc": {
     "en": "IDM grew out of Britain's early-1990s rave comedown, when producers took techno and breakbeats home from the club and made them strange: intricate drum programming, warped textures, and emotive ambient melodies built for headphones rather than dancefloors. Warp Records' Artificial Intelligence compilations named the scene, and Aphex Twin became its endlessly inventive figurehead, equal parts prankster and melodist.",
-    "zh": "1990年代初,英国锐舞热潮退去,一批制作人把Techno与碎拍带回家中精雕细琢:繁复的鼓机编程、扭曲的音色、动人的Ambient旋律,这是为耳机而非舞池而生的电子乐,被称作IDM。Warp唱片的《Artificial Intelligence》系列合辑为这一场景定名,Aphex Twin则是其中鬼才般的旗帜人物。"
+    "zh": "1990 年代初,英国 rave 热潮退去,一批制作人把 Techno 与 breakbeat 带回家中精雕细琢:繁复的鼓机编程、扭曲的音色、动人的 Ambient 旋律,这是为耳机而非舞池而生的电子乐,被称作 IDM。Warp 唱片的《Artificial Intelligence》系列合辑为这一场景定名,Aphex Twin 则是其中鬼才般的旗帜人物。"
    },
    "songs": [
     "Aphex Twin – Xtal",
@@ -4415,7 +4415,7 @@
    },
    "desc": {
     "en": "Noise music treats harsh, unwanted sound as the material itself, abandoning melody, harmony and steady rhythm. Its roots reach back to Italian Futurist Luigi Russolo around 1913, but it crystallized through the 1970s and 1980s American, Japanese and European avant-garde scenes. Textures range from screeching feedback to dense electronic walls. Japan's Merzbow became the genre's defining figure, releasing hundreds of punishing, saturated recordings.",
-    "zh": "噪音音乐把刺耳、通常被视为杂音的声响本身当作创作素材,基本抛弃了旋律、和声与规整节拍。它的观念源头可追溯到1913年意大利未来主义者Luigi Russolo,但真正成型是在二十世纪七八十年代美国、日本与欧洲的前卫场景里。声音从尖啸的反馈到密不透风的电子声墙,极具冲击力。日本艺术家Merzbow以数百张饱和而狂暴的作品成为这一流派的代表人物。"
+    "zh": "噪音音乐把刺耳、通常被视为杂音的声响本身当作创作素材,基本抛弃了旋律、和声与规整节拍。它的观念源头可追溯到 1913 年意大利未来主义者 Luigi Russolo,但真正成型是在二十世纪七八十年代美国、日本与欧洲的前卫场景里。声音从尖啸的反馈到密不透风的电子声墙,极具冲击力。日本艺术家 Merzbow 以数百张饱和而狂暴的作品成为这一流派的代表人物。"
    },
    "songs": [
     "Luigi Russolo – Risveglio di una Città",
@@ -4449,7 +4449,7 @@
    },
    "desc": {
     "en": "Drone music builds long, static pieces from sustained tones and tone clusters, where harmony barely shifts and silence nearly vanishes. It emerged in early-1960s America out of minimalism and the sustained textures of Indian classical music. La Monte Young pioneered the approach with his Theatre of Eternal Music, calling it the sustained-tone branch of minimalism. The style later fed ambient, dark ambient and drone metal.",
-    "zh": "Drone(持续音音乐)用长时间不变的持续音与音簇构筑作品,和声几乎不动,静默近乎消失,营造出沉浸而催眠的听感。它在二十世纪六十年代初的美国成形,源自极简主义,也吸收了印度古典音乐绵延不断的音色。La Monte Young以其Theatre of Eternal Music开创了这种手法,称之为极简主义中的持续音分支。这一风格后来滋养了氛围、暗黑氛围乃至drone metal。"
+    "zh": "Drone(持续音音乐)用长时间不变的持续音与音簇构筑作品,和声几乎不动,静默近乎消失,营造出沉浸而催眠的听感。它在二十世纪六十年代初的美国成形,源自极简主义,也吸收了印度古典音乐绵延不断的音色。La Monte Young 以其 Theatre of Eternal Music 开创了这种手法,称之为极简主义中的持续音分支。这一风格后来滋养了氛围、暗黑氛围乃至 drone metal。"
    },
    "songs": [
     "La Monte Young – The Well-Tuned Piano",
@@ -4483,7 +4483,7 @@
    },
    "desc": {
     "en": "Deconstructed club strips dance music down to jagged fragments, replacing steady four-on-the-floor grooves with abrupt switch-ups, atonal blasts and metallic sound design built from gunshots and shattering glass. It grew out of late-2000s New York, especially the GHE20G0TH1K parties, and spread through international producer networks by the mid-2010s. SOPHIE became a defining voice, fusing this abrasion with hyper-glossy pop.",
-    "zh": "解构俱乐部把舞曲拆解成锋利的碎片,放弃四拍到底的稳定律动,转而使用突兀的节奏切换、无调性的爆发,以及由枪声、碎玻璃采样拼出的金属质感音效,气氛紧张而侵略。它源自二十世纪末纽约,尤其是GHE20G0TH1K派对,并在2010年代中期通过国际制作人网络扩散。SOPHIE是标志性人物,把这种粗粝质感与极度光滑的流行声响融合在一起。"
+    "zh": "解构俱乐部把舞曲拆解成锋利的碎片,放弃四拍到底的稳定律动,转而使用突兀的节奏切换、无调性的爆发,以及由枪声、碎玻璃采样拼出的金属质感音效,气氛紧张而侵略。它源自二十世纪末纽约,尤其是 GHE20G0TH1K 派对,并在 2010 年代中期通过国际制作人网络扩散。SOPHIE 是标志性人物,把这种粗粝质感与极度光滑的流行声响融合在一起。"
    },
    "songs": [
     "SOPHIE – Bipp",
@@ -4576,7 +4576,7 @@
    },
    "desc": {
     "en": "Synth-pop crystallized between 1977 and 1980 in Britain, Germany, and Japan, when affordable synthesizers let post-punk kids build pop songs entirely from electronics. Cold machine pulses wrapped around warm, catchy melodies and detached, futuristic vocals, defining the early-1980s new-romantic era of MTV. Depeche Mode grew from teen sensations into the genre's most enduring giants, influencing techno and house pioneers alike.",
-    "zh": "1977 至 1980 年间,平价合成器的普及让英国、德国和日本的后朋克青年得以完全用电子设备来写流行歌,Synth-pop 就此成型。冰冷的机器脉冲包裹着温暖上口的旋律,唱腔疏离而具未来感,定义了八十年代初的新浪漫与音乐电视时代。Depeche Mode 从青春偶像成长为流派最长青的巨人,连 Techno 与浩室先驱都深受其启发。"
+    "zh": "1977 至 1980 年间,平价合成器的普及让英国、德国和日本的后朋克青年得以完全用电子设备来写流行歌,Synth-pop 就此成型。冰冷的机器脉冲包裹着温暖上口的旋律,唱腔疏离而具未来感,定义了八十年代初的新浪漫与音乐电视时代。Depeche Mode 从青春偶像成长为流派最长青的巨人,连 Techno 与 House 先驱都深受其启发。"
    },
    "songs": [
     "Gary Numan – Cars",
@@ -4609,7 +4609,7 @@
    },
    "desc": {
     "en": "New wave rose in the mid-to-late 1970s in the US and UK as punk's catchier, more colorful sibling. It kept the energy but added pop hooks, quirky humor, danceable rhythms, and increasingly prominent synthesizers, becoming the defining sound of early MTV. Blondie moved effortlessly between punk, disco, and pop, embodying the style's playful eclecticism that carried electronic textures into the global mainstream.",
-    "zh": "七十年代中后期,新浪潮在英美两地崛起,像是朋克那位更悦耳、更缤纷的手足。它保留了朋克的能量,却加入流行式的记忆点、古灵精怪的幽默、适合起舞的节奏和日益突出的合成器,成为音乐电视时代开端的标志性声音。Blondie 在朋克、迪斯科与流行之间自如穿梭,正体现了这种俏皮的兼收并蓄,把电子音色送进了全球主流。"
+    "zh": "七十年代中后期,新浪潮在英美两地崛起,像是朋克那位更悦耳、更缤纷的手足。它保留了朋克的能量,却加入流行式的记忆点、古灵精怪的幽默、适合起舞的节奏和日益突出的合成器,成为音乐电视时代开端的标志性声音。Blondie 在朋克、Disco 与流行之间自如穿梭,正体现了这种俏皮的兼收并蓄,把电子音色送进了全球主流。"
    },
    "songs": [
     "Blondie – Heart of Glass",
@@ -4676,7 +4676,7 @@
    },
    "desc": {
     "en": "Emerging in the late 1990s across Europe and American cities like Detroit and New York, electroclash revived the trashy glamour of early-1980s synth-pop and new wave, welding it to techno's pulse. Its sound favors cold analogue synths, deadpan vocals, showmanship and camp humor over dancefloor rigidity. Miss Kittin & The Hacker typified the style, and New York's 2001 Electroclash Festival gave the movement its name.",
-    "zh": "电子碰撞乐兴起于二十世纪九十年代末,横跨欧洲与底特律、纽约等美国城市,是对当时僵化舞池浩室的一种回应。它把八十年代初 Synth-pop 与 New Wave 的廉价华丽感,嫁接到浩室般的脉动节拍之上,偏爱冰冷的模拟合成器音色、面无表情的念白式演唱,以及夸张做作的舞台表演与黑色幽默。Miss Kittin & The Hacker 是最具代表性的组合,纽约二零零一年的同名音乐节让这一潮流正式得名。"
+    "zh": "电子碰撞乐兴起于二十世纪九十年代末,横跨欧洲与底特律、纽约等美国城市,是对当时僵化舞池 House 的一种回应。它把八十年代初 Synth-pop 与 New Wave 的廉价华丽感,嫁接到 House 般的脉动节拍之上,偏爱冰冷的模拟合成器音色、面无表情的念白式演唱,以及夸张做作的舞台表演与黑色幽默。Miss Kittin & The Hacker 是最具代表性的组合,纽约二零零一年的同名音乐节让这一潮流正式得名。"
    },
    "songs": [
     "Miss Kittin & The Hacker – Frank Sinatra",
@@ -4711,7 +4711,7 @@
    },
    "desc": {
     "en": "Chiptune turns the primitive sound chips of early computers and game consoles into instruments. Emerging in Japan in the late 1970s and early 1980s alongside arcade culture, its bright square waves and rapid-fire arpeggios defined a generation of game soundtracks before becoming a genre in its own right. Yellow Magic Orchestra sampled arcade bleeps as early as 1978, presaging the entire aesthetic.",
-    "zh": "Chiptune把早期电脑与游戏机里简陋的音源芯片变成乐器,诞生于1970年代末至80年代初日本的街机浪潮之中。明亮的方波音色、飞快的琶音,先是定义了一代游戏配乐,后来发展为独立的音乐类型。Yellow Magic Orchestra早在1978年就把街机音效采样进作品,堪称这种像素美学的先声。"
+    "zh": "Chiptune 把早期电脑与游戏机里简陋的音源芯片变成乐器,诞生于 1970 年代末至 80 年代初日本的街机浪潮之中。明亮的方波音色、飞快的琶音,先是定义了一代游戏配乐,后来发展为独立的音乐类型。Yellow Magic Orchestra 早在 1978 年就把街机音效采样进作品,堪称这种像素美学的先声。"
    },
    "songs": [
     "Yellow Magic Orchestra – Computer Game",
@@ -4746,7 +4746,7 @@
    },
    "desc": {
     "en": "Synthwave is 1980s nostalgia rendered in sound: gated drums, neon-bright analog leads, and the atmosphere of vintage action films and arcade games. It coalesced in mid-2000s France among producers raised on John Carpenter scores, Italo disco, and French house. Kavinsky's Nightcall, featured in the 2011 film Drive, beamed the retro-futurist aesthetic to a global audience and cemented the genre's cinematic identity.",
-    "zh": "Synthwave是用声音复刻的80年代怀旧梦:闸门混响的鼓声、霓虹般明亮的模拟合成器,以及老式动作电影与电子游戏的氛围。它于2000年代中期在法国成形,创作者大多是听着John Carpenter的电影配乐和Italo Disco长大的一代。Kavinsky的《Nightcall》随2011年电影《Drive》响遍世界,让这种复古未来主义广为人知。"
+    "zh": "Synthwave 是用声音复刻的 80 年代怀旧梦:闸门混响的鼓声、霓虹般明亮的模拟合成器,以及老式动作电影与电子游戏的氛围。它于 2000 年代中期在法国成形,创作者大多是听着 John Carpenter 的电影配乐和 Italo Disco 长大的一代。Kavinsky 的《Nightcall》随 2011 年电影《Drive》响遍世界,让这种复古未来主义广为人知。"
    },
    "songs": [
     "Kavinsky – Nightcall",
@@ -4779,7 +4779,7 @@
    },
    "desc": {
     "en": "Born on the internet around 2010, vaporwave slows and loops fragments of 1980s smooth jazz, mall muzak, and Japanese city pop until they feel like memories of a future that never arrived. Equal parts music genre and visual meme—Greek busts, pink grids, obsolete operating systems—its ironic yet melancholy tone was defined by Macintosh Plus's 2011 landmark album Floral Shoppe.",
-    "zh": "Vaporwave诞生于2010年前后的互联网,它把80年代的柔和爵士、商场背景乐与日本City Pop切片、放慢、循环,听起来像一段从未到来的未来的回忆。它既是音乐流派也是视觉迷因:希腊雕像、粉紫网格、老旧的电脑界面。Macintosh Plus在2011年发表的专辑《Floral Shoppe》奠定了这种既讽刺又忧伤的基调。"
+    "zh": "Vaporwave 诞生于 2010 年前后的互联网,它把 80 年代的柔和爵士、商场背景乐与日本 City Pop 切片、放慢、循环,听起来像一段从未到来的未来的回忆。它既是音乐流派也是视觉迷因:希腊雕像、粉紫网格、老旧的电脑界面。Macintosh Plus 在 2011 年发表的专辑《Floral Shoppe》奠定了这种既讽刺又忧伤的基调。"
    },
    "songs": [
     "Macintosh Plus – リサフランク420 / 現代のコンピュー",
@@ -4812,7 +4812,7 @@
    },
    "desc": {
     "en": "Future funk grew out of vaporwave in the early 2010s, but flips its melancholy into bright, danceable energy. Producers chop and loop 1970s–80s disco, funk and especially Japanese city pop, layering filtered French-house grooves and punchy drums. The result is nostalgic yet upbeat, often paired with retro anime visuals. Macross 82-99 helped define the sound, alongside Night Tempo and Yung Bae.",
-    "zh": "Future Funk在2010年代初从vaporwave中生长出来,却把后者的忧郁翻转成明亮好跳的能量。制作人把七八十年代的disco、funk,尤其是日本city pop切片、循环,叠加带滤波的French house律动和有力的鼓点,做出既怀旧又轻快的舞曲,常配上复古动画画面。Macross 82-99是塑造这一声音的关键人物,Night Tempo与Yung Bae也功不可没。"
+    "zh": "Future Funk 在 2010 年代初从 vaporwave 中生长出来,却把后者的忧郁翻转成明亮好跳的能量。制作人把七八十年代的 disco、funk,尤其是日本 city pop 切片、循环,叠加带滤波的 French house 律动和有力的鼓点,做出既怀旧又轻快的舞曲,常配上复古动画画面。Macross 82-99 是塑造这一声音的关键人物,Night Tempo 与 Yung Bae 也功不可没。"
    },
    "songs": [
     "Macross 82-99 – Selfish High Heels",
@@ -5019,7 +5019,7 @@
    },
    "desc": {
     "en": "EBM, or electronic body music, hardened in early-1980s Western Europe, especially Belgium and West Germany. It welded industrial music's severity to danceable sequencer basslines, militant four-on-the-floor drums, and barked, commanding vocals, creating a muscular sound made for dark clubs. Front 242 named and defined the genre, and its stomping physicality later fed new beat, techno, and today's industrial-leaning club revival.",
-    "zh": "八十年代初的西欧,尤其是比利时和西德,诞生了 EBM,即电子身体音乐。它把工业音乐的冷峻焊接在可以起舞的音序器贝斯线、军事化的四四拍鼓点和口令般的低吼人声之上,构成一种为黑暗俱乐部而生的肌肉感声响。Front 242 亲手命名并定义了这一流派,其跺脚般的力量感后来滋养了 New Beat、Techno 和当今的工业系俱乐部复兴。"
+    "zh": "八十年代初的西欧,尤其是比利时和西德,诞生了 EBM,即电子身体音乐。它把 Industrial 音乐的冷峻焊接在可以起舞的音序器贝斯线、军事化的四四拍鼓点和口令般的低吼人声之上,构成一种为黑暗俱乐部而生的肌肉感声响。Front 242 亲手命名并定义了这一流派,其跺脚般的力量感后来滋养了 New Beat、Techno 和当今的工业系俱乐部复兴。"
    },
    "songs": [
     "DAF – Der Mussolini",
@@ -5052,7 +5052,7 @@
    },
    "desc": {
     "en": "New beat was Belgium's strange gift to dance music: mid-1980s DJs slowed imported EBM and acid records to a heavy, hypnotic crawl around 100 BPM, and producers soon crafted purpose-built tracks full of dark synths and deadpan vocals. Briefly a national craze, it fed directly into hardcore techno and rave. A Split-Second's 'Flesh', famously played at the wrong speed, started it all.",
-    "zh": "八十年代中后期的比利时,DJ 们把 EBM 与酸性舞曲唱片放慢转速播放,得到一种约每分钟一百拍、阴沉而催眠的律动,New Beat 由此诞生。低音合成器与冷面人声构成其独特气质,一度风靡全国,并直接催生了后来的 Hardcore 与锐舞浪潮。据说一切始于 A Split-Second 的《Flesh》被以错误转速播放的那一刻。"
+    "zh": "八十年代中后期的比利时,DJ 们把 EBM 与酸性舞曲唱片放慢转速播放,得到一种约每分钟一百拍、阴沉而催眠的律动,New Beat 由此诞生。低音合成器与冷面人声构成其独特气质,一度风靡全国,并直接催生了后来的 Hardcore 与 rave 浪潮。据说一切始于 A Split-Second 的《Flesh》被以错误转速播放的那一刻。"
    },
    "songs": [
     "A Split-Second – Flesh",
@@ -5115,7 +5115,7 @@
    },
    "desc": {
     "en": "Futurepop appeared in late-1990s Western Europe when EBM veterans smoothed their harsh edges with trance's glossy supersaw leads and anthemic, fully sung choruses. The result kept industrial's dark themes and club stomp but added melody and emotional uplift, making it the soundtrack of the cybergoth scene. VNV Nation led the movement, alongside Covenant and Apoptygma Berzerk, dominating European alternative dancefloors through the 2000s.",
-    "zh": "九十年代末的西欧,一批 EBM 老将用 Trance 光滑恢弘的合成器主音和真正开口歌唱的副歌,磨平了自己声音的棱角,Futurepop 应运而生。它保留了工业音乐的黑暗主题与俱乐部跺脚节奏,却添上旋律与情绪的升腾,成为赛博哥特族群的原声。VNV Nation 领军,Covenant 与 Apoptygma Berzerk 并肩,统治了千禧年代的欧洲另类舞池。"
+    "zh": "九十年代末的西欧,一批 EBM 老将用 Trance 光滑恢弘的合成器主音和真正开口歌唱的副歌,磨平了自己声音的棱角,Futurepop 应运而生。它保留了 Industrial 音乐的黑暗主题与俱乐部跺脚节奏,却添上旋律与情绪的升腾,成为赛博哥特族群的原声。VNV Nation 领军,Covenant 与 Apoptygma Berzerk 并肩,统治了千禧年代的欧洲另类舞池。"
    },
    "songs": [
     "VNV Nation – Beloved",
@@ -5150,7 +5150,7 @@
    },
    "desc": {
     "en": "Witch house is a murky electronic microgenre that surfaced around 2006–2009 in the United States, blending trap and chopped-and-screwed hip-hop with noise, drone, industrial and gothic atmospheres. Producers layer heavily slowed, reverb-drenched vocals, high keyboard effects and trap drum loops over occult, horror-tinged imagery. The Michigan duo Salem pioneered the sound, while producer Pictureplane coined the term in 2009; it flourished on Tumblr and Bandcamp.",
-    "zh": "Witch House 是一种阴郁的电子小众流派,约在二零零六至二零零九年间于美国浮现,把 Trap 节拍与放慢变调的休斯敦嘻哈,同噪音、长音铺陈、工业与哥特氛围糅合在一起。制作人常把人声大幅放慢、浸入厚重混响,再叠上尖利的键盘音效与 Trap 鼓循环,配以神秘学与恐怖色彩的意象。密歇根二人组 Salem 是开创者,制作人 Pictureplane 于二零零九年为其命名,并在 Tumblr 与 Bandcamp 上盛行一时。"
+    "zh": "Witch House 是一种阴郁的电子小众流派,约在二零零六至二零零九年间于美国浮现,把 Trap 节拍与放慢变调的休斯敦 Hip-Hop,同噪音、长音铺陈、工业与哥特氛围糅合在一起。制作人常把人声大幅放慢、浸入厚重混响,再叠上尖利的键盘音效与 Trap 鼓循环,配以神秘学与恐怖色彩的意象。密歇根二人组 Salem 是开创者,制作人 Pictureplane 于二零零九年为其命名,并在 Tumblr 与 Bandcamp 上盛行一时。"
    },
    "songs": [
     "Salem – King Night",
@@ -5183,7 +5183,7 @@
    },
    "desc": {
     "en": "Jazz took shape in late-nineteenth-century New Orleans, where blues, ragtime, church spirituals, and brass-band marches collided in a port city's melting pot. Its heart is improvisation: swing rhythm and blue notes endlessly reinvented across a century of styles, from big band to bebop to fusion. Louis Armstrong's trumpet made the soloist the story, defining the sound of American modernity.",
-    "zh": "19世纪末的新奥尔良是座熔炉般的港口城市,布鲁斯、拉格泰姆、教堂灵歌与铜管进行曲在此碰撞,孕育出Jazz。它的灵魂在于即兴:摇摆的节奏与忧郁的蓝调音符,在一个世纪里不断变形,从大乐队、Bebop到融合爵士。Louis Armstrong的小号让独奏者成为叙事的主角,定义了美国现代性的声音。"
+    "zh": "19 世纪末的新奥尔良是座熔炉般的港口城市,布鲁斯、拉格泰姆、教堂灵歌与铜管进行曲在此碰撞,孕育出 Jazz。它的灵魂在于即兴:摇摆的节奏与忧郁的蓝调音符,在一个世纪里不断变形,从大乐队、Bebop 到融合爵士。Louis Armstrong 的小号让独奏者成为叙事的主角,定义了美国现代性的声音。"
    },
    "songs": [
     "Louis Armstrong – West End Blues",
@@ -5382,7 +5382,7 @@
    },
    "desc": {
     "en": "Jazz fusion took shape in the late 1960s as musicians married jazz improvisation to the volume and groove of rock and funk. Electric guitars, keyboards, and synthesizers—instruments once alien to jazz—drove a bold, high-energy new sound. Miles Davis lit the path with 1969's Bitches Brew, a sprawling electric landmark that opened the door for bands like Weather Report.",
-    "zh": "Jazz Fusion 在二十世纪六十年代末成形,音乐家把爵士的即兴与摇滚、放克的音量和律动结合起来。电吉他、键盘和合成器,这些曾与爵士乐无缘的乐器,催生出一种大胆而高能量的新声音。Miles Davis 以一九六九年的《Bitches Brew》开辟了道路,这张恢弘的电声里程碑之作为 Weather Report 等乐队打开了大门。"
+    "zh": "Jazz Fusion 在二十世纪六十年代末成形,音乐家把爵士的即兴与摇滚、Funk 的音量和律动结合起来。电吉他、键盘和合成器,这些曾与爵士乐无缘的乐器,催生出一种大胆而高能量的新声音。Miles Davis 以一九六九年的《Bitches Brew》开辟了道路,这张恢弘的电声里程碑之作为 Weather Report 等乐队打开了大门。"
    },
    "songs": [
     "Miles Davis – Bitches Brew",
@@ -5415,7 +5415,7 @@
    },
    "desc": {
     "en": "Blues arose in the 1860s among African Americans across the Deep South, built from work songs, field hollers and spirituals. Its twelve-bar form, blue notes and call-and-response reshaped nearly all popular music that followed, with Robert Johnson's haunting Delta recordings becoming legend. Filtered through rhythm and blues and soul, the blues seeded the grooves, vocal phrasing and emotional weight that later flowed into house, techno and dance music.",
-    "zh": "Blues 诞生于1860年代的美国南方,源自非裔美国人的劳动号子、田间呼喊与灵歌。它以十二小节结构、蓝调音与一唱一和的呼应为特征,重塑了此后几乎所有流行音乐的根基,传奇人物 Robert Johnson 的三角洲录音影响深远。通过节奏布鲁斯与灵魂乐的层层传递,Blues 把它的律动、人声语感与情感重量注入了后来的 house、techno 乃至整个舞曲世界。"
+    "zh": "Blues 诞生于 1860 年代的美国南方,源自非裔美国人的劳动号子、田间呼喊与灵歌。它以十二小节结构、蓝调音与一唱一和的呼应为特征,重塑了此后几乎所有流行音乐的根基,传奇人物 Robert Johnson 的三角洲录音影响深远。通过节奏布鲁斯与 Soul 的层层传递,Blues 把它的律动、人声语感与情感重量注入了后来的 house、techno 乃至整个舞曲世界。"
    },
    "songs": [
     "Robert Johnson – Cross Road Blues",
@@ -5481,7 +5481,7 @@
    },
    "desc": {
     "en": "Soul emerged in the late 1950s United States when gospel fervor fused with rhythm and blues, powered by singers like Aretha Franklin. Its impassioned vocals, tight horn sections and church-rooted call-and-response defined 1960s Black American pop. Soul's expressive singing and gospel chords became the emotional core of disco and later house music, whose diva vocals and uplifting choruses descend directly from the soul tradition.",
-    "zh": "Soul 于1950年代末的美国成形,把福音音乐的炽热虔诚与节奏布鲁斯融为一体,以 Aretha Franklin 等歌手为代表。它以充满激情的嗓音、紧凑的铜管与源自教堂的一唱一和著称,定义了1960年代的黑人流行乐。灵魂乐富于表现力的演唱与福音和声,后来成为 disco 与 house 的情感内核——那些华丽的女声与激昂的副歌,正是灵魂乐传统的直系后裔。"
+    "zh": "Soul 于 1950 年代末的美国成形,把 Gospel 音乐的炽热虔诚与节奏布鲁斯融为一体,以 Aretha Franklin 等歌手为代表。它以充满激情的嗓音、紧凑的铜管与源自教堂的一唱一和著称,定义了 1960 年代的黑人流行乐。Soul 富于表现力的演唱与 Gospel 和声,后来成为 disco 与 house 的情感内核——那些华丽的女声与激昂的副歌,正是 Soul 传统的直系后裔。"
    },
    "songs": [
     "Aretha Franklin – Respect",
@@ -5548,7 +5548,7 @@
    },
    "desc": {
     "en": "Neo-soul arose among Black American artists in the late 1980s and early 1990s as a soul revival, layering classic soul and R&B over hip hop grooves, jazz harmony and funk warmth. Producer-marketer Kedar Massenburg coined the name later that decade. Organic, introspective and live-band driven, it rejected slick commercial R&B. D'Angelo's languid, gospel-tinged 'Brown Sugar' set its template.",
-    "zh": "Neo-Soul 兴起于二十世纪八十年代末至九十年代初的美国黑人音乐人之中,是一场 Soul 复兴运动,将经典 Soul 与 R&B 叠加在嘻哈的律动、爵士的和声以及放克的温暖之上。制作人兼推手 Kedar Massenburg 在九十年代后期为其命名。它质朴、内省、以现场乐队为驱动,拒绝光滑的商业 R&B。D'Angelo 慵懒而带福音色彩的《Brown Sugar》奠定了这一风格的范本。"
+    "zh": "Neo-Soul 兴起于二十世纪八十年代末至九十年代初的美国黑人音乐人之中,是一场 Soul 复兴运动,将经典 Soul 与 R&B 叠加在 Hip-Hop 的律动、爵士的和声以及 Funk 的温暖之上。制作人兼推手 Kedar Massenburg 在九十年代后期为其命名。它质朴、内省、以现场乐队为驱动,拒绝光滑的商业 R&B。D'Angelo 慵懒而带 Gospel 色彩的《Brown Sugar》奠定了这一风格的范本。"
    },
    "songs": [
     "D'Angelo – Brown Sugar",
@@ -5581,7 +5581,7 @@
    },
    "desc": {
     "en": "Funk put everything 'on the one': in mid-1960s America, James Brown rebuilt soul and rhythm and blues around locked, syncopated grooves where every instrument became percussion. Basslines turned rubbery and hypnotic, horns stabbed, and the downbeat ruled. Its DNA runs through disco, hip hop, electro, and countless dance genres. Get Up (I Feel Like Being a) Sex Machine remains the manifesto.",
-    "zh": "1960年代中期的美国,James Brown把Soul与节奏布鲁斯重新组装,让所有乐器都为律动服务:切分的吉他、弹性十足的贝斯、短促有力的铜管,一切都压在小节的第一拍上,Funk由此诞生。它催眠般的律动是Disco、Hip Hop、Electro等无数舞曲的基因库。《Get Up (I Feel Like Being a) Sex Machine》正是这场律动革命的宣言。"
+    "zh": "1960 年代中期的美国,James Brown 把 Soul 与节奏布鲁斯重新组装,让所有乐器都为律动服务:切分的吉他、弹性十足的贝斯、短促有力的铜管,一切都压在小节的第一拍上,Funk 由此诞生。它催眠般的律动是 Disco、Hip Hop、Electro 等无数舞曲的基因库。《Get Up (I Feel Like Being a) Sex Machine》正是这场律动革命的宣言。"
    },
    "songs": [
     "James Brown – Get Up (I Feel Like Being a) Sex Machine",
@@ -5614,7 +5614,7 @@
    },
    "desc": {
     "en": "P-Funk names the sprawling sound of George Clinton's Parliament-Funkadelic collective, coalescing around 1970. It welded deep funk grooves to psychedelic guitar, acid rock, jazzed-up horns and doo-wop harmonies, wrapped in science-fiction mythology and Afrofuturist spectacle. Parliament delivered slick cosmic funk while Funkadelic went heavier and rockier. Clinton's outlandish, groove-obsessed vision later became hip hop's most sampled foundation.",
-    "zh": "P-Funk 指的是 George Clinton 旗下庞大集体 Parliament-Funkadelic 那种宏大的声响,大约在一九七零年成型。它将深沉的放克律动与迷幻吉他、酸性摇滚、爵士化的铜管以及 doo-wop 和声焊接在一起,包裹在科幻神话与非洲未来主义的奇观之中。Parliament 演绎光滑的宇宙放克,Funkadelic 则更沉重、更摇滚。Clinton 那怪诞而痴迷律动的构想,后来成为嘻哈音乐取样最多的根基。"
+    "zh": "P-Funk 指的是 George Clinton 旗下庞大集体 Parliament-Funkadelic 那种宏大的声响,大约在一九七零年成型。它将深沉的 Funk 律动与迷幻吉他、酸性摇滚、爵士化的铜管以及 doo-wop 和声焊接在一起,包裹在科幻神话与非洲未来主义的奇观之中。Parliament 演绎光滑的宇宙 Funk,Funkadelic 则更沉重、更摇滚。Clinton 那怪诞而痴迷律动的构想,后来成为 Hip-Hop 音乐取样最多的根基。"
    },
    "songs": [
     "Parliament – Give Up the Funk (Tear the Roof off the Sucker)",
@@ -5647,7 +5647,7 @@
    },
    "desc": {
     "en": "Boogie is the funk-and-soul-rooted dance style that filled the post-disco void in the United States around 1979 to the mid-1980s. Sleeker and more electronic than disco, it foregrounded synthesizers, drum machines, slapped bass and glossy R&B vocals over mid-tempo grooves. It bridged disco's demise and the rise of house and electro. Kashif's crisp synth-funk productions typified the sound.",
-    "zh": "Boogie 是一种植根于 Funk 与 Soul 的舞曲风格,在大约一九七九年至八十年代中期填补了美国后迪斯科时代的空白。它比迪斯科更光滑、更电子化,以合成器、鼓机、拍击贝斯和光鲜的 R&B 人声为核心,建立在中速的律动之上。它衔接了迪斯科的消亡与 House、Electro 的兴起。Kashif 那清脆的合成放克制作正是这一声响的典型代表。"
+    "zh": "Boogie 是一种植根于 Funk 与 Soul 的舞曲风格,在大约一九七九年至八十年代中期填补了美国后 Disco 时代的空白。它比 Disco 更光滑、更电子化,以合成器、鼓机、拍击贝斯和光鲜的 R&B 人声为核心,建立在中速的律动之上。它衔接了 Disco 的消亡与 House、Electro 的兴起。Kashif 那清脆的合成 Funk 制作正是这一声响的典型代表。"
    },
    "songs": [
     "Kashif – Help Yourself to My Love",
@@ -5681,7 +5681,7 @@
    },
    "desc": {
     "en": "Contemporary R&B emerged in late-1970s and early-1980s North America as soul absorbed disco's polish, funk's rhythm, and increasingly electronic production. Drum machines and synthesizers replaced live bands while vocals grew ever more melismatic and studio-sculpted. From Michael Jackson's Off the Wall through 1990s new jack swing and beyond, it became the sleek, ever-evolving backbone of Black pop worldwide.",
-    "zh": "1970年代末至80年代初的北美,Soul吸收了Disco的光泽、Funk的律动与日益电子化的制作,演变为Contemporary R&B:鼓机与合成器取代现场乐队,人声愈发华丽婉转。从Michael Jackson的《Off the Wall》到90年代的New Jack Swing风潮,再到Destiny's Child等组合,它始终是全球黑人流行乐的中坚力量。"
+    "zh": "1970 年代末至 80 年代初的北美,Soul 吸收了 Disco 的光泽、Funk 的律动与日益电子化的制作,演变为 Contemporary R&B:鼓机与合成器取代现场乐队,人声愈发华丽婉转。从 Michael Jackson 的《Off the Wall》到 90 年代的 New Jack Swing 风潮,再到 Destiny's Child 等组合,它始终是全球黑人流行乐的中坚力量。"
    },
    "songs": [
     "Michael Jackson – Rock with You",
@@ -5714,7 +5714,7 @@
    },
    "desc": {
     "en": "New jack swing crystallized in the United States between 1985 and 1987, fusing hip hop's swung, sampled beats and production tricks with the polish of contemporary R&B and dance-pop. Punchy drum-machine grooves, funk basslines and smooth urban vocals defined it. Producer Teddy Riley engineered the sound, powering late-1980s radio and paving the way for hip-hop soul. Bobby Brown's 'My Prerogative' became its signature anthem.",
-    "zh": "New Jack Swing 于一九八五年至一九八七年间在美国成型,将嘻哈那摇摆的、取样的节拍与制作手法,同当代 R&B 和舞曲流行的精致融为一体。铿锵的鼓机律动、放克贝斯线和顺滑的都市人声是它的标志。制作人 Teddy Riley 缔造了这一声响,主宰了八十年代末的电台,并为日后的 hip-hop soul 铺平了道路。Bobby Brown 的《My Prerogative》成为其标志性的代表作。"
+    "zh": "New Jack Swing 于一九八五年至一九八七年间在美国成型,将 Hip-Hop 那摇摆的、取样的节拍与制作手法,同当代 R&B 和舞曲流行的精致融为一体。铿锵的鼓机律动、Funk 贝斯线和顺滑的都市人声是它的标志。制作人 Teddy Riley 缔造了这一声响,主宰了八十年代末的电台,并为日后的 hip-hop soul 铺平了道路。Bobby Brown 的《My Prerogative》成为其标志性的代表作。"
    },
    "songs": [
     "Bobby Brown – My Prerogative",
@@ -5747,7 +5747,7 @@
    },
    "desc": {
     "en": "Hip hop began at early-1970s block parties in the Bronx, where DJ Kool Herc looped the drum breaks of funk records while MCs rhymed over the top. Built on turntables, sampling, and verbal dexterity, it grew from neighborhood culture into the world's dominant pop force. Grandmaster Flash and the Furious Five's The Message proved rap could carry hard social truth.",
-    "zh": "1970年代初,纽约布朗克斯区的街区派对上,DJ Kool Herc用两台唱机循环播放Funk唱片里的鼓点段落,说唱者则在节拍上即兴押韵,Hip Hop就此诞生。它以打碟、采样和语言技巧为根基,从社区文化成长为统治全球的流行力量。Grandmaster Flash and the Furious Five的《The Message》证明说唱也能承载尖锐的社会现实。"
+    "zh": "1970 年代初,纽约布朗克斯区的街区派对上,DJ Kool Herc 用两台唱机循环播放 Funk 唱片里的鼓点段落,说唱者则在节拍上即兴押韵,Hip Hop 就此诞生。它以打碟、采样和语言技巧为根基,从社区文化成长为统治全球的流行力量。Grandmaster Flash and the Furious Five 的《The Message》证明说唱也能承载尖锐的社会现实。"
    },
    "songs": [
     "Sugarhill Gang – Rapper's Delight",
@@ -5780,7 +5780,7 @@
    },
    "desc": {
     "en": "Boom bap defined the sound of East Coast hip-hop in the late 1980s and early 1990s, its name mimicking the punchy kick ('boom') and crisp snare ('bap') at its core. Producers such as DJ Premier chopped dusty jazz and soul records into hard, looping breaks. Gritty and drum-forward, it underpinned classic albums by Gang Starr, Nas and Wu-Tang Clan.",
-    "zh": "Boom bap 定义了 1980 年代末至 1990 年代初美国东岸说唱的声音,名字本身模仿了核心的浑厚底鼓(boom)与清脆军鼓(bap)。以 DJ Premier 为代表的制作人把布满噪点的爵士与灵魂乐唱片切碎,做成硬朗的循环节拍。这种粗粝、以鼓为主导的风格,支撑起 Gang Starr、Nas 和 Wu-Tang Clan 等无数经典专辑。"
+    "zh": "Boom bap 定义了 1980 年代末至 1990 年代初美国东岸说唱的声音,名字本身模仿了核心的浑厚底鼓(boom)与清脆军鼓(bap)。以 DJ Premier 为代表的制作人把布满噪点的爵士与 Soul 唱片切碎,做成硬朗的循环节拍。这种粗粝、以鼓为主导的风格,支撑起 Gang Starr、Nas 和 Wu-Tang Clan 等无数经典专辑。"
    },
    "songs": [
     "Gang Starr – Mass Appeal",
@@ -5813,7 +5813,7 @@
    },
    "desc": {
     "en": "Emerging in the mid-1980s, gangsta rap turned hip hop toward unflinching first-person accounts of street life, gangs and police conflict. Philadelphia's Schoolly D and early Los Angeles artists laid the groundwork, but the sound exploded on the West Coast, where N.W.A's aggressive, confrontational records made it a national force. Heavy, hard-hitting beats underpin blunt storytelling about crime, poverty and survival in America's inner cities.",
-    "zh": "Gangsta Rap 兴起于二十世纪八十年代中期,把嘻哈音乐引向对街头生活的直白描写:帮派、犯罪、贫困与警民冲突都成为第一人称叙事的素材。费城的 Schoolly D 与洛杉矶的早期先驱奠定基础,而真正让它席卷全美的是西海岸的 N.W.A,其激进对抗的作品把这种风格推向主流。厚重强硬的节拍衬托着冷峻的叙述,展现美国内城青年的真实处境与愤怒。"
+    "zh": "Gangsta Rap 兴起于二十世纪八十年代中期,把 Hip-Hop 音乐引向对街头生活的直白描写:帮派、犯罪、贫困与警民冲突都成为第一人称叙事的素材。费城的 Schoolly D 与洛杉矶的早期先驱奠定基础,而真正让它席卷全美的是西海岸的 N.W.A,其激进对抗的作品把这种风格推向主流。厚重强硬的节拍衬托着冷峻的叙述,展现美国内城青年的真实处境与愤怒。"
    },
    "songs": [
     "N.W.A – Straight Outta Compton",
@@ -5846,7 +5846,7 @@
    },
    "desc": {
     "en": "G-funk crystallized on the West Coast in the early 1990s, refining gangsta rap into a smooth, sunbaked sound. Producer Dr. Dre built it around slow, rolling grooves, deep basslines and high, whining synthesizers, borrowing heavily from Parliament-Funkadelic's 1970s P-Funk. Laid-back yet menacing, it dominated Los Angeles rap through albums like Dre's The Chronic and defined the era's mainstream hip hop.",
-    "zh": "G-Funk 在九十年代初的西海岸成型,是 Gangsta Rap 更为顺滑慵懒的分支。制作人 Dr. Dre 以缓慢摇摆的律动、深沉的贝斯与高亢尖细的合成器为核心,大量借鉴 Parliament-Funkadelic 七十年代的 P-Funk 音色。它慵懒却暗藏危险,凭借专辑 The Chronic 主导了洛杉矶说唱,并定义了那个时代的主流嘻哈之声。"
+    "zh": "G-Funk 在九十年代初的西海岸成型,是 Gangsta Rap 更为顺滑慵懒的分支。制作人 Dr. Dre 以缓慢摇摆的律动、深沉的贝斯与高亢尖细的合成器为核心,大量借鉴 Parliament-Funkadelic 七十年代的 P-Funk 音色。它慵懒却暗藏危险,凭借专辑 The Chronic 主导了洛杉矶说唱,并定义了那个时代的主流 Hip-Hop 之声。"
    },
    "songs": [
     "Dr. Dre – Nuthin' but a 'G' Thang",
@@ -5879,7 +5879,7 @@
    },
    "desc": {
     "en": "Trap crystallized in late-1990s Atlanta, its name drawn from the drug-dealing trap house. Producers built stark beats from booming Roland 808 sub-bass, snappy hi-hat rolls and ominous synths, with T.I.'s 2003 album Trap Muzik naming the sound. Those crisp 808 patterns and skittering hats became the rhythmic DNA of EDM trap and festival bass music, one of dance music's most widespread modern templates.",
-    "zh": "Trap 在1990年代末的亚特兰大成形,名字取自贩毒的 trap house。制作人用轰鸣的 Roland 808 低音、急促的 hi-hat 连击与阴森的合成器堆出冷硬的节拍,T.I. 2003年的专辑《Trap Muzik》为这股声音命名。那些干净利落的 808 音型与飞快的踩镲,后来成为 EDM trap 与音乐节 bass 乐的节奏 DNA,是现代舞曲最普及的模板之一。"
+    "zh": "Trap 在 1990 年代末的亚特兰大成形,名字取自贩毒的 trap house。制作人用轰鸣的 Roland 808 低音、急促的 hi-hat 连击与阴森的合成器堆出冷硬的节拍,T.I. 2003 年的专辑《Trap Muzik》为这股声音命名。那些干净利落的 808 音型与飞快的踩镲,后来成为 EDM trap 与音乐节 bass 乐的节奏 DNA,是现代舞曲最普及的模板之一。"
    },
    "songs": [
     "T.I. – Rubber Band Man",
@@ -5945,7 +5945,7 @@
    },
    "desc": {
     "en": "Drill surfaced in early-2010s Chicago as a bleak, menacing strain of trap-influenced hip-hop, pioneered by teenage rappers like Chief Keef. Sliding 808s, sparse ominous melodies and deadpan, violent lyricism defined it. Exported to London, UK drill fused it with grime's tempo and sonics, and the style now feeds countless electronic and club producers who sample its dark, cavernous atmospheres worldwide.",
-    "zh": "Drill 于2010年代初的芝加哥兴起,是一种阴郁凶险、深受 trap 影响的嘻哈支流,由 Chief Keef 等少年说唱者开创。滑音 808、稀疏而不祥的旋律与冷峻暴烈的歌词是它的标志。这股声音传到伦敦后,UK drill 又把它与 grime 的速度和音色融合。如今全球无数电子与俱乐部制作人都在采样它那黑暗、空旷的氛围。"
+    "zh": "Drill 于 2010 年代初的芝加哥兴起,是一种阴郁凶险、深受 trap 影响的 Hip-Hop 支流,由 Chief Keef 等少年说唱者开创。滑音 808、稀疏而不祥的旋律与冷峻暴烈的歌词是它的标志。这股声音传到伦敦后,UK drill 又把它与 grime 的速度和音色融合。如今全球无数电子与俱乐部制作人都在采样它那黑暗、空旷的氛围。"
    },
    "songs": [
     "Chief Keef – I Don't Like",
@@ -5978,7 +5978,7 @@
    },
    "desc": {
     "en": "Emerging in the mid-1960s across the United States and United Kingdom, psychedelic rock fused rock, blues, folk and raga with studio experimentation, tape effects, drones and extended improvisation to evoke altered states of consciousness. Its embrace of sonic manipulation, hypnotic repetition and swirling textures directly seeded electronic music, feeding the trippy aesthetics of acid house, the mysticism of Goa and psytrance, and the immersive drift of ambient.",
-    "zh": "迷幻摇滚兴起于1960年代中期的美国和英国,把摇滚、布鲁斯、民谣与印度拉格音乐融合在一起,借助录音室实验、磁带效果、长音铺陈和大段即兴,营造出恍惚迷离的听感。它对声音的扭曲处理、催眠般的重复和层层旋转的音色,深刻影响了后来的电子音乐:acid house 的迷幻质感、Goa trance 与 psytrance 的神秘氛围,乃至 ambient 那种漂浮沉浸的空间感,都能追溯到迷幻摇滚埋下的种子。"
+    "zh": "迷幻摇滚兴起于 1960 年代中期的美国和英国,把摇滚、布鲁斯、民谣与印度拉格音乐融合在一起,借助录音室实验、磁带效果、长音铺陈和大段即兴,营造出恍惚迷离的听感。它对声音的扭曲处理、催眠般的重复和层层旋转的音色,深刻影响了后来的电子音乐:acid house 的迷幻质感、Goa trance 与 psytrance 的神秘氛围,乃至 ambient 那种漂浮沉浸的空间感,都能追溯到迷幻摇滚埋下的种子。"
    },
    "songs": [
     "The Jimi Hendrix Experience – Purple Haze",
@@ -6077,7 +6077,7 @@
    },
    "desc": {
     "en": "Progressive rock emerged from Britain's psychedelic scene around 1967, expanding rock with classical structures, jazz harmony, extended suites and pioneering use of synthesizers, Mellotrons and studio technology. Bands treated the album as a symphonic canvas, foregrounding electronic keyboards and textural soundscapes. This instrumental ambition and long-form experimentation fed directly into ambient music, the sequencer-driven Berlin School, and later prog-electronic and synthesizer-based genres.",
-    "zh": "前卫摇滚约在1967年从英国迷幻摇滚场景中脱胎而出,把古典音乐的结构、爵士的和声、长篇组曲与合成器、Mellotron 及录音室技术结合起来,把整张专辑当成交响画布来经营,大量突出电子键盘与铺陈式的音景。这种器乐上的野心和长篇实验,直接滋养了 ambient 音乐、以模进音序为核心的 Berlin School,以及后来的 prog-electronic 和各种以合成器为主的流派。"
+    "zh": "前卫摇滚约在 1967 年从英国迷幻摇滚场景中脱胎而出,把古典音乐的结构、爵士的和声、长篇组曲与合成器、Mellotron 及录音室技术结合起来,把整张专辑当成交响画布来经营,大量突出电子键盘与铺陈式的音景。这种器乐上的野心和长篇实验,直接滋养了 ambient 音乐、以模进音序为核心的 Berlin School,以及后来的 prog-electronic 和各种以合成器为主的流派。"
    },
    "songs": [
     "Pink Floyd – Shine On You Crazy Diamond",
@@ -6110,7 +6110,7 @@
    },
    "desc": {
     "en": "Minimal music arose in early-1960s America as composers rebelled against academic complexity, building hypnotic works from tiny repeating patterns that shift almost imperceptibly. Terry Riley's In C and Steve Reich's phasing experiments made repetition itself expressive. Its steady pulse and long-form patience profoundly shaped electronic music, from Berlin School sequencers to techno's locked grooves and ambient's slow horizons.",
-    "zh": "1960年代初的美国,一批作曲家反叛学院派的艰深复杂,用细小音型的持续重复与几乎难以察觉的渐变,构筑出催眠般的作品,Minimal Music由此诞生。Terry Riley的《In C》与Steve Reich的相位实验让重复本身成为表达。它的脉动与耐心深刻塑造了电子乐,从Berlin School的音序到Techno的循环律动。"
+    "zh": "1960 年代初的美国,一批作曲家反叛学院派的艰深复杂,用细小音型的持续重复与几乎难以察觉的渐变,构筑出催眠般的作品,Minimal Music 由此诞生。Terry Riley 的《In C》与 Steve Reich 的相位实验让重复本身成为表达。它的脉动与耐心深刻塑造了电子乐,从 Berlin School 的音序到 Techno 的循环律动。"
    },
    "songs": [
     "Terry Riley – In C",
@@ -6173,7 +6173,7 @@
    },
    "desc": {
     "en": "Film score is the music composed to accompany cinema, born with silent-film accompaniment in the 1890s and maturing into lush orchestral and, later, electronic soundtracks. Its dramatic synth scores and sweeping orchestral textures seeded synthwave, ambient, and the epic trailer and cinematic-electronic styles.",
-    "zh": "电影配乐是为影片创作的音乐,从1890年代默片伴奏起步,逐渐发展成丰厚的管弦乐乃至电子配乐。它充满戏剧张力的合成器音色和恢弘的管弦音景,催生了 synthwave、ambient 以及气势磅礴的预告片和电影感电子风格。"
+    "zh": "电影配乐是为影片创作的音乐,从 1890 年代默片伴奏起步,逐渐发展成丰厚的管弦乐乃至电子配乐。它充满戏剧张力的合成器音色和恢弘的管弦音景,催生了 synthwave、ambient 以及气势磅礴的预告片和电影感电子风格。"
    },
    "songs": [
     "John Williams – Star Wars Main Title",
@@ -6235,7 +6235,7 @@
    },
    "desc": {
     "en": "Ska burst out of Kingston around 1960 as Jamaica's first homegrown pop music, flipping American R&B on its head by stressing the offbeat — guitar and horns skanking on the afterbeat. The Skatalites minted the sound, and two revival waves (UK 2 Tone in 1979, 90s ska-punk) carried it worldwide. Everything Jamaican that followed — rocksteady, reggae, dub — stands on its rhythm.",
-    "zh": "1960年前后的金斯敦,牙买加第一种本土流行乐 Ska 横空出世:它把美国节奏布鲁斯翻了个面,重音压在反拍上——吉他与铜管一下一下地往后蹬。The Skatalites 铸造了这个声音,1979年英国的 2 Tone 复兴与九十年代的 Ska-punk 又把它推向全球。此后所有牙买加音乐——Rocksteady、Reggae、Dub——都踩在它的节奏上。"
+    "zh": "1960 年前后的金斯敦,牙买加第一种本土流行乐 Ska 横空出世:它把美国节奏布鲁斯翻了个面,重音压在反拍上——吉他与铜管一下一下地往后蹬。The Skatalites 铸造了这个声音,1979 年英国的 2 Tone 复兴与九十年代的 Ska-punk 又把它推向全球。此后所有牙买加音乐——Rocksteady、Reggae、Dub——都踩在它的节奏上。"
    },
    "songs": [
     "The Skatalites – Guns of Navarone",
@@ -6266,7 +6266,7 @@
    },
    "desc": {
     "en": "Rocksteady slowed ska to a simmer in 1966 Kingston: horns stepped back, soulful harmony vocals stepped forward, and the bass — no longer walking — began dropping the heavy, spacious lines that became Jamaica's signature. Its golden era lasted barely two years before flowing into reggae, but that bassline philosophy underpins everything from dub to the UK's entire bass culture.",
-    "zh": "1966年的金斯敦,Rocksteady 把 Ska 的火苗调成文火:铜管退后,深情的和声人声走到台前,贝斯不再匀速行走,而是甩出沉重而留白的线条——这成了牙买加音乐的签名。它的黄金期不过两年便汇入 Reggae,但那套贝斯线哲学,从 Dub 一路垫到英国整个低音文化。"
+    "zh": "1966 年的金斯敦,Rocksteady 把 Ska 的火苗调成文火:铜管退后,深情的和声人声走到台前,贝斯不再匀速行走,而是甩出沉重而留白的线条——这成了牙买加音乐的签名。它的黄金期不过两年便汇入 Reggae,但那套贝斯线哲学,从 Dub 一路垫到英国整个低音文化。"
    },
    "songs": [
     "Alton Ellis – Rocksteady",
@@ -6297,7 +6297,7 @@
    },
    "desc": {
     "en": "Ragga (raggamuffin) is dancehall gone fully digital. When Wayne Smith's 1985 'Under Mi Sleng Teng' — built on a preset from a cheap Casio keyboard — detonated in Kingston, Jamaican riddims abandoned live bands almost overnight. Its rapid-fire toasting over machine riddims fed straight into jungle's MC culture and, via the Dem Bow riddim, seeded reggaetón.",
-    "zh": "Ragga(又称 raggamuffin)是彻底数字化的 Dancehall。1985年 Wayne Smith 的《Under Mi Sleng Teng》——用一台廉价 Casio 键盘的预置节奏做成——在金斯敦引爆后,牙买加的 riddim 几乎一夜之间抛弃了现场乐队。它在机器节奏上连珠炮式的说唱,直接灌进 Jungle 的 MC 文化;而 Dem Bow 节奏型又埋下了 Reggaetón 的种子。"
+    "zh": "Ragga(又称 raggamuffin)是彻底数字化的 Dancehall。1985 年 Wayne Smith 的《Under Mi Sleng Teng》——用一台廉价 Casio 键盘的预置节奏做成——在金斯敦引爆后,牙买加的 riddim 几乎一夜之间抛弃了现场乐队。它在机器节奏上连珠炮式的说唱,直接灌进 Jungle 的 MC 文化;而 Dem Bow 节奏型又埋下了 Reggaetón 的种子。"
    },
    "songs": [
     "Wayne Smith – Under Mi Sleng Teng",
