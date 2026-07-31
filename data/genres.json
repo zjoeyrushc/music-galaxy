@@ -123,8 +123,8 @@
    "tier": "electronic",
    "color": "#dc45ed",
    "blurb": {
-    "en": "Organized by SPACE: music as environment and atmosphere, where the pulse recedes into the background.",
-    "zh": "围绕「空间」组织——音乐作为环境与大气,律动退到幕后。"
+    "en": "Built around SPACE: music as environment and atmosphere, where the pulse recedes into the background.",
+    "zh": "围绕「空间」展开——音乐作为环境与大气,律动退到幕后。"
    }
   },
   {
@@ -133,8 +133,8 @@
    "tier": "electronic",
    "color": "#f06ae9",
    "blurb": {
-    "en": "Organized by SLOW GROOVE: head-nod music made for sofas and headphones rather than dancefloors.",
-    "zh": "围绕「慢律动」组织——有 groove 却不为舞池,属于沙发与耳机的点头音乐。"
+    "en": "Built around SLOW GROOVE: head-nod music made for sofas and headphones rather than dancefloors.",
+    "zh": "围绕「慢律动」展开——有 groove 却不为舞池,属于沙发与耳机的点头音乐。"
    }
   },
   {
@@ -143,8 +143,8 @@
    "tier": "electronic",
    "color": "#ed45c9",
    "blurb": {
-    "en": "Organized by INSTRUMENTATION: live musicians fused with electronics — all the '-tronica' hybrids.",
-    "zh": "围绕「乐器」组织——活乐器与电子的融合杂交,一切 “-tronica”。"
+    "en": "Built around LIVE PLAYING: played, not programmed — all the '-tronica' hybrids.",
+    "zh": "围绕「真人演奏」展开——乐手弹出来的,不是编出来的,一切 “-tronica” 融合。"
    }
   },
   {
@@ -153,8 +153,8 @@
    "tier": "electronic",
    "color": "#f06abf",
    "blurb": {
-    "en": "Organized by METHOD: sound itself treated as research material — glitch, noise, tape and code.",
-    "zh": "围绕「方法」组织——把声音本身当研究材料:故障、噪音、磁带与代码。"
+    "en": "Built around TECHNIQUE: sound itself treated as raw material — glitch, noise, tape and code.",
+    "zh": "围绕「手法」展开——把声音本身当材料玩:故障、噪音、磁带与代码。"
    }
   },
   {
@@ -163,8 +163,8 @@
    "tier": "electronic",
    "color": "#ed4595",
    "blurb": {
-    "en": "Organized by the SONG: pop songwriting on synthesizers — the era-authentic wave of 1978–2000s.",
-    "zh": "围绕「歌」组织——用合成器写的流行歌,1978–2000s 的年代真身。"
+    "en": "Built around the SONG: singers and choruses — songs, not DJ tracks.",
+    "zh": "围绕「歌曲」展开——有主唱、有主歌副歌,不是给 DJ 放的曲目。"
    }
   },
   {
@@ -173,8 +173,8 @@
    "tier": "electronic",
    "color": "#f06a96",
    "blurb": {
-    "en": "Organized by AESTHETICS: microgenres born online, united by a look and a feeling rather than a sound.",
-    "zh": "围绕「美学」组织——生于互联网的微流派,靠视觉与情绪而非声音结盟。"
+    "en": "Built around ONLINE AESTHETICS: microgenres born online, united by a look and a feeling rather than a sound.",
+    "zh": "围绕「网络美学」展开——生于互联网的微流派,靠视觉与情绪而非声音结盟。"
    }
   },
   {
@@ -183,8 +183,8 @@
    "tier": "electronic",
    "color": "#ed4561",
    "blurb": {
-    "en": "Organized by the MACHINE: noise, factory rhythm and transgression wielded as confrontation.",
-    "zh": "围绕「机器与越界」组织——噪音、工厂节奏与冒犯的意志。"
+    "en": "Built around AGGRESSION: machine noise and factory rhythm, meant to confront.",
+    "zh": "围绕「攻击性」展开——机器噪音与工厂节奏,故意让人不舒服。"
    }
   },
   {

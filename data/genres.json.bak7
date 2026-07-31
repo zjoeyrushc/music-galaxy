@@ -575,7 +575,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "1PhCAJnEHWofxmJzvRjgQu",
     "1r9VhjliZm12PF5e85j2wu",
     "35MD7T3AiEI6c3v4UDIALh"
    ]
@@ -673,7 +673,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "3az4KbeqXONlSc0GdORbDC",
     null,
     "5m4taQjTIjgEBU6mWpv5OC",
     "4xr1Azj8mCbz6u8CITf8ef"
@@ -805,7 +805,13 @@
    ],
    "spotify": null,
    "youtube": null,
-   "verified": true
+   "verified": true,
+   "songIds": [
+    "6HtHuxqzGApzZdJZG1vteB",
+    null,
+    null,
+    null
+   ]
   },
   {
    "id": "gqm",
@@ -832,7 +838,13 @@
    ],
    "spotify": null,
    "youtube": null,
-   "verified": true
+   "verified": true,
+   "songIds": [
+    "7FAW04U4KSWT2vsskjNYo0",
+    null,
+    null,
+    null
+   ]
   },
   {
    "id": "bigroom",
@@ -996,7 +1008,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "0OjeUyV3xTysD9G15Xcqcr",
     "2PGxiV2TSgVHd02eBd0Kz1",
     "1m9z5GSmXqjafOYlHQVzlC",
     null
@@ -1460,7 +1472,12 @@
    ],
    "spotify": null,
    "youtube": null,
-   "verified": true
+   "verified": true,
+   "songIds": [
+    "1UND649eyBUmUnsyRpIdlM",
+    null,
+    null
+   ]
   },
   {
    "id": "tec07",
@@ -1583,7 +1600,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "77MLNYHfMaPmM2jyCTV3Ku",
     "4xpb4uciTIVelhTvPdfZVD",
     "0lr3tWqXKWGZOfEbNdNArR",
     "3PbDqZ1VMsBTjXCbs6Jv7P"
@@ -1781,7 +1798,7 @@
    "youtube": null,
    "verified": false,
    "songIds": [
-    null,
+    "5ARuQ91aFsjnHGcsKU1uux",
     null,
     "6yASqy19mcoL7cP4Y57U9s",
     "4Se5bnxKuo3YXK1a0I5KNo"
@@ -1946,7 +1963,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "7KCxwovJt55kehzPtK43XH",
     null,
     "02hHEdFLknq7KInekmQK40",
     "4eEwRzT2L2EFMKk7cLnVtt"
@@ -2039,7 +2056,13 @@
    ],
    "spotify": null,
    "youtube": null,
-   "verified": true
+   "verified": true,
+   "songIds": [
+    "1CZGZUWii33VdIfas3K42u",
+    null,
+    null,
+    null
+   ]
   },
   {
    "id": "hc_uk",
@@ -2131,7 +2154,12 @@
    ],
    "spotify": null,
    "youtube": null,
-   "verified": false
+   "verified": false,
+   "songIds": [
+    "4zPCcVQAj1wg3Gyjj9cvLn",
+    null,
+    null
+   ]
   },
   {
    "id": "hc_jcore",
@@ -2194,7 +2222,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "1JrQp5SsYx295qNVAaXKMw",
     "2dglR5ZrKa4rGk6a2zsDKh",
     null
    ]
@@ -2348,7 +2376,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "2Q9F3D53QeclwbsY24cuxO",
     null,
     "70TKASL1fqQKO7fOvuQ6ab",
     null
@@ -2476,7 +2504,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "2muT6ZvnHYGgy96bxbwbKt",
     "37A0ecrctQSlcVCPbWc0O3",
     "1CzcX7MVM3LAwcvl3C7Vcn"
    ]
@@ -2604,7 +2632,7 @@
    "youtube": null,
    "verified": false,
    "songIds": [
-    null,
+    "3BMZaGbXwXXjS8IxcS8RBR",
     null,
     null,
     "4eGd3CVt2IyFdvQ3r0srlB"
@@ -2773,7 +2801,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "4UEAw5XglBHv1WtyybXXix",
     "14aLdojTfB3L1H4Scml60y",
     null
    ]
@@ -2839,7 +2867,7 @@
    "verified": true,
    "songIds": [
     "6m98qKip8540hOYCQkj1DV",
-    null,
+    "1ezoMmTvAtZ1iWVuGxkFmf",
     "3stQUVyIkVtY7KbU8OGnEN",
     null
    ]
@@ -2901,7 +2929,13 @@
    "spotify": null,
    "youtube": null,
    "verified": true,
-   "sq": "2-step garage"
+   "sq": "2-step garage",
+   "songIds": [
+    "1ezoMmTvAtZ1iWVuGxkFmf",
+    null,
+    null,
+    null
+   ]
   },
   {
    "id": "brb08",
@@ -3132,7 +3166,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "6hr6Fpw4XNeYOl54rDYrG7",
     "0o5htEvCzh8GuRXoC3B7sl",
     null,
     null
@@ -3195,7 +3229,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "3vlwudRJ1CyfeIxN65kuea",
     "3PQLYVskjUeRmRIfECsL0X",
     "2XIr0KTybGQsC1SFfeaZhI",
     null
@@ -3330,7 +3364,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "1FRFgyPNuqfXIRYlCJ1kwR",
     null,
     "6eRPYyh1EPRqDhgb3Nardw",
     null
@@ -3399,7 +3433,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "5WI2ltQIdwgzf1SNE76JyR",
     "3MEYFivt6bilQ9q9mFWZ4g",
     "6jq6rcOikCZAmjliAgAmfT",
     null
@@ -3541,7 +3575,7 @@
    "verified": true,
    "sq": "footwork juke",
    "songIds": [
-    null,
+    "0LUVB417JLJmxOvYZN7s5j",
     "4k82VKZDgVoXAvHKvcGpfG",
     "6FQmlOjzH62p0O8GwcMww2",
     null
@@ -3576,7 +3610,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "3mapLHLwTAngE9QhHGHwlY",
     "6qyS9qBy0mEk3qYaH8mPss",
     "2ksyzVfU0WJoBpu8otr4pz",
     "01kfSdF9zfcDLri5sSWEoL"
@@ -3645,7 +3679,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "18assCGLfG2STnb2NjywCC",
     "1PutRZb3zDTHGkXqbwhGtF",
     "6MP8D1BNhOBRix0GDRP2SO"
    ]
@@ -3677,7 +3711,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "3bCmDqflFBHijgJfvtqev5",
     null,
     null,
     "4K4kedXFAuW6gn8iwgGFTw"
@@ -3744,7 +3778,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "2mLGoZsnCjgw49mDwtvs0b",
     null,
     null,
     "4K4kedXFAuW6gn8iwgGFTw"
@@ -3916,7 +3950,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "6OKUMxI7u6p3c4ViM8IXIx",
     "3Ty7OTBNSigGEpeW2PqcsC",
     null,
     "1a9maLxqpx3cxjY1lTj62B"
@@ -4164,7 +4198,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "4eLKvHDNx4BrJqcAPKerjo",
     "2YSO3fDFiDTnnYr5IjKGgn",
     null,
     null
@@ -4689,7 +4723,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "60vnl7boqD79Mu8bXHE0cF",
     null,
     null,
     "6QrJafVztahDFpvehpAYrL"
@@ -4788,7 +4822,13 @@
    ],
    "spotify": null,
    "youtube": null,
-   "verified": false
+   "verified": false,
+   "songIds": [
+    "0b9BpOmZC33EjJNWewLJwK",
+    null,
+    null,
+    null
+   ]
   },
   {
    "id": "hyp",
@@ -4819,7 +4859,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "61bwFjzXGG1x2aZsANdLyl",
     "7ub14NqqyR1MDUTXyFBTzO",
     "5hyq3LBlCfjRQAFkdQwe8o",
     "0YAywhODGdHhWxuvFFhjE3"
@@ -4854,7 +4894,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "5jz2XYi3qJC3nN62FW1PUp",
     "10qbHF920zH5K8C8IcE5AL",
     "0PtcAocxleRXX4HCK9dblL",
     null
@@ -5354,7 +5394,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "2INwdMkYbvGZSiJzDQYVEH",
     "19vVghIuHm3IAfN4xpRF3q",
     "0dCbhZ6jVeSLJ0of5wf2hm",
     "4Ce66JznW8QbeyTdSzdGwR"
@@ -5553,7 +5593,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "2ivdsb1RcEJjIs5tuHkUC9",
     "4XRkQloZFcRrCONN7ZQ49Y",
     null,
     "3o8x2TnSWtzQRuaEqEZ1uZ"
@@ -5719,7 +5759,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "0FWhGmPVxLI6jOVF0wjALa",
     null,
     "4FupIlegZgvXUuK79qcoKW",
     null
@@ -5818,7 +5858,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "34TOor0BS2kusO1Aow9yId",
     null,
     "39QBkWKnap8wRSW4WB9OK0",
     "6sWJr1iryG4A1Luv0p4y15"
@@ -5884,7 +5924,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "0r2Bul2NuCViraT2zX1l5j",
     null,
     "4UNhyW0R7qylxrF6Z0q2Tb",
     null
@@ -5917,7 +5957,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "1h6kgem1ai8vUgO1rZOwfB",
     "2fatj3hBN35zbhnX3BBdHS",
     "5xfKbhP7VQ2rqS5bID9aBn",
     "16PAC7NLpbryofiPTlqTFK"
@@ -5950,7 +5990,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "0wJoRiX5K5BxlqZTolB2LD",
     "3xyTufSSGLP3oZnomceAVW",
     null,
     null
@@ -6049,7 +6089,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "6pnwfWyaWjQiHCKTiZLItr",
     null,
     null,
     "1weH4jUDjWRrAagnFosTDV"
@@ -6080,7 +6120,12 @@
    "spotify": null,
    "youtube": null,
    "verified": true,
-   "sq": "minimalist classical"
+   "sq": "minimalist classical",
+   "songIds": [
+    "4IIt36M11AQ5bHdzFQLEny",
+    "6DfT97NBB9xy0J40eJEU1j",
+    null
+   ]
   },
   {
    "id": "gal_classical",
@@ -6108,7 +6153,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "6mNbpcduVoAOwfTxm4OGW7",
     "0BWJNm4TrO6H3qgiCmDBjM",
     null
    ]
@@ -6139,7 +6184,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "59D5ij4iDZYsxnqqYJHvsb",
     "1u1ATklwZesAvq1whHsI8Z",
     "6ZFbXIJkuI1dVNWvzJzown"
    ]
@@ -6326,7 +6371,7 @@
    "youtube": null,
    "verified": true,
    "songIds": [
-    null,
+    "1I8tHoNBFTuoJAlh4hfVVE",
     null,
     "3NBDgwEAGMj0aKRsU8zoO9"
    ]

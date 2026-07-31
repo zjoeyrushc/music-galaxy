@@ -34,8 +34,12 @@ musicmap.info; all data & prose are original (see Attribution).
   // classification logic. UI: legend/3D-label hover tooltip (#famtip) + a 5s toast (#famblurb)
   // on enterFamily (the toast is the touch-device path, since phones cannot hover).
   // Dance families' blurbs speak lineage; the non-dancefloor cluster states its organizing
-  // principle (Ambient=SPACE, Downtempo=SLOW GROOVE, Electronica=INSTRUMENTATION,
-  // Experimental=METHOD, Synth-Pop=SONG, Internet=AESTHETICS, Industrial=MACHINE).
+  // principle in a fixed frame — ZH "围绕「X」展开——…" / EN "Built around X: …":
+  // Ambient=SPACE/空间, Downtempo=SLOW GROOVE/慢律动, Electronica=LIVE PLAYING/真人演奏,
+  // Experimental=TECHNIQUE/手法, Synth-Pop=the SONG/歌曲, Internet=ONLINE AESTHETICS/网络美学,
+  // Industrial=AGGRESSION/攻击性. Rule: the slot word carries what is UNIQUE to that family
+  // (Industrial's slot is AGGRESSION, not MACHINE — every family is machines); the body sentence
+  // carries the rest. Two deliberate parallels: "played, not programmed" / "songs, not DJ tracks".
 }
 ```
 
